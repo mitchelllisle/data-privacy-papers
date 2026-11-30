@@ -2697,5 +2697,115 @@
       "eess.IV",
       "cs.AI"
     ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2611.37850v1",
+    "title" : "Privacy Amplification by Shuffling via Random Allocation among Clones",
+    "summary" : "Shuffling is the batch sampling scheme used in most practical implementations of differentially private stochastic gradient descent (DP-SGD). Privacy amplification by shuffling is also the basis of the shuffle model of differential privacy, which is deployed in industry. Yet the privacy analysis of shuffling lags behind that of Poisson subsampling, the scheme assumed in the standard analysis of DP-SGD. For Gaussian noise addition, the known bounds for shuffling lose a factor of $\\sqrt{\\ln(n/δ)}$ in $\\varepsilon$ relative to Poisson subsampling, and no numerically accurate accountant is available.\n  In this work we give a new general analysis of shuffling based on a reduction to $1$-out-of-$m$ random allocation, a sampling scheme for which nearly tight and efficiently computable privacy bounds were recently established. Here $m\\approx e^{-\\varepsilon_0}n$, where $n$ is the number of shuffled elements and $\\varepsilon_0$ is the privacy parameter of each step for $δ_0\\approxδ/n$. For the Gaussian mechanism with noise scale $σ=Ω(\\sqrt{\\ln(n/δ)})$ and $\\ln(n/δ)=O(\\sqrt n)$, the reduction gives the asymptotically optimal $\\varepsilon=O\\bigl(\\sqrt{\\ln(1/δ)}/(σ\\sqrt n)\\bigr)$. Further, as the noise level grows, the bound approaches that of random allocation up to a factor $1+o(1)$, provided that $δ$ decays sufficiently fast. The reduction also gives a dominating privacy loss distribution for shuffling, which composes across multiple passes with independent permutations and yields an accurate privacy accountant. At moderate and high noise the resulting bounds are close to those of random allocation. For the low-noise regime, where shuffling is substantially less private, we establish tighter lower bounds on an explicit shuffled Gaussian instance and show that our upper bounds closely track them.",
+    "updated" : "2026-11-27T18:10:14Z",
+    "published" : "2026-11-27T18:10:14Z",
+    "authors" : [
+      {
+        "name" : "Vitaly Feldman"
+      },
+      {
+        "name" : "Moshe Shenfeld"
+      }
+    ],
+    "categories" : [
+      "cs.LG"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2611.37840v1",
+    "title" : "Learning Privately from Graphs: Privacy Amplification via Structured Subsampling",
+    "summary" : "Privacy-preserving machine learning on graphs is characterized by a unique privacy-utility trade-off: to make accurate predictions, models must aggregate information across neighborhoods of multiple nodes, but this aggregation allows private features and relations to propagate throughout the graph. This trade-off has precluded the effective use of differentially private stochastic gradient descent (DP-SGD), since a single node is likely to influence many gradients in a batch. We address this gap by studying privacy amplification under structured subsampling schemes, which combine neighborhood sampling and random edge-dropping to limit per-node contributions and thus amplify privacy guarantees. By characterizing the privacy loss of our mechanism under composition of multiple training steps, we enable the use of arbitrary graph learning architectures for privacy-preserving learning on graphs while attaining state-of-the-art performance in graph learning tasks. More broadly, our results extend privacy amplification beyond the independent-record setting, offering a foundation for enhancing the privacy guarantees of differentially private graph learning.",
+    "updated" : "2026-11-27T18:02:54Z",
+    "published" : "2026-11-27T18:02:54Z",
+    "authors" : [
+      {
+        "name" : "Amit Saha"
+      },
+      {
+        "name" : "Kevin Jacob"
+      },
+      {
+        "name" : "Pan Li"
+      },
+      {
+        "name" : "Jan Schuchardt"
+      }
+    ],
+    "categories" : [
+      "cs.LG",
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2611.35410v1",
+    "title" : "Limits of Per-Group Privacy Gates for Synthetic Tables: Sample-Size Floors, Pooled Masking, and Three Failed Specifications",
+    "summary" : "A release gate is an automatic pass or fail decision on a synthetic table before it leaves the data owner. We specified one with attack-based privacy scores, per-group scoring and planted controls with known answers, and tested it on Bank Marketing (45,211 rows) and Diabetes 130-US Hospitals (101,766 rows). Three findings stand. (1) Per-group privacy testing has hard sample-size floors: at a 1% false-positive rate and a 5% leak tolerance, a group needs 49 members before a boundary leak yields at least one attack hit with 95% probability, and a clean group needs 152 members to pass 95% of the time. We give the exact binomial construction. (2) A pooled privacy score hides a fully exposed rare class: when every record of a group holding share g of the data is exposed, the pooled leak equals g, so a pooled check with tolerance t fires only when g > t. A planted control exposing every record of a 3% class was recovered in full by a distance attack on both tables, yet passed the pooled check. The rule held on five untouched splits and in an independent reimplementation. Partial leaks are masked too: a SMOTE-rebalanced release exposed 16% of rare-class members and passed at every tolerance. Gaussian copula, CTGAN, TVAE and an MST-style differentially private generator showed no leak above tolerance. (3) Per-group gating, as we specified it, rejects clean data: three successive specifications failed, the last passing 0 of 5 untouched splits when run prospectively. Findings 1 and 2 are not new in kind. Our contribution is worked numbers for the gate setting, a one-line masking rule, and a complete record of three failures, offered as a negative result.",
+    "updated" : "2026-11-26T01:57:04Z",
+    "published" : "2026-11-26T01:57:04Z",
+    "authors" : [
+      {
+        "name" : "Aniket Tapre"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.LG"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2611.35135v1",
+    "title" : "PACT: Making Privacy Governance Executable at Data Interfaces",
+    "summary" : "Privacy evaluations can reveal sensitive information without establishing whether an observed exposure violates an applicable governance requirement. Existing approaches often separate empirical privacy testing from the documented commitments governing data collection, release, and use. We present PACT, a provenance-aware framework that connects documented privacy governance to executable interface checks and evidence-bounded privacy evaluation. PACT represents governance statements with explicit provenance and scope, distinguishes documented requirements from evaluator assumptions, and interprets privacy observations against applicable commitments while preserving uncertainty.\n  We evaluate PACT across an IRB-governed sensing study, clinical-data releases, anonymized urban video, and operational research-software interfaces. A protocol-derived validator detects all eight injected violations of explicit release exclusions, with no false positives across nine checks on a clean package. Retrospective evaluations reveal substantial inferential exposure even when documented privacy mechanisms operate as specified. For example, MIMIC representations support over 97% candidate retrieval under the evaluated adversary despite independent identifier regeneration, without establishing patient identity or governance noncompliance.\n  We evaluate whether governance interpretations remain stable across independently reconstructed and automatically extracted evidence representations, finding substantial agreement alongside representation-dependent differences that limit claims of correctness. PACT thus connects empirical privacy measurements to auditable, evidence-bounded interpretations of documented governance requirements.",
+    "updated" : "2026-11-25T19:23:16Z",
+    "published" : "2026-11-25T19:23:16Z",
+    "authors" : [
+      {
+        "name" : "Sangshin Park"
+      },
+      {
+        "name" : "Nazmus Shakib Sayom"
+      },
+      {
+        "name" : "Manish Parashar"
+      },
+      {
+        "name" : "Luis Garcia"
+      }
+    ],
+    "categories" : [
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2611.35066v1",
+    "title" : "A Privacy-Preserving Edge AIoT Architecture for Multi-Dialect Vietnamese Speech Recognition and Early School Violence Detection",
+    "summary" : "Preventing school violence in unsupervised and privacy-sensitive campus zones (such as corridors, stairwells, locker areas, and semi-private facilities) poses a fundamental Internet of Things (IoT) design dilemma: optical surveillance cameras are either legally prohibited or blind to verbal abuse, while cloud-centric audio IoT architectures violate student privacy, saturate local network bandwidth, and suffer from high round-trip latency. This paper presents an end-to-end, privacy-preserving Edge AIoT architecture for real-time Vietnamese Automatic Speech Recognition (ASR) and early school violence speech detection deployed directly on embedded edge hardware (NVIDIA Jetson Nano 4 GB). To guarantee strict on-device privacy and computational efficiency, raw audio never leaves the edge node; instead, a cascaded acoustic gating pipeline combining Short-Time Energy (STE), Short-Time Fourier Transform (STFT) spectral filtering, and lightweight Voice Activity Detection (VAD) suppresses ambient noise and triggers downstream neural inference only during sustained human speech. The linguistic engine integrates an FP16 TensorRT-optimized PhoWhisper-tiny ASR model - enhanced via acoustic perturbation and sub-syllabic factorization to withstand phonological shifts and tonal mergers across Northern, Central, and Southern Vietnamese dialects - coupled with a contextual PhoBERT classifier fine-tuned to distinguish benign peer banter from verbal threats, bullying, extortion, and distress calls. Only compact, anonymized MQTT alert payloads are transmitted over an isolated campus IoT network. Experimental evaluations demonstrate 524.5 ms end-to-end edge latency, a 10.7% absolute Word Error Rate (WER) reduction on Central Vietnamese speech, over 99.9% IoT network bandwidth reduction compared to raw audio streaming, and a 92.4% macro F1-score in school violence speech detection.",
+    "updated" : "2026-11-25T16:41:14Z",
+    "published" : "2026-11-25T16:41:14Z",
+    "authors" : [
+      {
+        "name" : "Van Nguyen-Tran Lam"
+      },
+      {
+        "name" : "Phu-Gia Tran-Ha"
+      },
+      {
+        "name" : "Vinh Dang Ngoc"
+      },
+      {
+        "name" : "Thai Bao Huynh"
+      },
+      {
+        "name" : "Nghia Hieu Nguyen"
+      }
+    ],
+    "categories" : [
+      "cs.AR"
+    ]
   }
 ]
