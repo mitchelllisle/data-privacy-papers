@@ -2807,5 +2807,234 @@
     "categories" : [
       "cs.AR"
     ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2611.41787v1",
+    "title" : "Verifying $\\varepsilon$-Differential Privacy Bit by Bit",
+    "summary" : "We propose a symbolic execution method for verifying $\\varepsilon$-differential privacy of randomized programs that use IEEE 754 floating-point arithmetic. In contrast to existing approaches, which reason over the real numbers, our method computes the exact floating-point support of the output distribution and the rational probability mass of each output. Our technique augments the probabilistic symbolic execution framework of arXiv:2209.08046 with bit-precise reasoning about floating-point arithmetic, and encodes the resulting differential privacy obligation as a logical query that can be discharged either by an off-the-shelf SMT solver or by an embarrassingly parallel exhaustive enumeration procedure. We implement our method in a prototype tool, FPlinko, on top of the KLEE symbolic execution engine and the Z3 SMT solver. We evaluate FPlinko on half-precision implementations of the Laplace and snapping mechanisms written in C++. Our tool not only reproduces Mironov's reconstruction attack against the Laplace mechanism but also verifies that the snapping mechanism satisfies $\\varepsilon$-differential privacy. To the best of our knowledge, these are the first formal analyses of $\\varepsilon$-differential privacy for floating-point implementations of the Laplace and snapping mechanisms.",
+    "updated" : "2026-11-30T18:17:31Z",
+    "published" : "2026-11-30T18:17:31Z",
+    "authors" : [
+      {
+        "name" : "Zachary Susag"
+      },
+      {
+        "name" : "Justin Hsu"
+      }
+    ],
+    "categories" : [
+      "cs.PL",
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2611.40750v1",
+    "title" : "Hybrid-PDP: Simultaneously Enforcing both Record-level and User-level Personalized Differential Privacy",
+    "summary" : "Traditional differential privacy (DP) offers two levels of privacy protection across a dataset, namely record-level DP and user-level DP. Both of these protections are applied uniformly across records or users, failing to accommodate the heterogeneous privacy requirements that arise in practice. To address this limitation, personalized differential privacy (PDP) was introduced to support non-uniform privacy budgets. However, existing work focuses on either record-level PDP or user-level PDP, without enabling simultaneous personalized protection at both levels. In practice, such hybrid privacy protection is essential under the PDP setting: assigning personalized privacy budgets disrupts the traditional dominance of user-level protection over individual records, particularly in realistic scenarios where users contribute multiple records and datasets may be aggregated from multiple parties. Motivated by these limitations, we introduce hybrid personalized differential privacy (Hybrid-PDP), a new privacy model that simultaneously enforces personalized protections at both the record- and user-levels. We develop a general framework for achieving Hybrid-PDP, built upon two novel primitives. The first, prefix-truncation, breaks the bidirectional privacy dependencies between records and users. The second, doubly-truncation, builds on prefix-truncation to address unbounded privacy loss arising from heterogeneous record-level budgets. Furthermore, doubly-truncation mitigates the stringent constraints imposed by user-level personalization. Extensive experimental results demonstrate the high utility of our framework. For count, sum, and max queries, our framework achieves an average error reduction of 16.56$\\times$ and a median reduction of 6.61$\\times$ compared with the best-performing baseline in each setting.",
+    "updated" : "2026-11-30T09:19:41Z",
+    "published" : "2026-11-30T09:19:41Z",
+    "authors" : [
+      {
+        "name" : "Hao Ding"
+      },
+      {
+        "name" : "Xinghe Chen"
+      },
+      {
+        "name" : "Wei Dong"
+      }
+    ],
+    "categories" : [
+      "cs.DB"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2611.40506v1",
+    "title" : "VeilLens: Explainable and Granular Analysis and Protection Against Visual Privacy Risks Beyond Visible Appearance",
+    "summary" : "Recent vision-language models (VLMs) have substantially elevated the threat level of visual privacy. A single shared image can reveal sensitive information not only through explicit identifiers, but also through weak and compositional cues that enable semantic reasoning about identity, precise locations, and social relationships. Existing visual privacy tools primarily target predefined visible identifiers or apply generic image transformations, making them ill-suited for reasoning-capable VLM attackers and offering limited explainability, granularity, and user control. We present VeilLens, an explainable framework that identifies and grounds privacy-relevant cues, protects them through controllable generative editing, and verifies residual leakage in an iterative reasoning--grounding--editing--verification loop. We evaluate VeilLens on 1,454 images with more than 20,000 VLM API calls across compositional privacy, geolocation, and social-relationship inference. VeilLens reduces mean inferred privacy risk by 48.7% on 500 compositional-privacy images and block-level ($\\leq 0.5$ km) geolocation success from 40.2% to 14.6% under Gemini-3.1-Pro-Preview. A 25-participant user study shows improved privacy awareness while preserving image utility, with 70.7% of responses preferring the protected images.",
+    "updated" : "2026-11-30T05:51:16Z",
+    "published" : "2026-11-30T05:51:16Z",
+    "authors" : [
+      {
+        "name" : "Weihao Jin"
+      },
+      {
+        "name" : "Zuchen Li"
+      },
+      {
+        "name" : "Ke Sun"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.CV"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2611.40151v1",
+    "title" : "SAFE-AI: Evidence-linked Privacy Assessment before University AI Deployment",
+    "summary" : "Universities are adopting artificial intelligence (AI) tools for teaching, research and administration faster than they can check what those tools do with personal information. Existing privacy impact assessments ask many of the right questions but rarely say what to decide when an answer is missing, or how to treat a serious but unlikely harm. This paper develops SAFE-AI, the Structured Assessment Framework for Educational AI, from a targeted review of research, Australian regulatory guidance and public university policies. Three documented problems shape it: students often cannot refuse a required tool, removing names does not remove sensitive meaning, and a reassuring claim about one part of a service can hide risk in another. SAFE-AI combines a twenty-question checklist, five mandatory pass/fail gates, simple harm ratings and a signed decision record; missing evidence pauses a decision, and severe harm can never reach standard review. Applied to ANU's Project Lyrebird and the University of Sydney's ChatGPT Edu using public pages only, it separated data storage from processing location, held Lyrebird pending study ethics evidence and gave ChatGPT Edu a conditional approval with named actions. On eight realistic multi-document dossiers, five persona-based AI assessors using SAFE-AI caught every planted blocking problem (30/30, against 28/30 for a full OAIC-based assessment), matched the OAIC method on a low-risk conditional case, though it never fully approved the clean dossier, and agreed more often. Testing with human assessors is the necessary next step.",
+    "updated" : "2026-11-29T23:22:07Z",
+    "published" : "2026-11-29T23:22:07Z",
+    "authors" : [
+      {
+        "name" : "Abhishek Sebastian"
+      },
+      {
+        "name" : "Sree Lakshmi Girisan"
+      },
+      {
+        "name" : "Deepali Vinayak"
+      },
+      {
+        "name" : "Jai Padmakar Telang"
+      },
+      {
+        "name" : "Devadatta Bhat"
+      }
+    ],
+    "categories" : [
+      "cs.AI",
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2611.39986v1",
+    "title" : "Children's Privacy Reasoning About Deceptive Patterns in Mobile Apps and the Role of Parental Mediation",
+    "summary" : "Children increasingly encounter online interfaces that use deceptive design to influence decisions about privacy, permissions, purchases, and content sharing. While HCI research has examined deceptive patterns among adults, less is known about how children recognize and respond to them, or how their families' privacy practices relate to these responses. We conducted a multi-method qualitative study with N = 18 participants (9 child-guardian dyads; children aged 8-12), combining interviews, scenario-based walkthroughs with think-aloud, video analysis, and questionnaires. Children completed six interface scenarios featuring deceptive patterns, including obstruction, nagging, sneaking (preselection), interface interference, and forced action. Children's recognition varied widely. In several families, it appeared to relate to what guardians' privacy conversations addressed. Children whose guardians explained how apps request and use data often reasoned about the designs, while those given mainly rules about what to avoid tended to miss preselection and visual steering, though this pattern was not uniform. We discuss how families may move from privacy rules to privacy reasoning, how mediation can balance protection with children's agency, and how this responsibility can be shared beyond parents.",
+    "updated" : "2026-11-29T19:06:01Z",
+    "published" : "2026-11-29T19:06:01Z",
+    "authors" : [
+      {
+        "name" : "Justin Eric Chen"
+      },
+      {
+        "name" : "Ece Gumusel"
+      },
+      {
+        "name" : "Cora Yilin Zhu"
+      },
+      {
+        "name" : "Diana Ngo"
+      },
+      {
+        "name" : "Sang-Hwa Oh"
+      },
+      {
+        "name" : "Kyrie Zhou"
+      }
+    ],
+    "categories" : [
+      "cs.HC"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2611.39725v1",
+    "title" : "Continual Differential Privacy versus Retroactivity",
+    "summary" : "We give a separation between DP under continual observation and the additional requirement of retroactivity, a formalization of machine unlearning requiring future outputs to have approximately the same joint distribution as if deleted records had never been inserted. Specifically, we present a scalar function that, for a time horizon $T$, can be approximated under continual DP with simultaneous error $O(\\mathrm{polylog}(T))$, but every continually DP and retroactive algorithm requires error $Ω(\\mathrm{poly}(T))$. This resolves an open question of Kaplan et al. (2026).\n  Our lower bound has implications for the privacy for the analyst model, where the goal is to answer online queries while providing privacy both for the data and for the queries of other analysts, partially resolving an open question of Dwork et al. (2012).",
+    "updated" : "2026-11-29T14:48:04Z",
+    "published" : "2026-11-29T14:48:04Z",
+    "authors" : [
+      {
+        "name" : "Edith Cohen"
+      },
+      {
+        "name" : "Travis Dick"
+      },
+      {
+        "name" : "Haim Kaplan"
+      },
+      {
+        "name" : "Refael Kohen"
+      },
+      {
+        "name" : "Alex Kulesza"
+      },
+      {
+        "name" : "Kobbi Nissim"
+      },
+      {
+        "name" : "Uri Stemmer"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.DS"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2611.38992v1",
+    "title" : "Differential Privacy Over Lie Groups",
+    "summary" : "Complex data such as manifold or Lie group valued data is ubiquitous in modern statistical analyses. The accessibility to publicly available data has increased drastically in recent years, and this accessibility has come hand in hand with concerns for the protection of privacy of the data. A prominent practice in privacy is differential privacy (DP). While the DP literature has some investigations into non-Euclidean spaces such as reproducing kernel Hilbert spaces and Riemannian manifolds, there are many other spaces which have yet to be considered. In this work we extend the notions of differential privacy to Lie groups. Particularly, we formulate DP for the bi-invariant mean. In contrast to the (Riemannian) Fréchet mean, it respects all the group's symmetries. We consider the cases when the Lie group has a left-invariant metric or bi-invariant metric, and we show that the sensitivity of the bi-invariant mean is tied to the Lie bracket. We demonstrate our methodology on a variety of Lie groups such as the real positives, rotation matrices, and rigid transformations.",
+    "updated" : "2026-11-28T17:31:59Z",
+    "published" : "2026-11-28T17:31:59Z",
+    "authors" : [
+      {
+        "name" : "Carlos Soto"
+      },
+      {
+        "name" : "Aditya Kulkarni"
+      },
+      {
+        "name" : "Christoph von Tycowicz"
+      },
+      {
+        "name" : "Martin Hanik"
+      }
+    ],
+    "categories" : [
+      "stat.ML",
+      "cs.LG",
+      "math.DG"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2611.38652v1",
+    "title" : "\"Where You Are Changes What You Get\": How Geography Shapes Web Security and Privacy",
+    "summary" : "Web applications underpin essential global and regional services, yet their security and privacy (S&P) guarantees may differ across regions. That is, users browsing the same website from different countries may experience different risks. Unfortunately, our understanding of the Web across geographies is skewed, as prior studies largely focused on a) globally ranked websites alone and b) a single vantage point. They may therefore misrepresent the S&P guarantees and the risks that Web users actually experience. To address this, we investigate how geography influences the client-side S&P posture of Web applications. First, we propose a sampling strategy that includes both global and regionally popular websites for individual countries. Then, we observe different client-side S&P signals from these websites -- deployed HTTP headers, 3rd-party JavaScript inclusion and execution, 3rd-party tracking, and browser fingerprinting -- through visiting them on physically located machines. Our results reveal significant variation in users' S&P experiences across geographies. The same set of global websites treats users in different countries differently: nearly 1/4 third-party script inclusions on global websites differ depending on the user's country, only 38-50% of websites load the same 3rd-party trackers for any two countries, and WebRTC fingerprinting increases by 15x for some countries over others. Likewise, regional websites deploy security-related HTTP headers at rates comparable to global websites, but their effective policies diverge sharply. They also embed regional third parties that global websites never load. Our findings reveal substantial geographic influence on Web S&P measurements, beyond \"server-side lottery\" effects. Finally, we discuss divergent trends, their potential causes, and suggestions for improved future measurements.",
+    "updated" : "2026-11-28T08:46:46Z",
+    "published" : "2026-11-28T08:46:46Z",
+    "authors" : [
+      {
+        "name" : "Salim Chouaki"
+      },
+      {
+        "name" : "Shubham Agarwal"
+      },
+      {
+        "name" : "Sandra Siby"
+      }
+    ],
+    "categories" : [
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2611.38236v1",
+    "title" : "Can We Share Speech Data With Differential Privacy?",
+    "summary" : "We study whether speech can be shared with formal privacy guarantees. We present speaker anonymization mechanisms with local differential privacy, acting on the speaker embedding of a zero-shot TTS system: one adds calibrated Laplace noise, the other selects a surrogate identity from a public donor pool via the exponential mechanism. We find that additive noise requires prohibitively large privacy budgets, whereas selection reaches the same empirical privacy at far smaller budgets. Our analysis identifies practical operating points for differential privacy in speech, reveals worst-case acoustic identity leakage, and quantifies the impact of informed adversaries.",
+    "updated" : "2026-11-27T19:53:10Z",
+    "published" : "2026-11-27T19:53:10Z",
+    "authors" : [
+      {
+        "name" : "Efthymios Tsaprazlis"
+      },
+      {
+        "name" : "Vasilis Varsamis"
+      },
+      {
+        "name" : "Tiantian Feng"
+      },
+      {
+        "name" : "Sai Praneeth Karimireddy"
+      },
+      {
+        "name" : "Shrikanth Narayanan"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.AI"
+    ]
   }
 ]
