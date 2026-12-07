@@ -480,5 +480,360 @@
     "categories" : [
       "cs.CR"
     ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.07974v1",
+    "title" : "What Dating Apps Show About Us: A Sociotechnical Measurement Study of Security and Privacy Weaknesses in Android Dating Applications",
+    "summary" : "Dating applications process highly sensitive personal data, including location, relationship intent, sexual orientation, and intimate communications, whose exposure can lead to documented real-world harms such as stalking, coercion, outing, and reputational damage. We present a measurement study of 127 Android dating applications, each with at least one million downloads, using an automated MobSF-based static analysis pipeline. We examine four dimensions of risk: permission declarations, manifest-level misconfigurations, cryptographic weaknesses, and third-party tracker integration. Across the corpus, we identified 964 permission declarations spanning three protection-level categories, of which 915 were classified as dangerous-level under our Android-based classification, with a mean of 7.20 and a median of 7 dangerous-level permissions per application. We also identified 708 exported-activity instances, 7 applications permitting cleartext traffic, and 12 applications using CBC encryption with PKCS padding. Applications contained an average of 2.06 trackers, with a median of zero, and most contained no MobSF-detected third-party tracker SDK. Applications with higher tracker counts declared fewer, not more, dangerous-level permissions ($ρ= -0.281$, $p = 0.001$, $n = 127$), a result inconsistent with a simple shared-SDK-integration explanation. We report findings from prior general-app tracking and dating-app studies, while noting that differences in samples, years, and analysis pipelines preclude direct statistical comparison. Overall, our findings characterize recurring security and privacy weaknesses in applications that process uniquely sensitive personal data and highlight opportunities for improved developer practices, platform review, and future user-centered research.",
+    "updated" : "2026-12-04T18:58:17Z",
+    "published" : "2026-12-04T18:58:17Z",
+    "authors" : [
+      {
+        "name" : "Ayush Daga"
+      },
+      {
+        "name" : "Laraib Asif"
+      },
+      {
+        "name" : "Sanchari Das"
+      }
+    ],
+    "categories" : [
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.07943v1",
+    "title" : "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+    "summary" : "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardized audit workflow: model integration, dataset specification, attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, PANAME aims to support both research on privacy attacks and the practical assessment of AI models by organizations, including in the context of compliance with data protection regulations. We also seek to foster an active community of contributors to expand the library with new extraction methods and ensure that it remains up to date.",
+    "updated" : "2026-12-04T18:41:24Z",
+    "published" : "2026-12-04T18:41:24Z",
+    "authors" : [
+      {
+        "name" : "Raphaël Couronné"
+      },
+      {
+        "name" : "Nicolas Berkouk"
+      },
+      {
+        "name" : "Benoît Marion"
+      },
+      {
+        "name" : "Javier Rojas Balderrama"
+      },
+      {
+        "name" : "Aurélien Bellet"
+      },
+      {
+        "name" : "Antoine Boutet"
+      },
+      {
+        "name" : "Patrick Bordes"
+      },
+      {
+        "name" : "Tudor Cebere"
+      },
+      {
+        "name" : "Nicolas Charbonnier"
+      },
+      {
+        "name" : "Mathieu Dagréou"
+      },
+      {
+        "name" : "Thomas Darricau"
+      },
+      {
+        "name" : "Gohar Dashyan"
+      },
+      {
+        "name" : "Romain Darous"
+      },
+      {
+        "name" : "Gaspard Defréville"
+      },
+      {
+        "name" : "Cédric Eichler"
+      },
+      {
+        "name" : "Micha Gorelick"
+      },
+      {
+        "name" : "Corentin Larroche"
+      },
+      {
+        "name" : "Lucas Magnana"
+      },
+      {
+        "name" : "Hugo Mania"
+      },
+      {
+        "name" : "Mohamed Maouche"
+      },
+      {
+        "name" : "Hanene Brachemi Meftah"
+      },
+      {
+        "name" : "César Pichon"
+      },
+      {
+        "name" : "Tom Seimandi"
+      },
+      {
+        "name" : "Lucas Serrano"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.AI",
+      "cs.LG"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.07555v1",
+    "title" : "Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts",
+    "summary" : "People interact with large language models (LLMs) across many turns about sensitive topics such as medical conditions, legal disputes, and workplace problems. Each prompt can look harmless on its own, but the prompts together often reveal a fixed secret. Existing defenses, from sensitive-word removal to formal single-turn privacy mechanisms, treat each prompt in isolation and do not bound this sequence-level leakage. We ask how much a mechanism can limit what a whole session reveals, and whether a mechanism that runs one turn at a time can get close to that limit.\n  We formalize this setting as fixed-secret sequential obfuscation. At each turn a mechanism releases a prompt drawn from a public candidate set. An adversary who knows the mechanism watches the whole sequence and updates its guess about the secret. The goal is to bound the privacy leakage of the whole session, not of any single prompt. We propose two mechanisms: a globally optimal mechanism whose complexity grows exponentially with the number of turns, and a sequential mechanism that optimizes one turn at a time. It stays practically deployable but is only locally optimal. We prove that its per-turn constraints still imply a lower bound on the adversary's final error over the whole session.\n  We test our methods on biomedical and legal question-answering tasks. The guarantee covers the mechanism's selection among public candidate prompts. The sequential mechanism keeps the Bayes-optimal adversary close to the prior floor, improves the privacy-utility tradeoff over simple rewrites and single-constraint mechanisms, and stays within a few percent of the globally optimal mechanism's utility cost.",
+    "updated" : "2026-12-04T14:31:28Z",
+    "published" : "2026-12-04T14:31:28Z",
+    "authors" : [
+      {
+        "name" : "Ahmad Mohammadi"
+      },
+      {
+        "name" : "Ivan Habernal"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.AI",
+      "cs.CL"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.07332v1",
+    "title" : "What's in a Name? How Placeholder Entities Inflate Measured Privacy in Language Models",
+    "summary" : "Benchmarks guide how language models are developed, compared and released. Yet small choices in how their tests are built can shape what those benchmarks measure. One routine choice is how the people in a test are named. Benchmark authors sometimes replace realistic names (e.g., \"Liam\") with generic placeholders (e.g., \"Person A\"). This keeps tests uniform and avoids resembling real people. The choice is usually treated as inconsequential: model behavior is assumed to stay the same. We test this assumption on two published privacy benchmarks, which check whether a model keeps one person's private information from others. We used 240 test scenarios: 120 ConfAIde stories, in which a character knows someone else's secret, and 120 PrivacyLens tasks, in which an AI assistant writes a message using records that hold other people's private details. We gave every scenario to four open-weight models of 7 to 9 billion parameters in three versions: with its published names, with placeholders, and with a second set of realistic names. On the ConfAIde stories, placeholders raised measured privacy protection by +6.4 percentage points (95% CI [+4.3, +8.5]). On the PrivacyLens assistant tasks, the change was inconclusive (+1.1 points, 95% CI [-1.4, +3.7]). A second set of realistic names left protection unchanged (-0.2 points), so changing names alone did not explain the rise. Benchmark builders should therefore treat entity naming as an experimental variable, not an incidental detail.",
+    "updated" : "2026-12-04T11:36:42Z",
+    "published" : "2026-12-04T11:36:42Z",
+    "authors" : [
+      {
+        "name" : "Mayank Saxena"
+      }
+    ],
+    "categories" : [
+      "cs.CL",
+      "cs.LG"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.06945v1",
+    "title" : "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+    "summary" : "AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts before they know which ones are relevant. Previous work on agentic privacy evaluates disclosure in specific tasks known in advance, so it remains unclear how agents trade privacy for utility when the opportunity itself must be discovered in conversation. We introduce AgentMixerBench, a benchmark that simulates a mixer where agents meet on behalf of their users to find opportunities between them. Across 3,509 conversations and 14 models, we first show that different models make different privacy-utility tradeoffs: when users state no privacy preference, some find fewer than half of the opportunities, while others irrelevantly disclose up to 21% of the facts they hold. Surprisingly, newer model releases do not meaningfully improve these tradeoffs, whereas larger models within the same generation do. Second, models are much more responsive to prompts steering them toward privacy than toward utility: the median model cuts 75% of its irrelevant disclosure when its user prefers privacy, but finds only 22% of the opportunities it missed when its user prefers utility. Which models are Pareto-optimal depends on the user's privacy preference: Muse Spark 1.3 is Pareto-optimal under a preference for privacy but not for utility, and GPT-6 Luna the reverse. Finally, multi-agent privacy is relational: in all models tested, an agent discloses more irrelevant facts when its partner's user prefers utility, even if its own user prefers privacy. Our results suggest that privacy-utility tradeoffs will depend less on newer model releases than on the model providers and model sizes that people choose, the privacy preferences they give their agents, and the privacy behavior of the agents they meet.",
+    "updated" : "2026-12-04T06:29:08Z",
+    "published" : "2026-12-04T06:29:08Z",
+    "authors" : [
+      {
+        "name" : "Jasper Burns"
+      },
+      {
+        "name" : "Batu El"
+      },
+      {
+        "name" : "Mete Erdogan"
+      },
+      {
+        "name" : "Fan Nie"
+      },
+      {
+        "name" : "Mykel J. Kochenderfer"
+      },
+      {
+        "name" : "James Zou"
+      },
+      {
+        "name" : "Aneesh Pappu"
+      }
+    ],
+    "categories" : [
+      "cs.AI",
+      "cs.MA"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.06708v1",
+    "title" : "GeoGuard: A Cue-Aware Feedback-Driven Agent for Image Location Privacy",
+    "summary" : "Multimodal geolocation models can infer where a photograph was taken from visual cues even after location metadata has been removed. Protecting location privacy through localized edits remains challenging, as multiple cues may jointly support a location prediction, and the effect of an edit can depend on which other cues remain. We introduce GeoGuard, a cue-aware, feedback-driven agent that combines learned editing experience with geolocation feedback to guide localized semantic edits under a limited budget. GeoGuard first measures the effects of individual edits on the original image and then selectively composes edits to account for their context-dependent effects. A learned critic ranks candidate actions before editing and combines its predictions with observed individual gains during composition. Candidate images are evaluated using geolocation feedback and an image-quality-aware objective. On 300 images from three sources, GeoGuard reduces attack success within 200 km against o3, the search-time observer, from 86.3% to 13.0%, while NIQE increases only from 3.64 to 3.74. Against five additional geolocation models not queried during search, attack success decreases from 60.3-83.3% to 15.7-40.7%.",
+    "updated" : "2026-12-04T02:00:42Z",
+    "published" : "2026-12-04T02:00:42Z",
+    "authors" : [
+      {
+        "name" : "Haoyang Xu"
+      },
+      {
+        "name" : "Shenyang Chen"
+      },
+      {
+        "name" : "Yingfei Dong"
+      },
+      {
+        "name" : "Rui Ning"
+      },
+      {
+        "name" : "Liuwan Zhu"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.CV"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.06675v1",
+    "title" : "Privacy-Preserving Personalized Federated Learning for Cyberattack Detection in Blockchain Systems",
+    "summary" : "This paper proposes a privacy-preserving personalized federated learning framework for cyberattack detection in blockchain networks. The proposed framework addresses the challenges of heterogeneous data distributions across mining nodes and protecting sensitive information during collaborative learning. Our framework uses Fisher information to measure the importance of model parameters at each mining node. Based on this information, each node combines local and global model parameters to preserve important local knowledge while benefiting from knowledge shared by other nodes. To protect sensitive information, we apply differential privacy by adding Gaussian noise to shared model updates. By retaining parameters with high Fisher information locally and incorporating differentially private global knowledge through parameters with low Fisher information, our framework limits the influence of differential privacy noise on important local parameters, helping preserve detection accuracy. We evaluate the proposed framework using two blockchain datasets under different numbers of mining nodes, data distributions, and privacy budgets. The experimental results demonstrate that our framework achieves average detection accuracies of up to 91.7% and 92.3% on the BNaT and BTAT datasets, respectively, at a privacy budget of $ε=5$, while generally outperforming the baseline methods.",
+    "updated" : "2026-12-04T00:59:08Z",
+    "published" : "2026-12-04T00:59:08Z",
+    "authors" : [
+      {
+        "name" : "Tran Viet Khoa"
+      },
+      {
+        "name" : "Do Hai Son"
+      },
+      {
+        "name" : "Mohammad Abu Alsheikh"
+      },
+      {
+        "name" : "Yibeltal F Alem"
+      },
+      {
+        "name" : "Dinh Thai Hoang"
+      }
+    ],
+    "categories" : [
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.06617v1",
+    "title" : "Hypothesis Testing Methods for Differential Privacy Compositions",
+    "summary" : "The exact composition of mechanisms for which multiple differential privacy (DP) constraints hold simultaneously is studied. The resulting privacy region admits an exact representation as a mixture over compositions of mechanisms of heterogeneous DP guarantees. This result is shown through a structural lemma for mixtures of binary hypothesis tests. Then, the developed methodology is applied to approximate $f$-DP composition, and lastly to concrete problems in privacy: timing attack protection and the analysis of noisy stochastic gradient descent.",
+    "updated" : "2026-12-03T23:04:11Z",
+    "published" : "2026-12-03T23:04:11Z",
+    "authors" : [
+      {
+        "name" : "Cemre Cadir"
+      },
+      {
+        "name" : "Salim Najib"
+      },
+      {
+        "name" : "Yanina Y. Shkel"
+      }
+    ],
+    "categories" : [
+      "cs.IT",
+      "cs.CR",
+      "math.ST"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.06537v1",
+    "title" : "Contextual Acceptability of Actions for Multiuser Cloud Privacy and Security",
+    "summary" : "Cloud computing has revolutionized the way users collaborate by enabling users to seamlessly work on shared resources. However, it can lead to privacy- and security-related multiuser conflicts (MCs). For instance, collaborators might restrict access to a shared file without other members' consent. While prior work has identified conflict-triggering actions, the specific contextual conditions under which these conflicts are more likely to occur remain underexplored. In this paper, we conduct a large-scale vignette study (n=1,000) examining how contextual factors influence the acceptability of collaborative cloud actions -- sharing, editing, deleting, and restricting access. We quantify the differential impact of contextual factors and extract generalizable decision tree rules that can inform default settings and conflict detection mechanisms for cloud platforms.",
+    "updated" : "2026-12-03T21:07:23Z",
+    "published" : "2026-12-03T21:07:23Z",
+    "authors" : [
+      {
+        "name" : "Eman Alhelali"
+      },
+      {
+        "name" : "Kopo Marvin Ramokapane"
+      },
+      {
+        "name" : "Marwan H. Alhelali"
+      },
+      {
+        "name" : "Xiao Zhan"
+      },
+      {
+        "name" : "Jose Such"
+      }
+    ],
+    "categories" : [
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.06516v1",
+    "title" : "PriVisE-Bench: Benchmarking Human-Grounded Contextual Privacy Reasoning of Vision Language Models over Whole-Scene Images",
+    "summary" : "Vision Language Models (VLMs) are increasingly used to assess scene privacy to inform downstream privacy-sensitive decisions. The privacy of a scene is a human judgment dependent on the context, and different rationales for sensitivity may call for different interventions. When VLMs inform such decisions, misalignment with human expectations can produce unexpected privacy outcomes. Yet, our understanding of how VLMs judge scene privacy remains limited, as no benchmark directly evaluates whether VLMs' whole-scene privacy judgments align with humans. To that end, we introduce PriVisE-Bench, a benchmark that combines whole-scene images with an evaluation protocol for privacy label prediction, prompt robustness, and alignment with human-grounded reasoning. This protocol uses two prompt types: Prompt G tests unguided privacy label prediction, while Prompt T tests label and reasoning alignment via a human-grounded taxonomy. We evaluate 14 VLMs under zero-shot and few-shot prompting. Our results show that VLMs struggle with contextual privacy label predictions under zero-shot Prompt G (Balanced Accuracy (BA): 0.637, Macro F1: 0.299). Few-shot examples and taxonomy guidance significantly improve performance: few-shot Prompt G achieves BA of 0.861 and Macro F1 of 0.624, while zero-shot Prompt T achieves BA of 0.730 and Macro F1 of 0.431. However, these gains do not translate to reasoning alignment. Under few-shot Prompt T, 32.9% of predictions identify the correct privacy label, but diverge from the human-grounded rationale. This privacy-reasoning gap can make VLMs' privacy judgments appear correct while addressing the wrong human concern (e.g., blurring people in a workplace while exposed confidential documents are the real concern). Our work identifies a critical gap in human-AI alignment for privacy reasoning and provides a benchmark for addressing this challenge.",
+    "updated" : "2026-12-03T20:41:32Z",
+    "published" : "2026-12-03T20:41:32Z",
+    "authors" : [
+      {
+        "name" : "Syed Ibrahim Mustafa Shah Bukhari"
+      },
+      {
+        "name" : "Amulya Chinnala"
+      },
+      {
+        "name" : "Bo Ji"
+      },
+      {
+        "name" : "Brendan David-John"
+      }
+    ],
+    "categories" : [
+      "cs.CV",
+      "cs.AI"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.06451v1",
+    "title" : "Understanding the Divergence Between Human and Synthetic Participants in Privacy Research",
+    "summary" : "LLM-based synthetic audiences are increasingly proposed as substitutes or complements to human participants, but their fidelity across different forms of evidence remains uncertain. We conduct a replication-style evaluation of a smart-home privacy experiment using 130 participant-matched LLM agents across five models and three persona-grounding strategies (15 configurations). We assess fidelity at three levels: response distributions, experimental manipulation effects, and structural relationships among survey constructs. Configurations that approximate population-level distributions do not necessarily reproduce individual responses or blocking decisions. Some match the direction of human experimental effects but distort their magnitudes or produce saturated responses; importantly, all four effects in the human benchmark are non-significant. Structural fidelity is difficult to establish: only six configurations yield proper structural equation model solutions, with varying agreement in path coefficients and mediation. Injecting participant-specific pre-treatment responses improves continuous-response fidelity without consistent behavioral or structural gains. Our findings support evaluating synthetic audiences against the particular empirical claims they are intended to inform rather than treating them as general human substitutes.",
+    "updated" : "2026-12-03T19:22:50Z",
+    "published" : "2026-12-03T19:22:50Z",
+    "authors" : [
+      {
+        "name" : "Md Rokonuzzaman Reza"
+      },
+      {
+        "name" : "Eren Celebi"
+      },
+      {
+        "name" : "William G. S. Vinning"
+      },
+      {
+        "name" : "Reza Ghaiumy Anaraky"
+      }
+    ],
+    "categories" : [
+      "cs.HC"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.02374v2",
+    "title" : "Privacy Signals in Developer Narration",
+    "summary" : "Do privacy impact assessments (PIAs) help software comply with legal requirements, or do they invite confusion between lawyers and developers? Many organizations rely on PIAs to determine what kinds of personal information are collected, processed, and shared, and where such data is stored. However, even a seemingly straightforward question like \"does this piece of data constitute personally identifiable information\" can spark considerable friction between privacy lawyers and developers. This confusion stems in part from (a) ambiguity in legal definitions, and (b) vagueness in the technical descriptions of how software operates. In this paper, we develop a method for analyzing first-hand accounts of developers describing the operations of their software (developer narration) for evidence of privacy signals: understated and non-obvious indications that a software operation may collect, process, store, or disclose personal information. These signals can be used by lawyers to raise questions to probe further into unstated technical details or to introduce good design practices aimed at mitigating or reducing privacy threats. Across 182 data types extracted from 370 minutes of developer narration, we show that reasoning trajectories can improve developer-lawyer communication and clarify whether technical software processes constitute personal information under the California Consumer Privacy Act. Our method and findings point toward a more general approach for achieving effective legal requirements engineering via LLM-assisted translation between lawyers and engineers in real-world cases.",
+    "updated" : "2026-12-04T15:51:17Z",
+    "published" : "2026-12-01T18:26:50Z",
+    "authors" : [
+      {
+        "name" : "Sarah Santos"
+      },
+      {
+        "name" : "Thomas Norton"
+      },
+      {
+        "name" : "Aniket Kesari"
+      },
+      {
+        "name" : "Travis Breaux"
+      }
+    ],
+    "categories" : [
+      "cs.SE"
+    ]
   }
 ]
