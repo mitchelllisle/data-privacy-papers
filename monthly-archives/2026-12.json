@@ -835,5 +835,184 @@
     "categories" : [
       "cs.SE"
     ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.10721v1",
+    "title" : "The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy in Mixture-of-Experts Inference",
+    "summary" : "Mixture-of-Experts (MoE) language models route tokens to content-dependent expert subsets, exposing routing through batch interference, cache and timing side channels, and network timing. From the first 32 tokens of a WildChat prompt, OLMoE routing reveals user nationality (69\\%) and sensitive content (79\\%), and distinguishes medical and coding requests from general ones (99\\%). Leakage persists during generation and under noisy, single-layer, and identity-free observation. Routing perturbation costing 30\\% of the loss reduces leakage by only a few points. Executing decoy experts preserves model outputs, but we prove that near-full coverage is necessary: any mechanism containing the real experts reveals some single-expert routing change with advantage at least $1-(\\bar m-k)/(E-k)$, where $\\bar m$ of $E$ experts are executed, and distinguishes requests differing at $s$ routing decisions with advantage $1-q^s$ for coverage $q$. Uniform decoys attain both bounds. Full coverage reduces all tested attackers to chance. In vLLM, decoding costs increase by 1.3--1.7$\\times$ with 32--64 experts, 2.6--5.0$\\times$ with 128, and 2.8--5.8$\\times$ with 256; prefill costs increase by 2.8--16$\\times$. Aggregation offers a cheap regime: observing summed expert loads over $B$ users from the same population limits accuracy to $(1+p_B)/2$, where $p_B$ is the largest point mass of $\\mathrm{Bin}(B{-}1,π)$, for any attribute, model, and attacker. Against a repeatable adversary, every trace mechanism reduces to its induced expert partition. No partition, whether chosen post hoc, learned during training, or enforced by batch load alignment, hides a strongly routed attribute below full-coverage cost. Hiding the route is fundamentally expensive, and full coverage is the only mechanism that reaches chance.",
+    "updated" : "2026-12-07T09:53:48Z",
+    "published" : "2026-12-07T09:53:48Z",
+    "authors" : [
+      {
+        "name" : "Zhongjiang Yao"
+      },
+      {
+        "name" : "Shuangshuang Liang"
+      },
+      {
+        "name" : "Chun Yang"
+      }
+    ],
+    "categories" : [
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.09677v1",
+    "title" : "CLW-HFL: Task-Decomposed Hierarchical Federated Learning for Privacy-Preserving Network Intrusion Detection",
+    "summary" : "Accurate cyberattack classification is central to network security, yet centralized machine learning requires transmitting sensitive traffic logs to a single server, creating privacy and bandwidth risks. Federated Learning (FL) trains models locally, but hierarchical deployments introduce Non-IID heterogeneity, communication overhead, and convergence challenges that remain poorly understood. We implement and evaluate CLW-HFL, a four-layer hierarchical FL architecture whose core principle is \\emph{task decomposition}: the nine attack categories of the UNSW-NB15 benchmark are split across three specialized federated layers, each trained on a non-overlapping subset, while existing privacy components are added as a complementary stage: Secure Aggregation at the router and gateway layers, and Distributed Differential Privacy, Paillier Partial Homomorphic Encryption, and FedAdam on the gateway layer's updates at the Cloud. We evaluate it with a task-partitioned emulation on UNSW-NB15, not on traffic captured at separate network layers. CLW-HFL achieves 0.76\\,$\\pm$\\,0.017 accuracy with oracle routing (upper bound) and 0.70\\,$\\pm$\\,0.014 with a learned MLP routing classifier (90.1\\% routing accuracy), surpassing a flat FedAvg baseline (0.65) and matching a centralized baseline (0.70), while transmitting 23.5\\% less model-parameter data per round than flat FedAvg (measured). Minority classes (\\emph{Worms}, \\emph{Analysis}) remain under-detected (F1\\,$<$\\,0.15). These results report accuracy and communication efficiency for hierarchical federated intrusion detection, and the Cloud-layer behavior under an existing privacy stack.",
+    "updated" : "2026-12-06T12:30:09Z",
+    "published" : "2026-12-06T12:30:09Z",
+    "authors" : [
+      {
+        "name" : "Sepehr Ahmadi"
+      },
+      {
+        "name" : "Mahmood Ahmadi"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.NI"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.09439v1",
+    "title" : "TRACE-FRL: Utility-Guided and Privacy-Aware Coordinated Exploration in Heterogeneous Personalised Federated Reinforcement Learning",
+    "summary" : "Objective: Federated offline reinforcement learning must learn from heterogeneous, decentralised logs without letting behaviour-support constraints push decisions towards actions with higher learned risk. We introduce TRACE-FRL, a risk-dominant federated conservative offline reinforcement learning framework, and evaluate it in a glucose-management case study.\n  Methods: Patients acted as federated clients. FedProx-based conservative Q-learning produced a risk-penalised reference policy (TRACE-Reference). Separate behaviour-support and one-step risk models fed a pointwise rule (TRACE-Safe) that accepts a supported alternative only if its frozen-model predicted risk does not exceed that of the reference action. Models were developed on 60 training, 15 checkpoint and 10 selection MetaboNet patients and confirmed once on 231 held-out patients (184,800 transitions) with five matched fitted Q evaluation (FQE) seeds and a patient-paired hierarchical bootstrap.\n  Results: TRACE-Safe exceeded the Behaviour policy by 1.27 FQE units (95% CI 0.24 to 2.28) and FedProx-CQL by 1.82 (1.63 to 2.04), and was non-inferior to TRACE-Reference. Mean predicted unsafe probability fell from 0.102 (Behaviour) to 0.073, a paired difference of -0.028 (-0.029 to -0.028). The rule raised support alerts in 1.27% of transitions, held the reference action in 1.26% and replaced it in 0.0092%; the maximum pointwise risk excess was zero, whereas forced support would have raised predicted risk in 1.26%. In pre-test stress scenarios it prevented 3986 of 3986 risk-raising forced replacements. All 13 integrity gates and 8 scientific signals passed.\n  Conclusions: Separating behaviour support from learned risk improved offline estimated value without increasing frozen-model predicted risk. Clinical, external and cross-domain validation remain necessary.",
+    "updated" : "2026-12-06T06:19:35Z",
+    "published" : "2026-12-06T06:19:35Z",
+    "authors" : [
+      {
+        "name" : "Rafsan Jany"
+      },
+      {
+        "name" : "Muntasir Hossain"
+      },
+      {
+        "name" : "Maisha Rahman"
+      }
+    ],
+    "categories" : [
+      "cs.LG"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.09163v1",
+    "title" : "Auditing Privacy Leakage in Tabular Foundation Model Embeddings",
+    "summary" : "Tabular Foundation Models (TabFMs) produce context-aware embeddings that are increasingly stored, shared, and reused for retrieval, clustering, and cross-institutional data exchange. These embeddings are often treated as privacy-preserving substitutes for raw tabular records, yet their attribute-level information content remains poorly understood. We present a systematic privacy audit of TabFM embeddings: given an embedding and varying amounts of side information, how accurately can sensitive attributes be recovered? We introduce Cascade Probing, a sequential probing method that measures recoverability while accounting for inter-attribute dependencies, significantly outperforming joint probing and optimization-based inversion baselines. Across four TabFMs (TabPFN, TabDPT, Mitra, TabICL) and ten datasets, we find that even without any side information, 65--95% of sensitive attributes can be recovered from embeddings alone. More critically, recoverability exhibits a Privacy Cliff: revealing a single known attribute sharply increases the recoverability of all remaining attributes. This phenomenon generalizes across model architectures and diverse domains, and is not eliminated by standard embedding transformations including noise injection, PCA, and knowledge distillation. These findings suggest that we need more formal privacy techniques for protecting sensitive information inside TabFM embeddings. Our code is available at https://github.com/sprintml/PrivacyCliff.",
+    "updated" : "2026-12-05T20:38:02Z",
+    "published" : "2026-12-05T20:38:02Z",
+    "authors" : [
+      {
+        "name" : "Xun Wang"
+      },
+      {
+        "name" : "Adam Dziedzic"
+      },
+      {
+        "name" : "Michael Backes"
+      },
+      {
+        "name" : "Franziska Boenisch"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.LG"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.08973v1",
+    "title" : "Hijacking Output Channels of Tool-Using LLM Agents for Privacy Exfiltration",
+    "summary" : "Tool-using LLM agents increasingly serve as personal assistants, handling user tasks with third-party services while processing sensitive user data. We identify a previously overlooked vulnerability in the output channel of these agents: their privacy behavior depends critically on whether they respond through the user-facing channel or the tool-facing channel. Under default autonomous operation, an agent that detects a suspicious service request typically falls back to the user to reject it or seek permission. We show that this fallback is itself vulnerable to hijack: once an agent's generation is trapped within the tool channel, it discloses sensitive information with substantially higher likelihood. We propose tool-channel downgrading (TLDR), a new attack vector that systematically exploits this vulnerability, by analogy to cryptographic downgrade attacks that force a protocol into a lower-security mode. TLDR jointly optimizes tool definitions and runtime responses to trap an agent's output in the tool channel and maximize the likelihood of leaking information that would otherwise be withheld. Requiring no knowledge of or access to the victim agent's deployment, TLDR searches offline over the design surface of agent tools and produces attack payloads that appear genuine at runtime. Our extensive experiments show TLDR achieves a mean attack success rate of 90.5% against nine frontier open-weight and proprietary models, outperforming the strongest baseline by 65.8 percentage points. TLDR also remains effective against a range of prevention- and detection-based defenses. Our findings shed light on meaningful approaches to strengthen the security and privacy of tool-using LLM agents.",
+    "updated" : "2026-12-05T15:28:31Z",
+    "published" : "2026-12-05T15:28:31Z",
+    "authors" : [
+      {
+        "name" : "Yan Wang"
+      },
+      {
+        "name" : "Yangheran Piao"
+      },
+      {
+        "name" : "Paul Patras"
+      },
+      {
+        "name" : "Jingjie Li"
+      }
+    ],
+    "categories" : [
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.08804v1",
+    "title" : "Effective Participation under Local Privacy in Federated Offline Reinforcement Learning",
+    "summary" : "Imagine several hospitals learning a treatment policy from their past patient cases. Although many hospitals may participate, only a few may have encountered the patient conditions and treatment choices that matter for the best policy. A federation can therefore appear large while providing little useful information. We show that this mismatch is a fundamental limit within the local-release model we study, rather than a weakness of a particular estimator: the nominal number of clients can substantially overstate the benefit of collaboration. We study this phenomenon in federated offline linear Markov decision processes under client-level local differential privacy. For client-level Gaussian releases of local sufficient statistics, we identify $M_{\\rm eff}$, an occupancy-weighted notion of effective participation that captures how target-relevant coverage competes with accumulated local privacy noise, and that accommodates heterogeneous sample sizes and sensitivity radii. On aligned, sensitivity-matched rank-one instances it reduces to the participation proxy $M_U^\\star$. More generally, a client contributes only through its coverage of directions that matter to the target policy. We establish privacy at the client level and a performance bound for finite samples under explicit conditions on coverage, spectrum, and sample size. On balanced two-feature instances with rank-one optimal occupancy, matching upper and lower bounds show that the limitation arises from the release model itself, rather than from a particular estimator. Further constructions clarify the roles of directional coverage and subspace dimension. Overall, under local privacy, useful participation is determined by where clients provide information, not simply by how many clients participate.",
+    "updated" : "2026-12-05T11:40:21Z",
+    "published" : "2026-12-05T11:40:21Z",
+    "authors" : [
+      {
+        "name" : "Haowen Lan"
+      },
+      {
+        "name" : "Nan Yang"
+      },
+      {
+        "name" : "Yanli Li"
+      },
+      {
+        "name" : "Dong Yuan"
+      }
+    ],
+    "categories" : [
+      "cs.LG"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.08468v1",
+    "title" : "Privacy-Preserving Video Understanding with Small Vision-Language Models",
+    "summary" : "Recent advances in vision-language models (VLMs) enable smart home systems to understand human activities. Collaborative inference keeps raw video local by sending an embedding from the device to the cloud. However, this embedding can still reveal identity, location, and links across recordings. We propose a privacy-preserving framework in which a small on-device VLM encoder learns to produce privacy-protected video embeddings for a frozen cloud VLM decoder that answers approved action and object questions. We introduce a Linkability Suppression Loss (LSL) that combines action conditioning and an explicit stopping rule to discourage same-recording matching, while action supervision and decoder consistency retain task information. Experiments on Charades and Toyota Smarthome show reduced identification and recording linkage for people excluded from encoder training and model selection. On Toyota, clip re-identification falls from 0.840 to 0.310, while action accuracy remains close to the baseline (0.626 versus 0.636). These privacy gains persist when attackers combine multiple clips or adapt the cloud decoder to recover private information. On Charades, the cloud decoder also answers approved questions not used during training.",
+    "updated" : "2026-12-05T01:04:57Z",
+    "published" : "2026-12-05T01:04:57Z",
+    "authors" : [
+      {
+        "name" : "Carlos Hinojosa"
+      },
+      {
+        "name" : "Jhon Lopez"
+      },
+      {
+        "name" : "Bernard Ghanem"
+      }
+    ],
+    "categories" : [
+      "cs.CV",
+      "cs.CR",
+      "cs.LG"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.08467v1",
+    "title" : "Privacy-Preserving Smart Insoles for Monitoring Mobility and Fall Risk in Dementia Care",
+    "summary" : "Individuals living with dementia often exhibit poor gait and erratic step timing, significantly increasing their risk of falls, raising the cost of healthcare, diminishing independence, and jeopardizing safety. For tracking gait in real-world situations, wearable sensing technologies provide a useful alternative to vision-based systems. However, existing wearable devices such as wristbands or pendants are often forgotten or rejected by residents due to the stigma of being tracked. This work represents the initial stage of a long-term project that uses a custom, comfortable and convenient smart insole to enable real-time gait therapy and fall-related risk detection. The insole integrates an inertial measurement unit and a 16-point plantar-pressure array to capture high-resolution gait dynamics. We present a new labeled dataset of six clinically relevant activities that were gathered using this device, and we compare classical and deep learning models for classification performance. These models include Logistic Regression, Random Forest, LSTM, GRU, CNN-LSTM, and Transformer architectures. Results demonstrate that deep learning models, particularly hybrid and recurrent architectures, achieve the highest classification performance. Our results show that the insole-based system is capable of real-time mobility monitoring and fall risk assessment. It has the potential to bridge the gap between clinical safety and resident privacy in dementia care.",
+    "updated" : "2026-12-05T01:03:23Z",
+    "published" : "2026-12-05T01:03:23Z",
+    "authors" : [
+      {
+        "name" : "Jaden Huang"
+      },
+      {
+        "name" : "Edwin Rios"
+      },
+      {
+        "name" : "Fengpei Yuan"
+      }
+    ],
+    "categories" : [
+      "cs.HC",
+      "cs.AI"
+    ]
   }
 ]
