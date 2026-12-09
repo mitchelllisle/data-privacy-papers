@@ -1014,5 +1014,158 @@
       "cs.HC",
       "cs.AI"
     ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.13614v1",
+    "title" : "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+    "summary" : "We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible, against 12.9% for GLiNER2 and 16.0% for OpenAI privacy-filter, and it is the lowest of all six models we tested in every one of the 13 languages. On every benchmark we used, it leaks less than GLiNER2 and at most half as much as OpenAI privacy-filter, including on Gretel multilingual and on nor-check, a new Norwegian benchmark. It is not best everywhere: bardsai v3 wins on Gretel English, its own training distribution, and all benchmarks are synthetic. We describe a fair evaluation protocol, report paired confidence intervals, and show where Heimdal still loses.",
+    "updated" : "2026-12-08T18:04:59Z",
+    "published" : "2026-12-08T18:04:59Z",
+    "authors" : [
+      {
+        "name" : "Umair Mehmood Imam"
+      }
+    ],
+    "categories" : [
+      "cs.CL",
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.12964v1",
+    "title" : "Vertex Participation Privacy: Edge-Decoupled Node Protection",
+    "summary" : "Graph-structured data provide a powerful representation of entities and their relationships, but collecting, analysing, and releasing them raises significant privacy concerns. Differential Privacy (DP) is a framework for addressing these concerns and is typically instantiated on graphs as Edge-DP, which protects edges, or Node-DP, which protects vertices and all incident edges. While utility preservation is often manageable under Edge-DP, it remains challenging under Node-DP. At the same time, many graph analytics applications require protecting vertices while preserving as much structural information as possible. In this work, we introduce an incidence-based perspective on graph privacy and show that incidences form a fundamental structural unit from which existing graph DP notions can be recovered by managing incidence groups and cardinalities. Using this framework, we propose Vertex Participation Privacy (VPP), a privacy notion that protects vertices without necessarily treating all incident edges as private. We establish sensitivity bounds for several queries, design a VPP release mechanism, and evaluate it against state-of-the-art Node-DP methods. Results show substantial utility improvements while preserving intended privacy guarantees. Our findings establish incidences as a useful unifying primitive for graph DP, and position VPP as a practical alternative for vertex privacy-preserving graph analytics.",
+    "updated" : "2026-12-08T11:24:28Z",
+    "published" : "2026-12-08T11:24:28Z",
+    "authors" : [
+      {
+        "name" : "Nicholas D'Silva"
+      },
+      {
+        "name" : "Surya Nepal"
+      },
+      {
+        "name" : "Salil S. Kanhere"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.DB"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.12857v1",
+    "title" : "Beyond Identifiability: A Multidimensional Dataset for Human-Perceived Privacy Sensitivity in Social Media Images",
+    "summary" : "As artificial intelligence-oriented systems are increasingly used for privacy risk assessment and content moderation, a key challenge is whether they capture human-perceived privacy sensitivity beyond the visible identifiers. Existing privacy-aware approaches often focus on identifiability (e.g., faces or personal identifiers) while overlooking how location and behavioral context shape privacy judgments. To address this gap, we construct KoPSI (Korean Privacy Sensitivity Images), a dataset of 4,999 Korean social media images annotated for three ordinal dimensions (identifiability, location, and activity), along with information type labels and sharing allowance judgments. Our analysis shows that activity sensitivity has the strongest association with annotators' sharing allowance judgments, and that the three dimensions exhibit distinct distributional patterns that cannot be reduced to identifiability alone. We then evaluate whether vision-language, self-supervised, and scene-specialized models capture these dimensions under frozen-representation and fine-tuning settings. Identifiability is consistently predictable, but location sensitivity remains difficult across models and training conditions, revealing a gap between the visual cues captured by current models and the contextual privacy judgments made by annotators. These results suggest that privacy-aware AI systems should incorporate socially grounded contexts beyond visible identifiers.",
+    "updated" : "2026-12-08T10:05:54Z",
+    "published" : "2026-12-08T10:05:54Z",
+    "authors" : [
+      {
+        "name" : "Heeju Jeong"
+      },
+      {
+        "name" : "Hyeongjin Ahn"
+      },
+      {
+        "name" : "Eunil Park"
+      }
+    ],
+    "categories" : [
+      "cs.CY",
+      "cs.AI"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.12437v1",
+    "title" : "UsersFirst: A User-Centric Threat Modeling Framework for Privacy Notice and Choice",
+    "summary" : "Privacy regulations increasingly require notices and choices that are noticeable, usable, unambiguous, and free of deceptive design, yet existing privacy threat modeling frameworks offer limited guidance on evaluating them. We present UsersFirst, a user-centric threat modeling framework intended to supplement frameworks such as LINDDUN, the NIST Privacy Framework, and MITRE PANOPTIC. UsersFirst is organized around two phases. In the design phase, organizations identify the notices and choices they need to support based on regulatory requirements, corporate policies, and user expectations, and map them to touchpoints across the contexts in which users encounter a system. In the analysis phase, the resulting designs, or those of an existing system, are evaluated against a taxonomy of user-oriented threats in four categories: discovery and use, comprehension, appropriate choices, and manipulative elements. The framework lets organizations set their own risk thresholds and document their analysis and mitigations. An appendix defines each threat with evaluation questions and examples.",
+    "updated" : "2026-12-08T03:59:30Z",
+    "published" : "2026-12-08T03:59:30Z",
+    "authors" : [
+      {
+        "name" : "Norman Sadeh"
+      },
+      {
+        "name" : "Lorrie Cranor"
+      },
+      {
+        "name" : "Hana Habib"
+      },
+      {
+        "name" : "Tian Wang"
+      },
+      {
+        "name" : "Alexandra Li"
+      },
+      {
+        "name" : "Prahaldh Chandrahasan"
+      },
+      {
+        "name" : "Brooke Gong"
+      },
+      {
+        "name" : "Geetika Gopi"
+      },
+      {
+        "name" : "Anika Jain"
+      },
+      {
+        "name" : "Seo Young Ko"
+      },
+      {
+        "name" : "Ray Liu"
+      },
+      {
+        "name" : "Yash Maurya"
+      },
+      {
+        "name" : "Joanne Pon"
+      },
+      {
+        "name" : "Yanhao Qiu"
+      },
+      {
+        "name" : "Miguel Rivera-Lanas"
+      },
+      {
+        "name" : "Ziping Song"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.CY",
+      "cs.HC"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.11857v1",
+    "title" : "Copying Up to Coincidence: Sharp Prices of Novelty and Privacy in Generative Sampling",
+    "summary" : "Copying a uniformly chosen training observation is unbiased after averaging over training sets, yet novelty and privacy forbid it. We ask how much bias, in total variation between the average output law and the data law, a generator must then accept. With $n$ observations in $M$ nearly equally likely cells, a copied observation lies in a cell that holds about $1+n/M$ observations on average. When cell probabilities vary by a factor $1\\pmα$, each unit by which a generator's output cell falls short of this mean count costs worst-case bias $α/2$ to first order. Each constraint caps the mean count at a budget: it is $L(1-ν)$ for novelty $ν$ when no cell holds more than $L$ observations, $0$ when every observed cell is blocked, and $e^{\\varepsilon}n/M$ under $\\varepsilon$-differential privacy. Novelty is therefore free at first order once $n$ exceeds $M^{1-1/\\lceil 1/(1-ν)\\rceil}$, up to powers of $α$, and costs $αν/2$ when no two observations share a cell. When the budget suffices, we determine the second-order price for generators that adapt to the entire sample. Over all laws on $M$ cells, the least bias of private sampling is $C_\\star M/(n\\varepsilon)$ to leading order as $M\\to\\infty$, $\\varepsilon\\to 0$ and $n\\varepsilon/M\\to\\infty$, with $C_\\star\\approx 0.1544$; the rule that attains it adds no noise, and published rules give a constant of about $1$.",
+    "updated" : "2026-12-07T22:18:08Z",
+    "published" : "2026-12-07T22:18:08Z",
+    "authors" : [
+      {
+        "name" : "Yuda Bi"
+      },
+      {
+        "name" : "Haoming Yang"
+      },
+      {
+        "name" : "Jiaxiao Cai"
+      },
+      {
+        "name" : "Zhuolin Li"
+      },
+      {
+        "name" : "Yinghao Fang"
+      },
+      {
+        "name" : "Vince D Calhoun"
+      }
+    ],
+    "categories" : [
+      "cs.LG",
+      "stat.ML"
+    ]
   }
 ]
