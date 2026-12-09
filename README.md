@@ -2,6 +2,66 @@
 <h2>2026-12</h2>
 
 <div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.13614v1">Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Computation and Language-04E762"> <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
+  <p><b>Published on:</b> 2026-12-08T18:04:59Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Umair Mehmood Imam</p>
+    <p><b>Summary:</b> We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible, against 12.9% for GLiNER2 and 16.0% for OpenAI privacy-filter, and it is the lowest of all six models we tested in every one of the 13 languages. On every benchmark we used, it leaks less than GLiNER2 and at most half as much as OpenAI privacy-filter, including on Gretel multilingual and on nor-check, a new Norwegian benchmark. It is not best everywhere: bardsai v3 wins on Gretel English, its own training distribution, and all benchmarks are synthetic. We describe a fair evaluation protocol, report paired confidence intervals, and show where Heimdal still loses.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.12964v1">Vertex Participation Privacy: Edge-Decoupled Node Protection</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Databases-5BC0EB">
+  <p><b>Published on:</b> 2026-12-08T11:24:28Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Nicholas D'Silva, Surya Nepal, Salil S. Kanhere</p>
+    <p><b>Summary:</b> Graph-structured data provide a powerful representation of entities and their relationships, but collecting, analysing, and releasing them raises significant privacy concerns. Differential Privacy (DP) is a framework for addressing these concerns and is typically instantiated on graphs as Edge-DP, which protects edges, or Node-DP, which protects vertices and all incident edges. While utility preservation is often manageable under Edge-DP, it remains challenging under Node-DP. At the same time, many graph analytics applications require protecting vertices while preserving as much structural information as possible. In this work, we introduce an incidence-based perspective on graph privacy and show that incidences form a fundamental structural unit from which existing graph DP notions can be recovered by managing incidence groups and cardinalities. Using this framework, we propose Vertex Participation Privacy (VPP), a privacy notion that protects vertices without necessarily treating all incident edges as private. We establish sensitivity bounds for several queries, design a VPP release mechanism, and evaluate it against state-of-the-art Node-DP methods. Results show substantial utility improvements while preserving intended privacy guarantees. Our findings establish incidences as a useful unifying primitive for graph DP, and position VPP as a practical alternative for vertex privacy-preserving graph analytics.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.12857v1">Beyond Identifiability: A Multidimensional Dataset for Human-Perceived Privacy Sensitivity in Social Media Images</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Computers and Society-5BC0EB"> <img alt="Category Badge" src="https://img.shields.io/badge/Artificial Intelligence-662E9B">
+  <p><b>Published on:</b> 2026-12-08T10:05:54Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Heeju Jeong, Hyeongjin Ahn, Eunil Park</p>
+    <p><b>Summary:</b> As artificial intelligence-oriented systems are increasingly used for privacy risk assessment and content moderation, a key challenge is whether they capture human-perceived privacy sensitivity beyond the visible identifiers. Existing privacy-aware approaches often focus on identifiability (e.g., faces or personal identifiers) while overlooking how location and behavioral context shape privacy judgments. To address this gap, we construct KoPSI (Korean Privacy Sensitivity Images), a dataset of 4,999 Korean social media images annotated for three ordinal dimensions (identifiability, location, and activity), along with information type labels and sharing allowance judgments. Our analysis shows that activity sensitivity has the strongest association with annotators' sharing allowance judgments, and that the three dimensions exhibit distinct distributional patterns that cannot be reduced to identifiability alone. We then evaluate whether vision-language, self-supervised, and scene-specialized models capture these dimensions under frozen-representation and fine-tuning settings. Identifiability is consistently predictable, but location sensitivity remains difficult across models and training conditions, revealing a gap between the visual cues captured by current models and the contextual privacy judgments made by annotators. These results suggest that privacy-aware AI systems should incorporate socially grounded contexts beyond visible identifiers.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.12437v1">UsersFirst: A User-Centric Threat Modeling Framework for Privacy Notice and Choice</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Computers and Society-5BC0EB"> <img alt="Category Badge" src="https://img.shields.io/badge/HumanComputer Interaction-D91E36">
+  <p><b>Published on:</b> 2026-12-08T03:59:30Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Norman Sadeh, Lorrie Cranor, Hana Habib, Tian Wang, Alexandra Li, Prahaldh Chandrahasan, Brooke Gong, Geetika Gopi, Anika Jain, Seo Young Ko, Ray Liu, Yash Maurya, Joanne Pon, Yanhao Qiu, Miguel Rivera-Lanas, Ziping Song</p>
+    <p><b>Summary:</b> Privacy regulations increasingly require notices and choices that are noticeable, usable, unambiguous, and free of deceptive design, yet existing privacy threat modeling frameworks offer limited guidance on evaluating them. We present UsersFirst, a user-centric threat modeling framework intended to supplement frameworks such as LINDDUN, the NIST Privacy Framework, and MITRE PANOPTIC. UsersFirst is organized around two phases. In the design phase, organizations identify the notices and choices they need to support based on regulatory requirements, corporate policies, and user expectations, and map them to touchpoints across the contexts in which users encounter a system. In the analysis phase, the resulting designs, or those of an existing system, are evaluated against a taxonomy of user-oriented threats in four categories: discovery and use, comprehension, appropriate choices, and manipulative elements. The framework lets organizations set their own risk thresholds and document their analysis and mitigations. An appendix defines each threat with evaluation questions and examples.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.11857v1">Copying Up to Coincidence: Sharp Prices of Novelty and Privacy in Generative Sampling</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Machine Learning-662E9B"> 
+  <p><b>Published on:</b> 2026-12-07T22:18:08Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Yuda Bi, Haoming Yang, Jiaxiao Cai, Zhuolin Li, Yinghao Fang, Vince D Calhoun</p>
+    <p><b>Summary:</b> Copying a uniformly chosen training observation is unbiased after averaging over training sets, yet novelty and privacy forbid it. We ask how much bias, in total variation between the average output law and the data law, a generator must then accept. With $n$ observations in $M$ nearly equally likely cells, a copied observation lies in a cell that holds about $1+n/M$ observations on average. When cell probabilities vary by a factor $1\pmα$, each unit by which a generator's output cell falls short of this mean count costs worst-case bias $α/2$ to first order. Each constraint caps the mean count at a budget: it is $L(1-ν)$ for novelty $ν$ when no cell holds more than $L$ observations, $0$ when every observed cell is blocked, and $e^{\varepsilon}n/M$ under $\varepsilon$-differential privacy. Novelty is therefore free at first order once $n$ exceeds $M^{1-1/\lceil 1/(1-ν)\rceil}$, up to powers of $α$, and costs $αν/2$ when no two observations share a cell. When the budget suffices, we determine the second-order price for generators that adapt to the entire sample. Over all laws on $M$ cells, the least bias of private sampling is $C_\star M/(n\varepsilon)$ to leading order as $M\to\infty$, $\varepsilon\to 0$ and $n\varepsilon/M\to\infty$, with $C_\star\approx 0.1544$; the rule that attains it adds no noise, and published rules give a constant of about $1$.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
   <h3><a href="http://arxiv.org/abs/2612.10721v1">The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy in Mixture-of-Experts Inference</a></h3>
   <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
   <p><b>Published on:</b> 2026-12-07T09:53:48Z</p>
@@ -1165,67 +1225,6 @@ A chain-rule transfer inequality converts a bound on $I(W;A)$ into an upper boun
     <summary>More Details</summary>
     <p><b>Authors:</b> Tunahan Parlayıcı, Erchan Aptoula, Yücel Saygın</p>
     <p><b>Summary:</b> Published face-privacy methods report protection above 90% against black-box recognition models. That number comes from an evaluation protocol with two independent defects, reported in a measure that cannot size either one. The input is wrong: methods published since 2022 feed the network the whole photograph, or a detector's box, where deployed systems detect, align to a landmark template and crop. Re-scoring the same files through a realistic front end costs a standard transfer attack 56% of its dodging protection and a budget-allocating attack 7%, with no image regenerated. The measure is wrong: that loss is a difference of success rates, so it saturates, moving by 8.2x over a budget sweep while the effect beneath it moves by 1.34x. We therefore report the paired cosine shift, in which both thresholds cancel algebraically, so the input defect holds without committing to a calibration. Measured that way it is 2.2x and 10.7x larger on three unseen recognizers, and at matched budget it reverses the L-infinity transfer ranking: the one surveyed method that aligns at evaluation gains 0.18 where MI-FGSM loses 0.05. The cause is a resampling mismatch, not perturbation lost outside the crop; optimising through a differentiable alignment operator largely removes it, adding +24 to +58 points on unseen recognizers and a commercial system, with a residual on one of them. The thresholds are wrong: the four constants inherited since 2021 hold the false-accept rate near its nominal 1% on aligned crops but admit 2.3-5.4% on whole images, with an opposite-signed bias across dodging and impersonation, the two tasks reported side by side. Differentiable alignment and gallery scoring are not new: the first generation of this literature used both, and we show what dropping them cost.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2611.21590v1">The Provenance-Privacy Paradox: Can Private Cloud Compute (PCC) Prove That Apple Reference Images Are Not Used for Learning?</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
-  <p><b>Published on:</b> 2026-11-16T18:56:06Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Mohammad I. Husain, Viet Nguyen</p>
-    <p><b>Summary:</b> Apple Reference Image (ARI) combines camera-sensor signatures, Secure Enclave attestation (SEP), cryptographic timestamp bounds, Private Cloud Compute (PCC), and a final post-quantum signature to establish photographic provenance. PCC is central to this process because it validates the secure digital negative and develops authenticated raw sensor measurements into a reference JPEG. Although the secure digital negative is encrypted during transmission, the authorized PCC workload must process the raw pixels in plaintext. This requirement creates a provenance-privacy paradox: cloud processing strengthens the provenance guarantee while giving an Apple-authorized, machine-learning-capable workload access to valuable, hardware-authenticated raw imagery. We argue that workload attestation and transparency-log inclusion verify software identity and authorization but do not, by themselves, prove that an authorized workload cannot learn from or retain information derived from the photograph.
-  We implement this counterexample in a Python- and Docker-based experimental testbed that models relevant ARI and PCC functions. Across 27 public-domain photographs, a baseline workload and a learning-enabled workload both passed the same verification checks and returned byte-for-byte identical JPEGs. However, the learning-enabled workload retained a first-layer gradient of approximately 48 KB from which its 64 x 64 input was reconstructed with a maximum absolute per-pixel error of 6 x 10^-8. The additional processing overhead was small relative to image decoding and processing. These results do not demonstrate that Apple currently trains on ARI photographs or reproduce production PCC, but identify non-learning and non-retention as independently verifiable assurance requirements.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2611.21494v1">Location Privacy for ISAC Systems: Rate, Sensing, and Privacy Tradeoff</a></h3>
-  
-  <p><b>Published on:</b> 2026-11-16T17:59:06Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Umair Ali Khan, Lester Ho, Holger Claussen, Mark F. Flanagan, Chinmoy Kundu</p>
-    <p><b>Summary:</b> In this paper, we design a beamformer for transmitter location privacy in an integrated sensing and communication (ISAC) system, where the transmitter communicates with a receiver while sensing a point target. We adopt the direction-of-arrival obfuscation power ratio (DoA-OPR), the ratio of the received power in a prescribed fake direction to that in the actual direction, as the location privacy metric. To design the beamformer, we formulate an achievable rate maximization problem subject to constraints on total transmit power, target sensing, location privacy, and the number of data streams. The resulting problem is nonconvex and is addressed through an eigenmode-selection and power-allocation framework. To reduce the computational complexity of the solution, we develop strategies that eliminate infeasible candidate solutions. Furthermore, we propose a fake angle selection technique in which the transmit power for target sensing aids location privacy. Numerical results illustrate the achievable rate-sensing-privacy tradeoff and show that the proposed fake angle selection technique performs better than the random fake angle selection technique.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2611.21694v1">TIBECG: Temporal Information Bottleneck for Lead-Specific Demographic Privacy in ECG Waveform Release</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Machine Learning-662E9B"> <img alt="Category Badge" src="https://img.shields.io/badge/Artificial Intelligence-662E9B"> <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> 
-  <p><b>Published on:</b> 2026-11-16T11:24:17Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Tsai-Min Chen, Jun Seita</p>
-    <p><b>Summary:</b> Transmitting an electrocardiogram (ECG) waveform can expose demographic information beyond an intended diagnostic task. We evaluate TIBECG, an architectural temporal information bottleneck, on individual leads extracted from hospital twelve-lead recordings. A 2,302,337-parameter processor varies its latent length while retaining the same nine-score consistency objective, without age or sex labels in protector fitting. Across 6,386 recordings, ten folds, 12 leads and 21 lengths, retrospective selections retained at least 95% of each lead's clean macro-F1. Their weaker age/sex interval gain exceeded the best eligible conventional transformation on all leads, by a median 22.08 percentage points. The implemented sampling-rate comparison shows that direct downsampling usually suppresses demographic inference more strongly but at a larger loss of diagnostic utility, whereas TIBECG favors utility preservation. Selection stability also varies by lead. Lower latent Kullback-Leibler (KL) divergence does not reliably rank residual sex leakage at a fixed length. These findings support lead-specific evaluation of waveform processing, not validated consumer deployment or expert-readable reconstruction. When the waveform-input diagnostic classifier is hosted as part of a proprietary cloud service rather than deployed on the device, waveform transmission is required to obtain its scores.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2611.20389v1">Where the Evidence Lives: Measuring Privacy and Diagnosability of Exported AI-Agent Traces</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
-  <p><b>Published on:</b> 2026-11-16T01:34:02Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Chang Xu, Hao Wang, Gedi Zhou, Junyuan Tan</p>
-    <p><b>Summary:</b> Execution traces help diagnose AI-agent failures, but sharing them can expose customer identities. For example, detecting that an agent handled the wrong customer's records requires knowing whether the records belong to the requested customer, but not necessarily knowing who that customer is. Our executable benchmark measures what a trace export reveals and whether a proposed repair restores the correct output in synthetic multi-tenant workflows. Conventional redaction can remove evidence needed for repair while leaving encoded identifiers recoverable. Two exports preserve ownership comparisons by reporting the match as a comparison fact or by using pseudonyms consistent within each execution. Both preserve the original diagnostic program's repairs. The tested identifier matchers identify no requested customer from either export. An independently written program produces correct outputs on 39 of 42 faulty cases with comparison facts and on all 42 with execution-scoped pseudonyms. Row counts still expose identities. With prior knowledge of customers' row counts, an attacker uniquely identifies the requested customer in 97 of 240 executions under each of the 15 export policies. Removing selected counters from the comparison-fact export stops this attack and preserves the original program's repairs. The benchmark lets engineers test what their diagnostic program can repair and what an attacker can still infer from the same export.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2611.20223v1">Understanding Users' Security, Privacy, and Trust Concerns in Healthcare AI Systems</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Computers and Society-5BC0EB">
-  <p><b>Published on:</b> 2026-11-15T19:43:10Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Tushar Nayan, Mohammed Al Duniawi, Song Fang, Aokun Chen, Arjun Arunasalam, Ruimin Sun</p>
-    <p><b>Summary:</b> Artificial intelligence is increasingly integrated into healthcare systems, from clinical information retrieval to workflow automation and decision support, which introduces new security, privacy, and trust risks with direct implications for patient care. While prior work has examined these risks from technical and regulatory perspectives, less is known about how these risks are naturally discussed in online communities. To address this gap, we conduct a large-scale analysis of 14 medical communities on Reddit and extract 6,514 relevant posts. Through systematic qualitative coding and LLM-assisted classification, we investigate concerns expressed in healthcare AI discussions, their prevalence, and how they evolve over time. Our analysis reveals that users perceive healthcare AI as expanding traditional healthcare trust boundaries and attack surfaces through integrations with electronic health records, third-party services, cloud platforms, and automated clinical workflows. Posts express concerns about over-privileged access to sensitive records, opaque data flows, unauthorized secondary use, and unsafe automation can amplify the consequences of errors and misuse. We identify four attitudes toward these risks: exploring questions of accountability and harm, cautiously accepting AI with stronger safeguards, skepticism about system trustworthiness, and resignation to growing data exposure and automation. Longitudinal analysis shows that SP&T discussions have increased significantly, with shifts coinciding with major healthcare AI deployments, privacy incidents, and regulatory developments. These findings illuminate changing trust relationships and data-governance challenges, informing the design and governance of safer, more transparent, and accountable healthcare AI systems.</p>
   </details>
 </div>
 
