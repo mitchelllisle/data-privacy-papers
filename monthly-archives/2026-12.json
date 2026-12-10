@@ -1167,5 +1167,144 @@
       "cs.LG",
       "stat.ML"
     ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.15112v1",
+    "title" : "What You Type Is What Leaks: Privacy in Federated Training of GUI Agents",
+    "summary" : "Federated learning is proposed for training GUI agents because users' screens and keystrokes stay on their devices; we ask what the shared model and the server can still read. Across a three-platform federated split with 9 to 99 clients, two vision-language backbones and the logs of 83 real users, we find that GUI agents memorise what users type, not what they see. A typed secret ranks first among 101 candidates in its owner's model in 54 of 54 cases, while the same secret copied from the task, shown on the screen or left in the action history is indistinguishable from one never trained on. One property of gradient training explains this: the push a token receives vanishes as the model comes to predict it, so only output the agent cannot predict from its input is memorised. Federated averaging dilutes this memory for users of the global model, but not for the server, which sees each client's update and, from single-row gradients or a replay of the round, can read inputs as well. Because the tokens at risk are those a public model finds unlikely, a client can find them before training. On the three-platform split, leaving them out of the loss removed all 17 secrets planted ten times from the global model's top five (11-13 undefended) at no step-success cost beyond retraining noise, whereas dropping all typed text costs 15 points on typing steps and record-level DP-SGD at $\\varepsilon = 8$ costs 13 points on one client.",
+    "updated" : "2026-12-09T15:06:49Z",
+    "published" : "2026-12-09T15:06:49Z",
+    "authors" : [
+      {
+        "name" : "Qijia Chen"
+      },
+      {
+        "name" : "Tianjian Hao"
+      },
+      {
+        "name" : "Yuanbing Ouyang"
+      },
+      {
+        "name" : "Pritom Kumar Das"
+      },
+      {
+        "name" : "Pan Hui"
+      },
+      {
+        "name" : "Giulio Jacucci"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.AI"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.14300v1",
+    "title" : "STRATA: Certified Per-Subpopulation Privacy Bounds for Long-Tail Vision under Differential Privacy",
+    "summary" : "Vision models trained on sensitive, long-tailed data are protected by differential privacy, which reports a single privacy level for the whole dataset. Whether that protection reaches the rare classes as tightly as the common ones is not checked, although those classes are often the ones that matter most. We introduce STRATA, a stratified one-run audit that certifies a privacy lower bound for each subpopulation, and a detection-power theory that states when that certificate is informative. The fewer examples a group has, the less power the audit has, so a weak result on the rare tail can reflect the audit's limited power rather than the tail's safety. The certificate is a per-decile privacy bound, valid across all deciles at once under arbitrary dependence. STRATA pairs it with a cheap, reference-free proxy that shows the direction of leakage. The tail memorises more than the head, a 2.4x gap on CIFAR-100-LT that holds across four DP optimizers and exceeds the certified privacy disparity. The certified bound shows how much, wherever the audit has the power to measure it. On the small tail it starts low and rises toward the proxy's ordering as more shadow models are added, on CIFAR-100-LT and Tiny-ImageNet-LT, with ImageNet-100-LT as a larger-scale feasibility check. STRATA thereby finds, at a given shadow budget, the privacy level below which the audit can no longer certify the rarest classes, the ones that most need protection.",
+    "updated" : "2026-12-09T04:18:40Z",
+    "published" : "2026-12-09T04:18:40Z",
+    "authors" : [
+      {
+        "name" : "Sabari Shanmugam"
+      },
+      {
+        "name" : "Nick Barnes"
+      },
+      {
+        "name" : "Jing Zhang"
+      },
+      {
+        "name" : "Kerry Taylor"
+      }
+    ],
+    "categories" : [
+      "cs.LG",
+      "cs.CV"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.14070v1",
+    "title" : "CoINA: Bridging Privacy and Performance in Multi-Domain Service Function Chain Partitioning with Communication-Native Attention",
+    "summary" : "Service function chain partitioning (SFCP) is a fundamental orchestration problem in multi-domain 6G networks. High-quality deployment strategies are easiest to find with full visibility into each domain's detailed information, including real-time resource utilization, topology, and local policies. However, domains are independently operated and, due to business confidentiality and administrative autonomy, do not disclose this information to external orchestrators. Orchestrators must therefore operate on coarse or aggregated information, which creates partial observability and often leads to suboptimal decisions. Existing multi-agent reinforcement learning approaches learn from limited observations, while Split Learning (SL) transforms private states into intermediate features. Nevertheless, a performance gap remains under limited information exchange, and split representations may still be vulnerable to reconstruction attacks. We propose Communication-Native Attention (CoINA), a privacy-preserving framework that distributes cross-attention computation between the orchestrator and participating domains. Each domain locally extracts request-conditioned information, while the orchestrator receives only the resulting attention logits for decision-making. By baking communication directly into the neural architecture, CoINA preserves decision-relevant information without exposing private domain states. Experiments on real-world topologies show that CoINA achieves performance close to the full-information reference while substantially improving resistance against private-information reconstruction attacks, effectively balancing orchestration accuracy and privacy in multi-domain 6G networks.",
+    "updated" : "2026-12-08T22:56:40Z",
+    "published" : "2026-12-08T22:56:40Z",
+    "authors" : [
+      {
+        "name" : "Cyril Shih-Huan Hsu"
+      },
+      {
+        "name" : "Chrysa Papagianni"
+      }
+    ],
+    "categories" : [
+      "cs.LG",
+      "cs.DC",
+      "cs.NI"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.14671v1",
+    "title" : "Minimax Linear Recovery with Public and Private Communication under Concentrated Differential Privacy",
+    "summary" : "An encoder observes a vector $s$ and sends a public message and a private message to a decoder that estimates $As$ for a fixed matrix $A$. Each message has its own bit budget. The public message and any shared public randomness together satisfy $ρ$-zero-concentrated differential privacy. We measure worst-case expected squared error on a Euclidean ball and require privacy on the whole input space. For $0<ρ\\le1/4$, we determine the minimax risk up to absolute constants for all singular values of $A$ and all pairs of nonnegative integer budgets. The rate is the larger of two terms. The first is the squared resolution of the task ellipsoid at the total bit budget. The second is a capped energy sum over the singular directions after reverse water filling at the private bit budget. For the lower bound, we choose a product prior by solving a spectral allocation problem. For the upper bound, we quantize a public estimate in the metric given by this allocation, then send a private correction. For fixed problem parameters, the minimum cost as the target error $E$ tends to zero is $(c_s d/2)\\log_2(1/E)+O(1)$, where $c_s$ is the cost per private bit and $d$ is the rank of $A$. A bounded public budget suffices to attain this leading term. Finite probability tables and a fixed number of random bits suffice for the same risk rate and privacy guarantee.",
+    "updated" : "2026-12-08T08:14:13Z",
+    "published" : "2026-12-08T08:14:13Z",
+    "authors" : [
+      {
+        "name" : "Qiushuang Liu"
+      },
+      {
+        "name" : "Ning Zhang"
+      }
+    ],
+    "categories" : [
+      "cs.IT",
+      "math.FA"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.07555v2",
+    "title" : "Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts",
+    "summary" : "People interact with large language models (LLMs) across many turns about sensitive topics such as medical conditions, legal disputes, and workplace problems. Each prompt can look harmless on its own, but the prompts together often reveal a fixed secret. Existing defenses, from sensitive-word removal to formal single-turn privacy mechanisms, treat each prompt in isolation and do not bound this sequence-level leakage. We ask how much a mechanism can limit what a whole session reveals, and whether a mechanism that runs one turn at a time can get close to that limit.\n  We formalize this setting as fixed-secret sequential obfuscation. At each turn a mechanism releases a prompt drawn from a public candidate set. An adversary who knows the mechanism watches the whole sequence and updates its guess about the secret. The goal is to bound the privacy leakage of the whole session, not of any single prompt. We propose two mechanisms: a globally optimal mechanism whose complexity grows exponentially with the number of turns, and a sequential mechanism that optimizes one turn at a time. It stays practically deployable but is only locally optimal. We prove that its per-turn constraints still imply a lower bound on the adversary's final error over the whole session.\n  We test our methods on biomedical and legal question-answering tasks. The guarantee covers the mechanism's selection among public candidate prompts. The sequential mechanism keeps the Bayes-optimal adversary close to the prior floor, improves the privacy-utility tradeoff over simple rewrites and single-constraint mechanisms, and stays within a few percent of the globally optimal mechanism's utility cost.",
+    "updated" : "2026-12-09T14:15:06Z",
+    "published" : "2026-12-04T14:31:28Z",
+    "authors" : [
+      {
+        "name" : "Ahmad Mohammadi"
+      },
+      {
+        "name" : "Ivan Habernal"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.AI",
+      "cs.CL"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.06451v2",
+    "title" : "Understanding the Divergence Between Human and Synthetic Participants in Privacy Research",
+    "summary" : "LLM-based synthetic audiences are increasingly proposed as substitutes or complements to human participants, but their fidelity across different forms of evidence remains uncertain. We conduct a replication-style evaluation of a smart-home privacy experiment using 130 participant-matched LLM agents across five models and three persona-grounding strategies (15 configurations). We assess fidelity at three levels: response distributions, experimental manipulation effects, and structural relationships among survey constructs. Configurations that approximate population-level distributions do not necessarily reproduce individual responses or blocking decisions. Some match the direction of human experimental effects but distort their magnitudes or produce saturated responses; importantly, all four effects in the human benchmark are non-significant. Structural fidelity is difficult to establish: only six configurations yield proper structural equation model solutions, with varying agreement in path coefficients and mediation. Injecting participant-specific pre-treatment responses improves continuous-response fidelity without consistent behavioral or structural gains. Our findings support evaluating synthetic audiences against the particular empirical claims they are intended to inform rather than treating them as general human substitutes.",
+    "updated" : "2026-12-08T19:28:57Z",
+    "published" : "2026-12-03T19:22:50Z",
+    "authors" : [
+      {
+        "name" : "Md Rokonuzzaman Reza"
+      },
+      {
+        "name" : "Eren Celebi"
+      },
+      {
+        "name" : "William G. S. Vinning"
+      },
+      {
+        "name" : "Reza Ghaiumy Anaraky"
+      }
+    ],
+    "categories" : [
+      "cs.HC"
+    ]
   }
 ]
