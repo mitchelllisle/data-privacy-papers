@@ -3059,5 +3059,30 @@
       "cs.CR",
       "cs.HC"
     ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.00074v3",
+    "title" : "Polaris-Mist: Fast Reversible Privacy Gateways for Enterprise Cloud LLM and Agent Workflows",
+    "summary" : "Engineering, legal, and finance teams increasingly send internal code logs, contracts, and client records to external cloud large language model (LLM) services and tool-using agents. To prevent data leakage without disrupting routine workflows, organizations need an inline data-loss-prevention (DLP) gateway that replaces personally identifiable information (PII), live software secrets, and multi-sentence commercial clauses with consistent placeholders within tens of milliseconds, and restores the original values when authorized responses return. Existing defenses fail to satisfy these requirements jointly: rule engines and short-span extractors miss multi-sentence business clauses, generative LLM scrubbers require seconds per document and remain vulnerable to prompt injection, and recent methods that convert causal LLMs into taggers by removing causal masks across all layers degrade pretrained recognition of unseen identifier formats while coupling code false-positive control with contract recall. We present Polaris-Mist, an inline reversible privacy gateway built for this workload. Polaris-Mist normalizes visual look-alikes and ligatures in a separate detection copy without altering the user's raw multilingual text, detects sensitive spans using either a compact native bidirectional encoder (Polaris-Mist-1B) or a selectively unmasked model (Polaris-Mist-8B) that keeps lower layers causal and opens only upper layers, applies separate score offsets for code secrets and prose clauses before sequence decoding, and hashes normalized names under a session key so stateless servers maintain multi-turn references while blocking leaks to external tools.",
+    "updated" : "2026-12-10T04:34:41Z",
+    "published" : "2026-11-30T08:02:08Z",
+    "authors" : [
+      {
+        "name" : "Jinyuan Liu"
+      },
+      {
+        "name" : "Zhicheng Zhao"
+      },
+      {
+        "name" : "Xinyi Han"
+      },
+      {
+        "name" : "Ziwen Ma"
+      }
+    ],
+    "categories" : [
+      "cs.LG",
+      "cs.CL"
+    ]
   }
 ]
