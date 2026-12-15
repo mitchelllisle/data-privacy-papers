@@ -3084,5 +3084,26 @@
       "cs.LG",
       "cs.CL"
     ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2611.38652v2",
+    "title" : "\"Where You Are Changes What You Get\": How Geography Shapes Web Security and Privacy",
+    "summary" : "Web applications underpin essential global and regional services, yet their security and privacy (S&P) guarantees may differ across regions. That is, users browsing the same website from different countries may experience different risks. Unfortunately, our understanding of the Web across geographies is skewed, as prior studies largely focused on a) globally ranked websites alone and b) a single vantage point. They may therefore misrepresent the S&P guarantees and the risks that Web users actually experience. To address this, we investigate how geography influences the client-side S&P posture of Web applications. First, we propose a sampling strategy that includes both global and regionally popular websites for individual countries. Then, we observe different client-side S&P signals from these websites -- deployed HTTP headers, 3rd-party JavaScript inclusion and execution, 3rd-party tracking, and browser fingerprinting -- through visiting them on physically located machines. Our results reveal significant variation in users' S&P experiences across geographies. The same set of global websites treats users in different countries differently: nearly 1/4 third-party script inclusions on global websites differ depending on the user's country, only 38-50% of websites load the same 3rd-party trackers for any two countries, and WebRTC fingerprinting increases by 15x for some countries over others. Likewise, regional websites deploy security-related HTTP headers at rates comparable to global websites, but their effective policies diverge sharply. They also embed regional third parties that global websites never load. Our findings reveal substantial geographic influence on Web S&P measurements, beyond \"server-side lottery\" effects. Finally, we discuss divergent trends, their potential causes, and suggestions for improved future measurements.",
+    "updated" : "2026-12-13T18:46:49Z",
+    "published" : "2026-11-28T08:46:46Z",
+    "authors" : [
+      {
+        "name" : "Salim Chouaki"
+      },
+      {
+        "name" : "Shubham Agarwal"
+      },
+      {
+        "name" : "Sandra Siby"
+      }
+    ],
+    "categories" : [
+      "cs.CR"
+    ]
   }
 ]
