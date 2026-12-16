@@ -1727,5 +1727,45 @@
       "cs.DB",
       "cs.LG"
     ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.24138v1",
+    "title" : "Refusal Displacement: Open Questions in Measuring Cross-System AI Harm While Protecting Children's Privacy",
+    "summary" : "AI safety evaluations and child-safety regulations generally assess individual AI systems or providers. Yet harm could accumulate across a child's interactions with multiple AI systems without being apparent in any single provider's records. We use refusal displacement to describe a child responding to an AI system's safety refusal by continuing the same request or conversation with another AI system. If refusal displacement occurs, the first provider may record a successful refusal without knowing that the child continued the request elsewhere. A provider's safety metrics could improve while harm across the ecosystem rises. Persistent cross-provider linkage could make children's trajectories visible, but it would also create durable records of their sensitive interactions. We argue that population-level child-safety measurement should exclude persistent cross-provider linkage. We compare six measurement designs by the evidence each could provide and its main privacy or validity constraint, and pose seven open questions about measuring cumulative cross-system harm while protecting children's privacy.",
+    "updated" : "2026-12-15T10:04:12Z",
+    "published" : "2026-12-15T10:04:12Z",
+    "authors" : [
+      {
+        "name" : "G. Jake Chanenson"
+      }
+    ],
+    "categories" : [
+      "cs.HC",
+      "cs.CY"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.23838v1",
+    "title" : "PrivGate: On-Device Disclosure Control against Cumulative Privacy Leakage in LLM Conversations",
+    "summary" : "LLM-based conversational agents are increasingly used for diverse tasks via cloud-hosted services, exposing users to privacy risks when sensitive contextual information is disclosed. In multi-turn interactions, disclosures that pose limited risk in isolation can accumulate into identifying profiles and make sensitive information attributable to a specific user. Existing prompt-side data-minimization methods largely process each request independently and therefore overlook this cross-turn risk. To address this challenge, we present PrivGate, an on-device disclosure-control layer that performs task-grounded data minimization under cumulative privacy constraints. It evaluates candidate disclosures against a compact ledger of prior releases along two axes, identifiability and potential harm, producing a task-preserving minimized prompt or blocking transmission when no feasible release exists. In a controlled cross-turn attack evaluation over 170 six-turn conversations, PrivGate markedly delays identity resolution across turns and reduces final unique identity resolution and sensitive attribution from 91.% for both metrics in the unprotected setting to 9.4% and 7.1%, respectively, substantially outperforming two prompt-side baselines without cross-turn tracking. It preserves 97.2% of unprotected accuracy on MedQA and 90.2% of unprotected utility on PUPA while removing all annotated task-irrelevant privacy facts. Deployment experiments demonstrate reliable local semantic analysis across several compact models, with mean end-to-end pipeline latencies of 0.95--2.67 s per turn on a laptop GPU. In agent-based simulations, interventions occur in 10.4% of user turns, most affected sessions resume, and extended sessions reach their objectives. These results support the effectiveness and on-device feasibility of session-aware disclosure control under the evaluated settings.",
+    "updated" : "2026-12-15T06:27:05Z",
+    "published" : "2026-12-15T06:27:05Z",
+    "authors" : [
+      {
+        "name" : "Yaxuan Xie"
+      },
+      {
+        "name" : "Pengcheng Xia"
+      },
+      {
+        "name" : "Liu Wang"
+      },
+      {
+        "name" : "Haoyu Wang"
+      }
+    ],
+    "categories" : [
+      "cs.CR"
+    ]
   }
 ]
