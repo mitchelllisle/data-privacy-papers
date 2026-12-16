@@ -2,6 +2,30 @@
 <h2>2026-12</h2>
 
 <div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.24138v1">Refusal Displacement: Open Questions in Measuring Cross-System AI Harm While Protecting Children's Privacy</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/HumanComputer Interaction-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Computers and Society-5BC0EB">
+  <p><b>Published on:</b> 2026-12-15T10:04:12Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> G. Jake Chanenson</p>
+    <p><b>Summary:</b> AI safety evaluations and child-safety regulations generally assess individual AI systems or providers. Yet harm could accumulate across a child's interactions with multiple AI systems without being apparent in any single provider's records. We use refusal displacement to describe a child responding to an AI system's safety refusal by continuing the same request or conversation with another AI system. If refusal displacement occurs, the first provider may record a successful refusal without knowing that the child continued the request elsewhere. A provider's safety metrics could improve while harm across the ecosystem rises. Persistent cross-provider linkage could make children's trajectories visible, but it would also create durable records of their sensitive interactions. We argue that population-level child-safety measurement should exclude persistent cross-provider linkage. We compare six measurement designs by the evidence each could provide and its main privacy or validity constraint, and pose seven open questions about measuring cumulative cross-system harm while protecting children's privacy.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.23838v1">PrivGate: On-Device Disclosure Control against Cumulative Privacy Leakage in LLM Conversations</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
+  <p><b>Published on:</b> 2026-12-15T06:27:05Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Yaxuan Xie, Pengcheng Xia, Liu Wang, Haoyu Wang</p>
+    <p><b>Summary:</b> LLM-based conversational agents are increasingly used for diverse tasks via cloud-hosted services, exposing users to privacy risks when sensitive contextual information is disclosed. In multi-turn interactions, disclosures that pose limited risk in isolation can accumulate into identifying profiles and make sensitive information attributable to a specific user. Existing prompt-side data-minimization methods largely process each request independently and therefore overlook this cross-turn risk. To address this challenge, we present PrivGate, an on-device disclosure-control layer that performs task-grounded data minimization under cumulative privacy constraints. It evaluates candidate disclosures against a compact ledger of prior releases along two axes, identifiability and potential harm, producing a task-preserving minimized prompt or blocking transmission when no feasible release exists. In a controlled cross-turn attack evaluation over 170 six-turn conversations, PrivGate markedly delays identity resolution across turns and reduces final unique identity resolution and sensitive attribution from 91.% for both metrics in the unprotected setting to 9.4% and 7.1%, respectively, substantially outperforming two prompt-side baselines without cross-turn tracking. It preserves 97.2% of unprotected accuracy on MedQA and 90.2% of unprotected utility on PUPA while removing all annotated task-irrelevant privacy facts. Deployment experiments demonstrate reliable local semantic analysis across several compact models, with mean end-to-end pipeline latencies of 0.95--2.67 s per turn on a laptop GPU. In agent-based simulations, interventions occur in 10.4% of user turns, most affected sessions resume, and extended sessions reach their objectives. These results support the effectiveness and on-device feasibility of session-aware disclosure control under the evaluated settings.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
   <h3><a href="http://arxiv.org/abs/2612.22609v1">Learning Deep Sufficient Representation with Privacy Guarantee</a></h3>
    <img alt="Category Badge" src="https://img.shields.io/badge/Machine Learning-662E9B"> 
   <p><b>Published on:</b> 2026-12-14T16:21:07Z</p>
@@ -1198,30 +1222,6 @@ A chain-rule transfer inequality converts a bound on $I(W;A)$ into an upper boun
     <summary>More Details</summary>
     <p><b>Authors:</b> Jaydip Sen, Subhasis Dasgupta</p>
     <p><b>Summary:</b> This chapter examines the principles and emerging research directions for building secure, privacy-preserving, and resilient Edge Artificial Intelligence (Edge AI) systems. As intelligence shifts from centralized clouds to distributed edge environments, challenges arise in ensuring data integrity, privacy, and reliable operation under adversarial and uncertain conditions. The chapter analyzes Edge AI architectures, emphasizing the expanded attack surface due to heterogeneous devices, resource constraints, and dynamic networks. It reviews core security mechanisms, including hardware-rooted trust, zero-trust models, secure communication, and attestation. Privacy-preserving approaches, such as federated learning, secure aggregation, and differential privacy, enable collaborative intelligence without centralized data sharing. Resilience strategies, including fault tolerance, adversarial robustness, and adaptive orchestration, are also explored. Case studies from smart cities, autonomous vehicles, healthcare, and industrial IoT illustrate practical trade-offs. The chapter advocates a holistic, cross-layer design integrating security, privacy, and resilience for trustworthy edge intelligence.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2611.30260v1">Privacy-Enhanced Distributed Sensing Network via Causal-Order Switching and Probe Squeezing</a></h3>
-  
-  <p><b>Published on:</b> 2026-11-23T08:24:58Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Zhaotong Cui, Binke Xia, Yuxiang Yang, Hongjing Li, Jingzheng Huang, Guihua Zeng</p>
-    <p><b>Summary:</b> As sensor networks become more interconnected, sensitive information sharing among multiple users poses potential risks of information leakage, making privacy protection a critical challenge. To address this challenge, we quantify network privacy using the maximum information leakage ratio (MILR) and propose a protocol that enhances privacy through causal-order switching and probe squeezing. Causal-order switching harnesses intrinsic network propagation dynamics for privacy encoding, while probe squeezing suppresses information leakage through quantum channels and increases the information available for estimating the global parameter. These mechanisms enable an asymptotic exponential enhancement on the privacy with the squeezing rate. We experimentally demonstrate this mechanism in distributed beam-tilt sensing using spatially structured light without requiring nonclassical light sources. Our work identifies intrinsic network propagation dynamics as a resource for privacy protection and opens a new avenue for continuous-variable sensing networks that combine high precision with enhanced privacy.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2611.30038v1">Super-Multiplicativity of the Noncommutative Minimum and Applications to Quantum Privacy and Hypothesis Testing</a></h3>
-   <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Information Theory-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Machine Learning-662E9B"> <img alt="Category Badge" src="https://img.shields.io/badge/Statistics Theory-D91E36">
-  <p><b>Published on:</b> 2026-11-23T04:46:01Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Theshani Nuradha, Sujeet Bhalerao, Christoph Hirche, Mark M. Wilde, Mingze Xu</p>
-    <p><b>Summary:</b> The hockey-stick divergence is a fundamental distinguishability measure in quantum information theory. It characterizes quantum differential privacy and determines the optimal error probability of binary quantum hypothesis testing with arbitrary priors. We study how it behaves on tensor-product states. To this end, we consider the noncommutative minimum $m(A,B):=(\mathrm{Tr}[A]+\mathrm{Tr}[B]-\|A-B\|_1)/2$ of positive semidefinite operators, which reduces to $\sum_x\min\{a_x,b_x\}$ when $A$ and $B$ commute, and we prove that it is super-multiplicative, i.e., $m(A\otimes C,B\otimes D)\ge m(A,B)\,m(C,D)$. As a consequence, we establish a sub-additivity property of the hockey-stick divergence on product states, in which the parameters of the individual systems are multiplied, and no additional prefactor appears. We show that this bound is tight, also for noncommuting states, and that it is strict for faithful states whenever at least two of the divergences are positive. Using this, we obtain sub-additivity of the Datta-Leditzky divergences, a parallel composition theorem for quantum differentially private channels under product neighboring inputs with at most linear degradation of the privacy parameters, and a sharp sub-additivity property of the hypothesis-testing relative entropy normalized by the acceptance probability. Finally, we apply the same tools to symmetric binary quantum hypothesis testing. We determine the exact prefactor of the quantum Chernoff bound for every pair of noncommuting states satisfying mild conditions including a nonlattice condition and, under a quantitative version of this condition, the full asymptotic expansion to every fixed order in $1/n$, with explicitly computable coefficients. As a consequence, we determine the sample complexity of symmetric binary quantum hypothesis testing up to one sample, as the error probability tends to zero.</p>
   </details>
 </div>
 
