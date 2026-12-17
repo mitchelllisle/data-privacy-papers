@@ -1767,5 +1767,208 @@
     "categories" : [
       "cs.CR"
     ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.27171v1",
+    "title" : "InstantProtect: Zero-Shot Facial Privacy Protection via Identity-Anchored Dual Guidance",
+    "summary" : "Facial Recognition (FR) technology is widely used in large-scale image retrieval systems, which allow users to upload facial photos and retrieve a vast amount of online contents related to that individual. This technology not only infers identity but may also expose users' digital footprints (such as social media activities, private photos, and news reports), thereby raising serious privacy concerns. In this context, the existing anti-facial recognition methods aim to protect user privacy by modifying facial images to prevent malicious retrieval and recognition. To further address this challenge, we introduce InstantProtect, a training-free method that is designed to protect facial privacy from FR systems. InstantProtect mainly consists of two components. Latent ID-Shifting Guidance (LISG) generates robust adversarial samples with target identity by manipulating the diffusion process of a latent diffusion model. Besides, Structural Masked Attention Guidance (S-MAG) introduces additional guidance ensuring the preservation of visual fidelity of initial identity to maintain overall appearance. By leveraging both guidance mechanisms, InstantProtect effectively shields an individual's identity against the unauthorized FRs while maintaining high image fidelity. Our experiments demonstrate that InstantProtect achieves competitive protection performance with transferability across various FRs, flexibility in impersonation of arbitrary identity and high-speed image generation compared with the state-of-the-arts. All images used in this work are from public datasets.",
+    "updated" : "2026-12-16T18:44:08Z",
+    "published" : "2026-12-16T18:44:08Z",
+    "authors" : [
+      {
+        "name" : "Dong Han"
+      },
+      {
+        "name" : "Yong Li"
+      },
+      {
+        "name" : "Joachim Denzler"
+      }
+    ],
+    "categories" : [
+      "cs.CV"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.26761v1",
+    "title" : "HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services",
+    "summary" : "Distributed machine learning methods like Federated Learning (FL) and Split Learning (SL) meet the growing demands of processing large-scale datasets under privacy restrictions. Recently, FL and SL are combined in hybrid SL-FL (SFL) frameworks to exploit both methods' advantages to facilitate ubiquitous intelligence in the Internet of Things (IoT), for example, smart finance. Despite its significant impact on the performance and costs of SFL, model decomposition that splits an ML model into the client-server pair has not been sufficiently studied, especially for SFL in a large-scale dynamic IoT environment. In this paper, we propose a new SFL framework HSFL with lightweight model decomposition method to offload a part of model training to the edge server. Specifically, we develop a method for estimating the training latency of HSFL and design a metric for measuring privacy leakage in HSFL, based on which we formulate model decomposition in HSFL as an optimization problem with privacy protection as a constraint. Then, we transform the formulated problem into a contextual bandit problem and design an efficient algorithm to solve it. We have conducted thorough evaluations of the proposed HSFL framework through extensive experiments on a prototype testbed and a simulation platform. The experimental results validate the superiority of HSFL over the state-of-the-art benchmarks in terms of training latency, efficiency, scalability, and privacy protection.",
+    "updated" : "2026-12-16T15:16:38Z",
+    "published" : "2026-12-16T15:16:38Z",
+    "authors" : [
+      {
+        "name" : "Ruijun Deng"
+      },
+      {
+        "name" : "Xin Du"
+      },
+      {
+        "name" : "Zhihui Lu"
+      },
+      {
+        "name" : "Qiang Duan"
+      },
+      {
+        "name" : "Shih-Chia Huang"
+      },
+      {
+        "name" : "Jie Wu"
+      }
+    ],
+    "categories" : [
+      "cs.LG"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.25925v1",
+    "title" : "Privacy-Preserving Multi-Agent Reinforcement Learning for Fair Peer-to-Peer Energy Trading in Community Microgrids",
+    "summary" : "The objective of this study is to train peer-to-peer (P2P) trading agents for a community microgrid with a formal privacy guarantee for household data and a fairness term in the reward. The proposed method, DPF-MAPPO, pretrains a shared multi-agent policy on public household data. It then fine-tunes the policy on the participants' data with clipped, noised and securely aggregated updates, a Kolm--Pollak fairness reward and a KL anchor to the pretrained policy. A Rényi accountant gives an $(\\varepsilon,δ)$ guarantee for each household-day, and a proof shows that a reward based on Jain's index pays above-average savers to save less. Tests used Ausgrid household data, 2026--27 New South Wales tariffs and two IEEE European low-voltage feeders. For 20 participants over a test year, DPF-MAPPO at $\\varepsilon=4$ cut bills by $16.1\\pm1.0\\%$, against $12.4\\%$ for multi-agent proximal policy optimisation and $14.8\\%$ for its independent variant ($p\\le0.02$). No household paid more than without trading. Utility was unchanged for $\\varepsilon$ from 1 to 8, and a membership-inference attack stayed at chance level. Savings rose to $20.5\\%$ at 100 participants without voltage violations. Public pretraining carried most of the benefit, and private fine-tuning kept it at no measurable cost.",
+    "updated" : "2026-12-16T05:21:48Z",
+    "published" : "2026-12-16T05:21:48Z",
+    "authors" : [
+      {
+        "name" : "Moslem Uddin"
+      },
+      {
+        "name" : "Huadong Mo"
+      },
+      {
+        "name" : "Daoyi Dong"
+      }
+    ],
+    "categories" : [
+      "eess.SY"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.25604v1",
+    "title" : "Continual Counting on Unbounded Streams with User-Level Differential Privacy",
+    "summary" : "Private continual counting is a fundamental problem in differential privacy, where the goal is to release accurate running counts of a stream of sensitive bits while preserving privacy. We study this problem on unbounded streams under user-level differential privacy. In this setting, the stream length is not known in advance, and each user may contribute multiple bits over time, with privacy protecting all their contributions jointly. We adapt the infinite lower-triangular Toeplitz factorizations of Jacobsen and Fawaz (NeurIPS 2025) to the multiple-participation setting and derive bounds on their error. We further represent the doubling trick of Chan et al. (2011) as an infinite matrix factorization and show that a carefully tuned variant achieves asymptotically optimal error among matrix factorization mechanisms under multiple participation. Finally, we prove lower bounds for both general matrix factorization mechanisms and lower-triangular Toeplitz factorizations. In particular, we show that getting the optimal leading constant on unbounded streams under multiple participation comes at an unavoidable cost in accuracy at short horizons, compared to factorizations designed specifically for those horizons.",
+    "updated" : "2026-12-15T23:13:46Z",
+    "published" : "2026-12-15T23:13:46Z",
+    "authors" : [
+      {
+        "name" : "Joel Daniel Andersson"
+      },
+      {
+        "name" : "Pavel Arkhipov"
+      },
+      {
+        "name" : "Ben Jacobsen"
+      },
+      {
+        "name" : "Nikita Kalinin"
+      },
+      {
+        "name" : "Lena Wurzinger"
+      }
+    ],
+    "categories" : [
+      "cs.DS"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.25584v1",
+    "title" : "Digital Privacy",
+    "summary" : "We study the incentives of a digital business to collect and protect users' data. The users' data the business collects improve the service it provides to consumers, but they may also be accessed, at a cost, by strategic third parties in a way that harms users, imposing endogenous users' privacy costs. We characterize how the revenue model of the business shapes its optimal data strategy: collection and protection of users' data. A business with a more data-driven revenue model will collect more users' data and provide more data protection than a similar business that is more usage-driven. Consequently, if users have small direct benefit from data collection, then more usage-driven businesses generate larger consumer surplus than their more data-driven counterparts (the reverse holds if users have large direct benefit from data collection). Relative to the socially desired data strategy, the business may over- or under-collect users' data and may over- or under-protect it. Restoring efficiency requires a two-pronged regulatory policy, covering both data collection and data protection; one such policy combines a minimal data protection requirement with a tax proportional to the amount of collected data. We finally show that existing regulation in the US, which focuses only on data protection, may even harm consumer surplus and overall welfare.",
+    "updated" : "2026-12-15T22:41:52Z",
+    "published" : "2026-12-15T22:41:52Z",
+    "authors" : [
+      {
+        "name" : "Itay P. Fainmesser"
+      },
+      {
+        "name" : "Andrea Galeotti"
+      },
+      {
+        "name" : "Ruslan Momot"
+      }
+    ],
+    "categories" : [
+      "econ.TH"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.25773v1",
+    "title" : "Privacy risks and glycaemic fidelity of synthetic continuous glucose monitoring data",
+    "summary" : "Publicly available continuous glucose monitoring (CGM) data can support diabetes research, but even synthetic records may reveal information about the patients used to generate them. Obfuscation may mitigate this risk but reduces clinical utility, so fidelity and patient-level privacy require joint evaluation. We developed CGM-FM, a flow-matching generator with auxiliary imputation, and evaluated it in a cohort of 506 people with type 1 diabetes across three release settings. CGM-FM achieved higher fidelity than published baselines and closely reproduced clinically relevant glycaemic characteristics. We also developed a patient-level membership inference audit testing whether synthetic data reveal an individual's participation in generator training. Among 13 patients with atypical glycaemic profiles and 13 matched controls, membership was detected in only 1--3 patients per setting for CGM-FM, compared with 14--20 for DiM-TS, the highest-fidelity published baseline. High clinical fidelity can therefore coexist with low membership detectability, but fidelity alone cannot establish patient-level privacy.",
+    "updated" : "2026-12-15T07:49:00Z",
+    "published" : "2026-12-15T07:49:00Z",
+    "authors" : [
+      {
+        "name" : "Ling Cheng"
+      },
+      {
+        "name" : "Kexin Wei"
+      },
+      {
+        "name" : "Yidan Sun"
+      },
+      {
+        "name" : "Anna Bird"
+      },
+      {
+        "name" : "Vivek Mohan"
+      },
+      {
+        "name" : "Nick Oliver"
+      },
+      {
+        "name" : "Anil Anthony Bharath"
+      },
+      {
+        "name" : "Viktor Schlegel"
+      }
+    ],
+    "categories" : [
+      "q-bio.QM",
+      "cs.LG"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.12964v2",
+    "title" : "Vertex Participation Privacy: Edge-Decoupled Node Protection",
+    "summary" : "Graph-structured data provide a powerful representation of entities and their relationships, but collecting, analysing, and releasing them raises significant privacy concerns. Differential Privacy (DP) is a framework for addressing these concerns and is typically instantiated on graphs as Edge-DP, which protects edges, or Node-DP, which protects vertices and all incident edges. While utility preservation is often manageable under Edge-DP, it remains challenging under Node-DP. At the same time, many graph analytics applications require protecting vertices while preserving as much structural information as possible. In this work, we introduce an incidence-based perspective on graph privacy and show that incidences form a fundamental structural unit from which existing graph DP notions can be recovered by managing incidence groups and cardinalities. Using this framework, we propose Vertex Participation Privacy (VPP), a privacy notion that protects vertices without necessarily treating all incident edges as private. We establish sensitivity bounds for several queries, design a VPP release mechanism, and evaluate it against state-of-the-art Node-DP methods. Results show substantial utility improvements while preserving intended privacy guarantees. Our findings establish incidences as a useful unifying primitive for graph DP, and position VPP as a practical alternative for vertex privacy-preserving graph analytics.",
+    "updated" : "2026-12-16T05:00:08Z",
+    "published" : "2026-12-08T11:24:28Z",
+    "authors" : [
+      {
+        "name" : "Nicholas D'Silva"
+      },
+      {
+        "name" : "Surya Nepal"
+      },
+      {
+        "name" : "Salil S. Kanhere"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.DB"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.05277v2",
+    "title" : "Model-Dependent Input Perturbation for Softmax Regression: Per-Query Differential Privacy and Random In-Context Learning",
+    "summary" : "Model-as-a-service inference is commonly applied in the field of Large Language Models (LLMs), requiring users to send input to a potentially untrusted service provider, which brings privacy concerns of the input. Differential Privacy (DP) is the \\textit{de facto} standard of privacy protection, to guarantee the aforementioned input DP, input and output (logits) perturbation methods were proposed, while the connections between them are rarely studied. In this paper, focusing on softmax regression, the core of attention (key component of modern LLMs), we formulate Per-Query DP (PQDP) and propose Model-Dependent Input Perturbation (MDIP) method to guarantee input DP. We prove that MDIP is equivalent to output perturbation for the model release, and simultaneously protects the transmitted input under the $d_{\\mathcal{X}}$ privacy regime. Furthermore, we connect MDIP with In-Context Learning (ICL) and propose model-dependent upper and lower label transformation bounds by introducing Jacobian, to the best of our knowledge, they are the first non-exponential upper bound without dimension, radius and perturbation magnitude assumptions and the first quantitative lower bound. Besides, we bring randomness to traditional deterministic ICL, and analyze the distribution of label transformation, under Gaussian, Laplace, and general isotropic random noise settings. Meanwhile, we show that the demonstration label DP, a vital problem in ICL, can be guaranteed by our proposed MDIP method, and the privacy budget can be diluted by our proposed the model-internal aggregation.",
+    "updated" : "2026-12-16T08:01:23Z",
+    "published" : "2026-12-03T09:00:04Z",
+    "authors" : [
+      {
+        "name" : "Yilin Kang"
+      },
+      {
+        "name" : "Jian Li"
+      },
+      {
+        "name" : "Yong Liu"
+      },
+      {
+        "name" : "Jian Yang"
+      }
+    ],
+    "categories" : [
+      "cs.AI"
+    ]
   }
 ]
