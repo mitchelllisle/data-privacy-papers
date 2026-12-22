@@ -2329,5 +2329,366 @@
       "cs.AI",
       "cs.LG"
     ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.35274v1",
+    "title" : "Federated Multi-Relational Data Synthesis with Differential Privacy",
+    "summary" : "Traditional differentially private data synthesis algorithms predominantly assume centralized access to the protected data. This assumption overlooks the practical setting in which data is horizontally partitioned across multiple clients. If clients synthesize their data independently, combining their synthetic datasets may yield a biased estimate of the global data distribution. Existing private data synthesis algorithms for the federated setting focus on single-relation databases. In practice, databases usually contain multiple relations, and analyses of these databases depend on the re-lationships between records across relations. In this paper, we adapt PrivPetal, a state-of-the-art algorithm for differ- entially private relational data synthesis, to the federated setting. We propose two variants, both of which keep source records at the clients. In the trusted-server setting, the server receives exact client summaries and adds noise to their sum. In the honest-but-curious server setting, the server follows the protocol but may use the messages it receives to infer information about individual groups. Each client therefore adds noise before transmission to protect each parent and its dependent records. We evaluate both variants on California census, Instacart, and AirBnB database, using centralized PrivPetal as a baseline for within-relation fidelity and the accuracy of aggregate queries across linked relations. On California census, both variants achieve a median relative query error of at most $2\\times$ that of centralized PrivPetal across all privacy budgets.",
+    "updated" : "2026-12-21T17:22:51Z",
+    "published" : "2026-12-21T17:22:51Z",
+    "authors" : [
+      {
+        "name" : "Gauri Pradhan"
+      },
+      {
+        "name" : "Antti Koskela"
+      },
+      {
+        "name" : "Tejas Kulkarni"
+      }
+    ],
+    "categories" : [
+      "cs.DB",
+      "cs.LG"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.35017v1",
+    "title" : "MotionLeak: Assessing Motion-Based Privacy Leakage in the Age of Multimodal Large Language Models",
+    "summary" : "In daily life, humans inevitably leak physical motion cues, such as hand movements while writing, finger shifts while typing, and lip articulation while speaking. Although specialized attack models have long proved these unavoidable side channels exploitable, they now enter a new paradigm driven by general-purpose multimodal large language models (MLLMs) with rapidly emerging intelligence and video-analysis capabilities. This naturally raises an urgent question: given only an ordinary video clip and a plain prompt, can an off-the-shelf MLLM now reconstruct concealed text in a zero-shot manner? To systematically expose this emerging threat, we introduce MotionLeak, the first auditing framework for MLLM motion side-channel leakage. We recorded five people writing, typing, and speaking aloud a set of 20 messages in Chinese, English, or both. For each message, we held the person and wording fixed across tasks while varying the available visual and acoustic cues. We evaluated GPT-6.3-Astra, Qwen3-Omni, and Ming-Lite-Omni-1.5 on 20 messages across 12 observation conditions. For handwriting, Qwen and Ming recovered messages verbatim only when the writing was legible. Even with the page and pen tip hidden, GPT-6.3-Astra transcribed 15 of 20 messages exactly from silent video of the writer's hand and pen barrel. For typing, only GPT-6.3-Astra recovered complete messages. It transcribed 10 of 20 exactly from recordings made 2-3 meters away with the typist's hands visible, the keystrokes audible, and the screen out of view. For silent speech, none of the three models recovered a complete message, even from close-ups of the speaker's lips. We recommend shielding hand and pen movements from view and minimizing keystroke noise when writing or typing sensitive information, whether in public or on a video call.",
+    "updated" : "2026-12-21T15:27:20Z",
+    "published" : "2026-12-21T15:27:20Z",
+    "authors" : [
+      {
+        "name" : "Haojie Wu"
+      },
+      {
+        "name" : "Tianshuo Cong"
+      }
+    ],
+    "categories" : [
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.34805v1",
+    "title" : "FraudZero: Taxonomy-Guided Privacy-Preserving Aggregation for Cross-Institution Fraud Reporting",
+    "summary" : "Financial institutions hold detailed fraud records but face privacy and commercial constraints when sharing them. We present FraudZero, an application architecture that combines shared fraud-category definitions with verifiable distributed aggregation functions (VDAFs) for cross-institution statistical reporting. Institutions locally encode predefined fraud measurements and submit secret-shared inputs to independently operated aggregators; an authorised collector reconstructs only the aggregate result. The prototype uses Prio3 with three aggregators and supports bounded sums and Boolean counts. We evaluate workloads of 10--10,000 synthetic inputs and distinguish per-input cryptographic costs from the sequential-submission overhead of the benchmark harness. At 10,000 inputs, measured end-to-end throughput is 17.1 inputs/s for sum and 10.0 inputs/s for count under this sequential harness; these results are not estimates of concurrent production capacity. The contribution is a domain-specific reporting architecture and a distributed implementation study, not a new VDAF construction. We identify limitations concerning taxonomy consistency, small-cohort inference, reporting truthfulness, and the absence of realistic multi-category and concurrent-deployment experiments.",
+    "updated" : "2026-12-21T13:47:40Z",
+    "published" : "2026-12-21T13:47:40Z",
+    "authors" : [
+      {
+        "name" : "William J. Buchanan"
+      },
+      {
+        "name" : "Jamie Gilchrist"
+      },
+      {
+        "name" : "Nanik Ramchandani"
+      }
+    ],
+    "categories" : [
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.34639v1",
+    "title" : "Protection on Whose Terms? Participatory Enactment and Co-Design for Security, Safety, and Privacy in Romantic AI",
+    "summary" : "Romantic AI users are often stigmatized as lonely or vulnerable, and positioned as subjects to be managed through top-down security, safety, and privacy (SSP) interventions. Yet users also seek safer environments on their own terms. What, then, does protection look like from their perspective? We conducted four participatory workshops with 16 romantic AI users, combining enactment and co-design. Our findings show that welcoming AI initiative does not imply consent to all AI behaviors; externally imposed protection can become relational harm; users seek agency in shaping protection; and protection requires coordination and mutual constraint across actors. We synthesize participants' proposals into six design directions, including designing for relational continuity, differentiating safeguards by age and context, giving users meaningful control over data, and making platforms reachable and accountable. We discuss implications of user-informed SSP and participatory approaches to romantic AI protection.",
+    "updated" : "2026-12-21T12:17:29Z",
+    "published" : "2026-12-21T12:17:29Z",
+    "authors" : [
+      {
+        "name" : "Rongjun Ma"
+      },
+      {
+        "name" : "Shijing He"
+      },
+      {
+        "name" : "Xue Xiao"
+      },
+      {
+        "name" : "Adam Jenkins"
+      },
+      {
+        "name" : "Xiao Zhan"
+      },
+      {
+        "name" : "Jose Such"
+      }
+    ],
+    "categories" : [
+      "cs.HC"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.34609v1",
+    "title" : "Pure privacy for structured problems in polynomial time",
+    "summary" : "We study pure differentially private (DP) estimation and optimization problems with low-rank or sparse structure. Information-theoretically, the privacy cost of these problems scales with the small intrinsic dimension of the underlying structure. Existing algorithms face a tension: higher-dimensional convex relaxations enable efficient computation but incur privacy costs scaling with the larger ambient dimension, whereas working directly in the intrinsic dimension loses convexity. We resolve this tension with polynomial-time algorithms whose privacy cost scales with the intrinsic dimension, obtaining the following results.\n  (1) For the two-community stochastic block model, we achieve $\\varepsilon$-edge-DP weak recovery for every fixed $\\varepsilon>0$ above the Kesten-Stigum threshold, and strong recovery when the signal-to-noise ratio diverges.\n  (2) For MaxCut on $m$-edge graphs of $τ$-threshold rank at most $r$, we achieve additive error $O(τm)$ under $\\varepsilon$-edge-DP in time $n^{O(r/τ^2)}$ when the average degree $d$ satisfies $\\varepsilon d\\geΩ(r/τ^3)$.\n  (3) For estimating a $k$-sparse Gaussian mean of norm at most $R$, we achieve error $α$ under $\\varepsilon$-DP with $\\widetilde{O}(k^2/α^2+k/(α\\varepsilon)+k\\log R/\\varepsilon)$ samples.\n  (4) For list-decodable mean estimation in $\\mathbb{R}^d$ with inlier fraction $α<1/2$ and mean norm at most $R$, we output $O(1/α)$ candidates under $\\varepsilon$-DP with optimal error using $\\widetilde{O}(d/α+d\\log R/(\\varepsilonα^5))$ samples for bounded covariance.\n  The key ingredient behind all our results is a sketch-and-decode framework that runs the exponential mechanism over low-dimensional linear sketches of a convex relaxation and applies a public decoder using restricted isometry. It also recovers optimal pure-DP guarantees for query release, including two-way marginals.",
+    "updated" : "2026-12-21T11:58:22Z",
+    "published" : "2026-12-21T11:58:22Z",
+    "authors" : [
+      {
+        "name" : "Hongjie Chen"
+      },
+      {
+        "name" : "Deepak Narayanan Sridharan"
+      },
+      {
+        "name" : "David Steurer"
+      }
+    ],
+    "categories" : [
+      "cs.DS",
+      "cs.LG",
+      "math.ST",
+      "stat.ML"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.34531v1",
+    "title" : "Best-of-Both-Worlds Bandits under Global Differential Privacy",
+    "summary" : "Best-of-both-worlds bandit algorithms exploit stochastic losses while retaining worst-case guarantees against adversarial losses, without knowing the environment in advance. Achieving this adaptivity under differential privacy requires balancing efficient learning and adversarial robustness within a fixed privacy budget. We introduce Private Detect-and-Switch (PrivDaS), which extends the detect-and-switch approach of Bubeck and Slivkins (COLT 2012) to private bandit learning. PrivDaS combines private successive elimination with tests for consistency with stochastic losses, continues to sample and monitor eliminated arms, and switches to a private adversarial algorithm when a test fails. Our construction controls the privacy cost across elimination, monitoring, and switching. For $K$ arms over $T$ rounds, PrivDaS satisfies pure global $ε$-differential privacy and has expected regret \\[ O\\bigg((\\log^2 T)\\sqrt{\\frac{KT}ε}+\\frac{1}ε\\bigg) \\quad\\text{and}\\quad O\\bigg( \\sum_{i:Δ_i>0} \\frac{(\\log T)\\bigl(1+\\log(1/Δ_i)\\bigr)} {\\min\\{Δ_i,ε\\}} \\bigg) \\] against oblivious adversaries and in stochastic environments, respectively, where $ε$ is the privacy parameter and $Δ_i$ is the suboptimality gap of arm $i$. These bounds recover, up to additional logarithmic factors in the inverse gaps and the horizon, the gap-dependent stochastic guarantee of Azize and Basu (NeurIPS 2022) and the adversarial guarantee of Asi, Raman, and Talwar (ICML 2025), previously obtained by algorithms designed separately for the two environments. To our knowledge, PrivDaS is the first bandit algorithm to achieve best-of-both-worlds regret guarantees under global differential privacy.",
+    "updated" : "2026-12-21T11:06:56Z",
+    "published" : "2026-12-21T11:06:56Z",
+    "authors" : [
+      {
+        "name" : "Keqin Chen"
+      },
+      {
+        "name" : "Yulian Wu"
+      },
+      {
+        "name" : "Canzhe Zhao"
+      },
+      {
+        "name" : "Vincent Y. F. Tan"
+      }
+    ],
+    "categories" : [
+      "cs.LG",
+      "cs.IT"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.34285v1",
+    "title" : "Exact Asymptotic Efficiency under Differential Privacy",
+    "summary" : "Differential privacy changes both how precisely a population quantity can be estimated and which statistic is best to release. We determine exact local asymptotic minimax constants for differentiable targets in regular, fixed-dimensional models under quadratic loss and pure or approximate central differential privacy with vanishing privacy parameters.\n  We derive a limiting privacy profile that compares release laws even for perturbations outside the sampling model. When privacy dominates, the exact scalar constant over all private estimators is the squared total variation modulus times an explicit optimal noise variance. The same modulus determines the minimum sensitivity for matching the target to first order, and the corresponding noisy average attains the bound. At a fixed privacy scale, the leading constant can vary with the balance between the multiplicative and additive privacy terms.\n  When sampling and privacy errors are comparable, we characterize the exact constant through Gaussian count experiments. Privacy-preserving reconstruction from cell labels transfers the count lower bound to all private estimators, and calibrated count releases attain it. We recover the Fisher information bound when sampling dominates and give closed forms for bounded means, categorical contrasts, and joint stratified binary rates.",
+    "updated" : "2026-12-21T08:33:06Z",
+    "published" : "2026-12-21T08:33:06Z",
+    "authors" : [
+      {
+        "name" : "T. Tony Cai"
+      },
+      {
+        "name" : "Yicheng Li"
+      }
+    ],
+    "categories" : [
+      "math.ST"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.34091v1",
+    "title" : "Understanding Differential Privacy Guarantees in Split Vertical Federated Learning",
+    "summary" : "Vertical federated learning (VFL) enables parties holding different features about the same users to train a joint model by exchanging intermediate results rather than their raw data. In this setting, differential privacy (DP) can limit the information disclosed through these exchanges. However, in VFL, data held by different parties may be statistically dependent. These dependencies can persist after encoding, allowing an attacker to infer private data from representations released by other parties, particularly when protection levels are heterogeneous. We demonstrate this risk through a reconstruction attack, which motivates a closer examination of privacy guarantees in VFL. To clarify their scope, we develop a framework for formalizing privacy guarantees across common VFL settings. We introduce a unified framework of adjacency relations in VFL, covering different protection granularities and types of changes, including settings with partially observed users. Building on this framework, we study noise calibration for VFL protocols that release intermediate embeddings. Our analysis of linear releases then reveals that the cost of differential privacy strongly depends on how representations are combined: at a fixed privacy budget, the required noise can exhibit sublinear to linear growth with the number of protected fragments. Experiments on tabular and image datasets confirm these predicted calibration gaps, providing a common basis for analyzing the scope and cost of DP guarantees across embedding-based VFL protocols. We also examine existing split-VFL mechanisms and compare their utility under matched user-level embedding privacy budgets.",
+    "updated" : "2026-12-21T06:03:21Z",
+    "published" : "2026-12-21T06:03:21Z",
+    "authors" : [
+      {
+        "name" : "Maxime Cacace-Soret"
+      },
+      {
+        "name" : "Takao Murakami"
+      },
+      {
+        "name" : "Isao Echizen"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.LG"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.33000v1",
+    "title" : "The Price of Privacy over Gaussian Multiple-Access Channels",
+    "summary" : "Two databases that store the same library can transmit a requested file coherently when both know its index. Can they retain the full rate while hiding the index from each database? We study one-round private information retrieval over a real Gaussian multiple-access channel with unit gains and equal power constraints. We prove that privacy strictly reduces the retrieval capacity for every positive power and every library of at least two independent files. The proof gives the receiver a noisy copy of one transmission. Privacy limits how much this copy can reveal about the requested file, while subtracting it from the channel output removes one transmitter. We optimize the variance of the genie noise and its covariance with the channel noise and derive a simpler closed-form bound that is asymptotically optimal within this family at high power. Together with an existing lattice scheme, the converse shows that the loss converges to one bit per real channel use as the number of files and the signal-to-noise ratio jointly tend to infinity.",
+    "updated" : "2026-12-20T08:11:38Z",
+    "published" : "2026-12-20T08:11:38Z",
+    "authors" : [
+      {
+        "name" : "Or Elimelech"
+      },
+      {
+        "name" : "Asaf Cohen"
+      }
+    ],
+    "categories" : [
+      "cs.IT"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.32968v1",
+    "title" : "DiTCloak: Protecting Facial Privacy Against Personalized Text-to-Image Diffusion Transformers via Unlearnable Examples",
+    "summary" : "Diffusion Transformers (DiTs) increasingly serve as denoising backbones for modern text-to-image (T2I) models. Their adoption in subject personalization, however, enables publicly shared portraits to be learned and reproduced without permission. Unlearnable examples (UEs) seek to mitigate this by applying concealed perturbations before image release. Yet prior approaches largely inherit objectives developed for U-Net architectures, leaving Transformer block designs in DiTs largely unexplored. Accordingly, we present DiTCloak, which optimizes perturbations at both the latent diffusion and DiT structural levels. At the latent diffusion level, we study how guidance interacts across VAE encoding and diffusion prediction, revealing that guiding both toward a shared target pattern is more effective, thereby motivating our target-guided dual alignment objective. At the DiT structural level, token relation anchoring reshapes inter-token dependencies according to the target pattern, limiting the learning of subject-specific local structure. Meanwhile, we disrupt multi-head attention within Transformer blocks to impair visual information aggregation in DiTs, forming the multi-head attention reorientation objective. Together, these objectives are optimized by alternating surrogate adaptation with projected gradient descent (PGD). Experiments on CelebA-HQ and VGGFace2 across diverse personalization schemes and DiT architectures demonstrate that DiTCloak outperforms nine state-of-the-art defenses in protection performance.",
+    "updated" : "2026-12-20T07:32:30Z",
+    "published" : "2026-12-20T07:32:30Z",
+    "authors" : [
+      {
+        "name" : "Xianlong Wang"
+      },
+      {
+        "name" : "Shijia Zhou"
+      },
+      {
+        "name" : "Zeyu Ye"
+      },
+      {
+        "name" : "Hangtao Zhang"
+      },
+      {
+        "name" : "Li Zeng"
+      },
+      {
+        "name" : "Ziqi Zhou"
+      },
+      {
+        "name" : "Leo Yu Zhang"
+      },
+      {
+        "name" : "Xiaohua Jia"
+      }
+    ],
+    "categories" : [
+      "cs.CV"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.32707v1",
+    "title" : "When Privacy Controls Do Not Control: Measuring Observable Gaps Between Interface Choice and Technical Effect",
+    "summary" : "Privacy interfaces are often evaluated by whether users can find, understand, and activate controls. Yet usable controls may still fail to produce client-visible effects consistent with the privacy boundary they communicate. We introduce privacy-control enforceability, a measurement concept for evaluating whether activating a privacy control changes observable system behavior. We operationalize it through a before/after/revisit audit connecting interaction events to network requests, client-side state, identifier persistence, timing, and revisit continuity. In a Tranco-seeded audit, only 15.1% of 4,861 successfully evaluated controls show full observable enforcement, while 64.6% show partial enforcement. We analyze unresolved controls separately rather than treating them as cases of non-enforcement. We also identify recurring interface--effect breakdowns including pre-choice activity, delayed enforcement, partial subsystem coverage, residual state persistence, and revisit continuity. These findings motivate evaluating privacy controls as accountable interaction points whose client-visible effects should be observable, timely, and verifiable.",
+    "updated" : "2026-12-20T01:25:50Z",
+    "published" : "2026-12-20T01:25:50Z",
+    "authors" : [
+      {
+        "name" : "Haoze Guo"
+      },
+      {
+        "name" : "Ziqi Wei"
+      }
+    ],
+    "categories" : [
+      "cs.HC",
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.32043v1",
+    "title" : "Privacy Has Memory: Cross-Step Numerical State Leakage in Mixed-Precision Differentially Private Training",
+    "summary" : "Differentially private stochastic gradient descent (DP-SGD) bounds single-record influence by clipping per-example gradients to an $\\ell_2$ norm threshold $C$ and adding Gaussian noise. Low-precision recipes for FP8, Blackwell NVFP4, and FP16 can keep unclipped, un-noised statistics outside the accounted transcript, such as delayed absolute-maximum (amax) ring buffers and dynamic loss scales, or share one per-tensor scale across a minibatch. A single step-0 record alters scaling on benign batches for up to $H_{\\mathrm{buf}}$ future steps, bypassing clipping and defeating per-step Poisson subsampling amplification. We prove an exact Gaussian privacy profile for frozen transcripts and a constructive $Ω(\\sqrt{H_{\\mathrm{buf}}})$ lower bound, analyze shared-trigger subsampling, and give sufficient isolation conditions. On an NVIDIA RTX PRO 5000 Blackwell GPU, linear-layer witnesses yield hidden separation $R_{\\mathrm{hidden}}/C = 2.773 \\pm 0.135$ (FP8 delayed, $H_{\\mathrm{buf}}=128$; $7.842 \\pm 0.598$ at $1024$) and $6.416 \\pm 0.313$ (NVFP4 delayed, $128$; $9.138 \\pm 0.439$ at $256$, inflating subsampled $\\varepsilon$ at $q=0.01$ by $602.5\\times$). On 28-layer Qwen2.5-7B-Instruct, replacing one ordinary WikiText-2 record breaks the $2C$ bound at $H_{\\mathrm{buf}}=32$ through $96=3H_{\\mathrm{buf}}$ steps ($5.837$ FP8, $12.700$ NVFP4; $6.128$ and $13.619$ on MedMCQA). Under adaptive DP-SGD at nominal replace-one $\\varepsilon=3.0$, white-box LLR auditing reaches ROC-AUC $0.744$ (FP8) and $0.820$ (NVFP4), and $0.922$ ($p=4.28\\times 10^{-11}$) vs. $0.477$ null with shared $θ_1$. Stateless per-row FP8 (RowWise) measures $0.000$ leakage across all audits while matching or exceeding delayed FP8 in MedMCQA perplexity ($10.150$ vs. $10.230$ at nominal $\\varepsilon=8$) and throughput ($3,179.0$ vs. $3,120.7$ tok/s).",
+    "updated" : "2026-12-19T07:41:32Z",
+    "published" : "2026-12-19T07:41:32Z",
+    "authors" : [
+      {
+        "name" : "Daniel Commey"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.LG"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.31537v1",
+    "title" : "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+    "summary" : "The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behaviors. While Large Language Models (LLMs) offer conversational capabilities, their clinical deployment is limited by unreliable protocol adherence and privacy concerns. We introduce a Privacy-First Multi-Agent Virtual Counselor that operationalizes SBIRT by treating LLMs as protocol-driven generators governed by an explicit state machine, rather than autonomous decision-makers. Our blackboard-based architecture orchestrates specialized agents for screening such as AUDIT (Alcohol Use Disorders Identification Tests) and DAST (Drug Abuse Screening Test), motivational interviewing, and crisis response, achieving 97.2% protocol accuracy and 98.8% crisis detection recall on 500 simulated profiles. We address data se- curity through a Hybrid Privacy Architecture combining server- side zero-retention design (RAM-only processing, no persistent storage on our infrastructure) with optional client-side encrypted state, supported by an explicit threat model and auditable en- gineering controls. To support therapeutic alliance, we integrate a Large Avatar Model providing synchronized non-verbal cues as a presentation layer. This work demonstrates an auditable architectural approach to protocol-constrained behavioral health interaction; clinical efficacy is reserved for future human-subjects studies.",
+    "updated" : "2026-12-18T19:26:06Z",
+    "published" : "2026-12-18T19:26:06Z",
+    "authors" : [
+      {
+        "name" : "Ruiheng Yu"
+      },
+      {
+        "name" : "James H. Bray"
+      },
+      {
+        "name" : "Yunqi Liu"
+      },
+      {
+        "name" : "Xinyu Qin"
+      },
+      {
+        "name" : "Lu Wang"
+      }
+    ],
+    "categories" : [
+      "cs.AI"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.30129v2",
+    "title" : "Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models",
+    "summary" : "Looped language models scale test-time compute by iterating a weight-tied core across recurrent steps, with optional early exit on easy tokens. Because every step decodes through the shared output head, early exit can serve intermediate steps directly to users, yet existing privacy tools inspect only the final step. We argue that recurrent depth itself is an exposed privacy surface and introduce a depth resolved framework pairing each step with a matched counterfactual: the pre-fine-tuning model for membership, exact retraining for unlearning, and full depth for refusal. Across five looped models (three families) and three privacy-sensitive domains, our framework uncovers three blind spots. First, our trajectory auditor LOOPTRACE detects fine-tuning membership beyond the strongest single step (up to +0.060 AUROC on ENRON), whereas non-looped controls show at most marginal gains. Second, final-step unlearning leaves shallow residual memorization that early exit partly resurfaces, and even all-step unlearning retains gaps to retraining at matched utility. Third, shallow depth collapses privacy refusal, and adaptive early exit loses up to 37 full-depth refusals across 273 risky prompts while average refusal shifts by only a few points. Our step-1 HALTING FLOOR routes flagged prompts to full depth, cutting these losses to at most 2 while preserving benign compute savings. Privacy in looped models must therefore be evaluated and controlled across all reachable steps. Code is publicly available at this URL.",
+    "updated" : "2026-12-21T05:11:34Z",
+    "published" : "2026-12-18T06:21:59Z",
+    "authors" : [
+      {
+        "name" : "Mingchen Li"
+      },
+      {
+        "name" : "Xufeng Yang"
+      },
+      {
+        "name" : "Zifan Peng"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.CL"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.20504v2",
+    "title" : "Value Before Disclosure: Data Valuation under Local Differential Privacy",
+    "summary" : "Data privacy is a critical concern in data valuation. Assessing a record's task-dependent value before purchase often requires access to potentially sensitive information. We propose PIVOTS, a local differential privacy (LDP) framework that lets providers estimate their contributions without first disclosing their raw records. The buyer uses one locally randomized report from each provider and validation data to construct a broadcast valuation function that each provider evaluates on its retained record to estimate its value. Theoretically, we establish mean-squared-error upper bounds and matching minimax lower bounds when validation data are sufficiently abundant. We also consider settings in which some non-sensitive features remain public, developing a corresponding valuation method and providing theoretical guarantees that quantify the resulting gain in valuation accuracy brought by partial feature disclosure. Experiments on synthetic and real-world data demonstrate accurate valuation under privacy constraints and substantial improvements in downstream task performance.",
+    "updated" : "2026-12-20T02:53:53Z",
+    "published" : "2026-12-13T07:14:30Z",
+    "authors" : [
+      {
+        "name" : "Hongyue Wang"
+      },
+      {
+        "name" : "Hanfang Yang"
+      },
+      {
+        "name" : "Yuheng Ma"
+      }
+    ],
+    "categories" : [
+      "stat.ML",
+      "cs.CR",
+      "cs.LG"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.14070v2",
+    "title" : "CoINA: Bridging Privacy and Performance in Multi-Domain Service Function Chain Partitioning with Communication-Native Attention",
+    "summary" : "Service function chain partitioning (SFCP) is a fundamental orchestration problem in multi-domain 6G networks. High-quality deployment strategies are easiest to find with full visibility into each domain's detailed information, including real-time resource utilization, topology, and local policies. However, domains are independently operated and, due to business confidentiality and administrative autonomy, do not disclose this information to external orchestrators. Orchestrators must therefore operate on coarse or aggregated information, which creates partial observability and often leads to suboptimal decisions. Existing multi-agent reinforcement learning approaches learn from limited observations, while Split Learning (SL) transforms private states into intermediate features. Nevertheless, a performance gap remains under limited information exchange, and split representations may still be vulnerable to reconstruction attacks. We propose Communication-Native Attention (CoINA), a privacy-preserving framework that distributes cross-attention computation between the orchestrator and participating domains. Each domain locally extracts request-conditioned information, while the orchestrator receives only the resulting attention logits for decision-making. By baking communication directly into the neural architecture, CoINA preserves decision-relevant information without exposing private domain states. Experiments on real-world topologies show that CoINA achieves performance close to the full-information reference while substantially improving resistance against private-information reconstruction attacks, effectively balancing orchestration accuracy and privacy in multi-domain 6G networks.",
+    "updated" : "2026-12-19T15:14:58Z",
+    "published" : "2026-12-08T22:56:40Z",
+    "authors" : [
+      {
+        "name" : "Cyril Shih-Huan Hsu"
+      },
+      {
+        "name" : "Chrysa Papagianni"
+      }
+    ],
+    "categories" : [
+      "cs.LG",
+      "cs.DC",
+      "cs.NI"
+    ]
   }
 ]
