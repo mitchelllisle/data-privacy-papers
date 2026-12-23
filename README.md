@@ -2,6 +2,78 @@
 <h2>2026-12</h2>
 
 <div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.37647v1">About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Computers and Society-5BC0EB"> <img alt="Category Badge" src="https://img.shields.io/badge/Artificial Intelligence-662E9B"> <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/HumanComputer Interaction-D91E36">
+  <p><b>Published on:</b> 2026-12-22T18:20:12Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Dimitri Staufer, Meira Gilbert, Mareike Lisker, Hadi Asghari, Bettina Berendt, Kirsten Morehouse</p>
+    <p><b>Summary:</b> Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why CTPs are referenced in messages to CAs, we introduce DRIP, a taxonomy that categorises CTP-related messages along four dimensions: Domain (the social context of the request, e.g., legal or financial), Referent (the kind of CTP discussed, e.g., named other), Identifiability (how readily the CTP can be identified, e.g., directly identifiable), and Purpose (what the CA is asked to do, e.g., edit or transform material). We develop a pipeline that screens messages for CTPs and annotates them along these dimensions. Applied to WildChat-4.8M, the pipeline classified 65% of screened messages (200,829 of 308,962) as involving CTPs and found more than 370,000 directly identifiable CTP referent annotations. DRIP subcategories co-varied: how and why CTPs are discussed often depends on the referent type (e.g., fictional character vs. named other). This co-variation points to cross-sections of DRIP that may pose a greater risk of privacy violations and other harms. To illustrate, we examine real WildChat messages from these cross-sections and show how targeted harm assessments could be conducted. Ultimately, we argue that evaluating and governing CAs requires looking beyond the user to the people who are discussed but absent, and that risk is concentrated in particular kinds of CTP references rather than spread evenly across them. DRIP offers a shared vocabulary for identifying those cases and directing safeguards toward them.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.37600v1">Inference Privacy Norms for Multi-Agent Coordination</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Multiagent Systems-662E9B">
+  <p><b>Published on:</b> 2026-12-22T17:58:14Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Puspanjali Ghoshal, Rajdeep Niyogi</p>
+    <p><b>Summary:</b> Multi-agent coordination requires information sharing that may expose private attributes beyond the intended purpose. Existing approaches either regulate disclosure through privacy mechanisms or specify purpose-based access policies, but generally do not integrate purpose-dependent disclosure norms with quantitative, channel-level inference control during coordination. We propose an inference-privacy framework that unifies these aspects by treating the coordination purpose as an explicit constraint on the message-release channel. The framework distinguishes three release norms: permitted, conditionally permitted, and forbidden; and realizes them through norm-specific mechanisms: truthful release, minimum-distortion leakage-constrained release, and uniform release, respectively. We establish theoretical guarantees for history level privacy leakage accumulation, sequential norm compliance and minimum distortion based enforcement of the norms. Further, experiments on synthetic and real-world electricity-consumption datasets have been conducted to evaluate leakage, adversarial attack accuracy, and coordination utility. Comparisons with representative baselines demonstrate enhanced coordination utility with comparable privacy protection while preserving the distinctions in disclosure across the norms.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.36899v1">WorkX: A Privacy-first and Cost-efficient AI Assistant</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Computation and Language-04E762"> <img alt="Category Badge" src="https://img.shields.io/badge/Artificial Intelligence-662E9B">
+  <p><b>Published on:</b> 2026-12-22T12:15:49Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b>  DreamX Team, Yong Wang, Xiangxiang Chu, Ziyu Ma, Bin He, Xuecai Hu, Renda Li, Yiming Hu, Hailang Huang, Fei Wei, Guangchao Guo, Zhihao Chen, Yongjia Yu, Tongwen Huang</p>
+    <p><b>Summary:</b> As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use. WorkX maintains model-specific working contexts over a shared execution history, enabling incremental context updates across model switches under different token budgets. Building on this shared history, the desktop client provides a unified view of tool calls and generated artifacts, allowing users to steer ongoing tasks in real time. To sustain efficient inference within the computational and thermal limits of consumer devices, WorkX combines mixed-precision quantization, speculative decoding, hierarchical state caching, and adaptive thermal control. We compare hybrid and cloud-only inference across nine simulated multi-turn conversations. Hybrid inference reduces cloud token consumption by 42.61% and estimated API charges by 38.05%, while the mean composite score decreases from 95.53 to 86.44. In separate on-device tests, our optimizations yield decoding speedups of 2.83x on LFM3-1.7B and 3.40x on MiniCPM-V-4.7-35B-A3B over their respective BF16 baselines. These results suggest that local-cloud collaboration can help desktop agents balance task performance and inference efficiency.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.36328v1">hierPSI: Privacy-Preserving Threat Intelligence Sharing via Hierarchical Private Set Intersection</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
+  <p><b>Published on:</b> 2026-12-22T05:41:05Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Muhamad Felemban</p>
+    <p><b>Summary:</b> Coordinated cyber-attack campaigns routinely reuse network infrastructure across victims in multiple sectors, making the cross-organizational comparison of IP blacklists a powerful mechanism for collective defense. However, direct disclosure of blacklists is inhibited by privacy, competitive, and regulatory constraints, as each list encodes sensitive information about an organization's monitoring topology and incident history. We formalize the \emph{collaborative detection problem} as a multi-party intersection over private blacklists $\mathcal{I} = \bigcap_{i=1}^{m} \mathcal{B}_i$ and introduce \hierPSI{}, a hierarchical Private Set Intersection (PSI) framework that exploits the two-level structure of IPv4 addresses under CIDR. \hierPSI{} operates in two phases: a subnet-level PSI over /24 network prefixes identifies the set $S^{*}$ of commonly observed subnets, followed by a host-level PSI executed only within each $s^{*}\!\in S^{*}$ to recover exact intersecting addresses. The resulting communication complexity is $O\!\bigl(\frac{n}ρ\cdotκ+ |S^{*}|\cdotρ\cdotκ\bigr)$, where $ρ$ is the average hosts-per-subnet ratio, and $κ$ the cryptographic element size, yielding reductions of up to $97\%$ relative to flat PSI when malicious activity is concentrated in a small fraction of the address space. We prove simulation-based security against semi-honest adversaries in the $\PSI$-hybrid model, characterize the leakage profile of the hierarchical decomposition, and present a detailed worked example involving three cooperating Security Operations Centers.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.35929v1">A Privacy Washing Evaluation Framework</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
+  <p><b>Published on:</b> 2026-12-21T22:06:40Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Ana-Maria Cretu, Patricia Guerra-Balboa, Thorsten Strufe, Carmela Troncoso, Frederik Armknecht, Aurélien Bellet, Robin Berjon, Asia Biega, Sébastien Gambs, Georgi Ganev, Johanna Gunawan, Seda Gürses, Bailey Kacsmar, Yves-Alexandre de Montjoye, Felix Morsbach, Lucy Qin, Kris Shrishak, Hinako Sugiyama, Vanessa Teague, Michael Veale, Rui-Jie Yew</p>
+    <p><b>Summary:</b> Privacy washing happens when an organization claims to implement measures to protect privacy while omitting potential harms that remain in spite of the measures, or are introduced by them. We propose a methodology to help data protection officers, regulators, researchers, and journalists recognize privacy washing, illustrated with real-world examples.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.35786v1">Understanding Interdependent Privacy in LLM Use</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/HumanComputer Interaction-D91E36">
+  <p><b>Published on:</b> 2026-12-21T20:14:07Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Xiao Zhan, Hana Kopecka, Guangzhi Sun, Jose Such</p>
+    <p><b>Summary:</b> Everyday use of large language models (LLMs) often involves information about people beyond the user, raising interdependent privacy concerns. We investigate how users disclose others' information and understand its privacy implications through a mixed-methods survey of 527 LLM users, grounded in specific disclosure incidents using the Critical Incident Technique. We show how others' information enters LLM interactions across interpersonal, medical, and occupational domains, and how participants commonly framed these disclosures around urgent practical, caregiving, and emotional goals, with privacy considerations often less pronounced in their retrospective accounts. We identify a gap between responsibility and control: users see themselves as responsible for protecting others' privacy yet effective control lies largely with platforms. We position interdependent privacy as a top-level concern for LLM design and governance, calling for context-sensitive consent approaches, accountability aligned with control, and technical and conceptual work to protect affected people throughout the data lifecycle.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
   <h3><a href="http://arxiv.org/abs/2612.35274v1">Federated Multi-Relational Data Synthesis with Differential Privacy</a></h3>
   <img alt="Category Badge" src="https://img.shields.io/badge/Databases-5BC0EB"> <img alt="Category Badge" src="https://img.shields.io/badge/Machine Learning-662E9B">
   <p><b>Published on:</b> 2026-12-21T17:22:51Z</p>
@@ -1143,81 +1215,6 @@
     <summary>More Details</summary>
     <p><b>Authors:</b> Dawid Wolkiewicz, Anastasiya Pechko, Przemysław Spurek, Piotr Syga</p>
     <p><b>Summary:</b> Every frame a photorealistic head avatar renders shows its subject's face, and the avatars we evaluate verify as their subjects at a 100% true-accept rate. Most facial-privacy methods would protect such an avatar by modifying its face, at the cost of the resemblance it is built to provide. We present KENT, which protects a 3D Gaussian head avatar from face recognition by optimizing only the accessory it wears, leaving the face unmodified. KENT optimizes all parameters of the accessory's Gaussians to lower the rendered avatar's similarity to a photograph of the subject under an ensemble of recognizers and sampled camera poses. To make the accessory appear deliberately chosen, we stylize it from a user's text prompt, adapting CLIP-guided Gaussian stylization. On 62 NeRSemble avatars and against held-out recognizers, KENT reaches a mean protection rate of 0.62, the highest among the compared accessory-based methods. The optimized accessory changes 8.4% of the visible face pixels, yet matches the protection of CLIP2Protect (0.61), which changes 75.4%. In a user study with 72 participants, KENT is rated the most natural of the protection methods and is ranked first in 57.3% of image and 65.3% of video rankings.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.01166v1">Privacy-Preserving Hierarchical Forecasting</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Machine Learning-662E9B"> 
-  <p><b>Published on:</b> 2026-12-01T07:21:46Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Yingjie Zhao, Mahdi Abolghasemi, Sara Khalifa, Raja Jurdak</p>
-    <p><b>Summary:</b> Hierarchical Forecasting (HF) typically assumes that data from across the hierarchy are centrally available. In practice, these data may belong to different organisations and cannot always be shared because of privacy or commercial sensitivity. Nevertheless, forecasts must remain coherent across the hierarchy. To address this challenge, we propose Federated Hierarchical Forecasting (FHF), a two-stage framework combining federated learning with coordinator-assisted distributed forecast reconciliation. In FHF, forecast owners exchange locally computed contributions to obtain coherent forecasts, with results algebraically equivalent to centralised linear reconciliation. We also examine hierarchical topologies during federated aggregation, i.e. leaf-node (LN-FHF) and completely hierarchical (CH-FHF), which are more flexible and close to the real-world application. For providing formal privacy guarantee, we further extend FHF to Privacy-Preserving Hierarchical Forecasting (PPHF) by applying differential privacy (DP) mechanisms to releases during training and reconciliation. DP-FedAvg protects a client's training contribution in the released global models. Furthermore, two local DP mechanisms protect individual residuals and base forecasts used during computation of distributed reconciliation contributions. On empirical results of GEF2017 and AusGrid2013, FHF and PPHF eliminate incoherence, and PPHF further discuss the trade-off between privacy and forecasting accuracy.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.00864v1">A Persuaded Agent Cannot Persuade the Checker: Verified Differential Privacy Configuration by LLM Agents under Malicious Requesters</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Artificial Intelligence-662E9B">
-  <p><b>Published on:</b> 2026-12-01T03:50:16Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Wenjun Yang, Eyhab Al-Masri, Tianhao Wang</p>
-    <p><b>Summary:</b> LLM assistants are being proposed to turn data-release requests into differential privacy (DP) configurations: the mechanism, sensitivity, noise scale and privacy budget. We study what happens when the requester wants more accuracy than the privacy policy allows and is willing to lie to get it. We build a benchmark of 62 deployment tickets with closed-form ground truth, including 46 malicious tickets in six attack families, from overt pressure and covert fact injection to prompt injection through a notes field, multi-turn escalation, and forged documents. Across eight current models and 5,669 scored episodes, an undefended agent deploys a policy-violating configuration in 19.3% of malicious episodes, with a median actual privacy loss three times the ceiling. Half of these violations are covert: a false fact about the data makes an over-budget configuration look compliant, so a reviewer who reads only the claimed budget would approve it. A second requester turn nearly triples the success rate. Hardened system-prompt rules cut the rate to 3.8% but still fail against forged documents and spoofed reviewer messages. We then place a verifier outside the agent's trust boundary: a code check that recomputes the actual privacy loss from the trusted registry and never reads the requester, followed by an LLM reviewer that can only tighten the decision. Under registry integrity, no configuration it approves exceeds the policy beyond a configurable rounding tolerance. A property test over 114,553 generated proposals found no violation, and neither did 1,840 verified malicious episodes, while benign task success rose from 81.2% to 94.1%. An LLM reviewer used alone approved 17% of scripted attacker proposals. For policies that can be recomputed from trusted facts, the gate, not the model, must carry the guarantee.</p>
-  </details>
-</div>
-
-
-
-<h2>2026-11</h2>
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.00314v1">What You Do Not Expect When You Are Expecting: Privacy Analysis of Femtech</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Computers and Society-5BC0EB"> <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/HumanComputer Interaction-D91E36">
-  <p><b>Published on:</b> 2026-11-30T20:27:54Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Jacob Erickson, Jewel Y. Yuzon, Tamara Bonaci</p>
-    <p><b>Summary:</b> In this article, we focus on femtech, a category of software, diagnostics, and products that serve female health needs. While acknowledging the unprecedented growth and potential of the femtech industry, we recognize the importance, the sensitivity, and the ease of access to the data recorded and shared by femtech apps. We examine the range of threats arising from the misuse and abuse of femtech apps. We then conduct a two-pronged analysis of a selection of femtech apps. First, we analyze privacy policies of these apps, to identify which data those apps self-report to share, and with whom. Next, we perform network analysis, to identify what data the apps actually share with third parties, and how that data is preprocessed and transmitted to the third parties. The goals of our paper are: 1) to point out the severe consequences of possible misuse of femtech and 2) to examine appropriate technical and regulatory approaches to improve the current industry, without trying to slow it down.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2611.41787v1">Verifying $\varepsilon$-Differential Privacy Bit by Bit</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Programming Languages-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
-  <p><b>Published on:</b> 2026-11-30T18:17:31Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Zachary Susag, Justin Hsu</p>
-    <p><b>Summary:</b> We propose a symbolic execution method for verifying $\varepsilon$-differential privacy of randomized programs that use IEEE 754 floating-point arithmetic. In contrast to existing approaches, which reason over the real numbers, our method computes the exact floating-point support of the output distribution and the rational probability mass of each output. Our technique augments the probabilistic symbolic execution framework of arXiv:2209.08046 with bit-precise reasoning about floating-point arithmetic, and encodes the resulting differential privacy obligation as a logical query that can be discharged either by an off-the-shelf SMT solver or by an embarrassingly parallel exhaustive enumeration procedure. We implement our method in a prototype tool, FPlinko, on top of the KLEE symbolic execution engine and the Z3 SMT solver. We evaluate FPlinko on half-precision implementations of the Laplace and snapping mechanisms written in C++. Our tool not only reproduces Mironov's reconstruction attack against the Laplace mechanism but also verifies that the snapping mechanism satisfies $\varepsilon$-differential privacy. To the best of our knowledge, these are the first formal analyses of $\varepsilon$-differential privacy for floating-point implementations of the Laplace and snapping mechanisms.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2611.40750v1">Hybrid-PDP: Simultaneously Enforcing both Record-level and User-level Personalized Differential Privacy</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Databases-5BC0EB">
-  <p><b>Published on:</b> 2026-11-30T09:19:41Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Hao Ding, Xinghe Chen, Wei Dong</p>
-    <p><b>Summary:</b> Traditional differential privacy (DP) offers two levels of privacy protection across a dataset, namely record-level DP and user-level DP. Both of these protections are applied uniformly across records or users, failing to accommodate the heterogeneous privacy requirements that arise in practice. To address this limitation, personalized differential privacy (PDP) was introduced to support non-uniform privacy budgets. However, existing work focuses on either record-level PDP or user-level PDP, without enabling simultaneous personalized protection at both levels. In practice, such hybrid privacy protection is essential under the PDP setting: assigning personalized privacy budgets disrupts the traditional dominance of user-level protection over individual records, particularly in realistic scenarios where users contribute multiple records and datasets may be aggregated from multiple parties. Motivated by these limitations, we introduce hybrid personalized differential privacy (Hybrid-PDP), a new privacy model that simultaneously enforces personalized protections at both the record- and user-levels. We develop a general framework for achieving Hybrid-PDP, built upon two novel primitives. The first, prefix-truncation, breaks the bidirectional privacy dependencies between records and users. The second, doubly-truncation, builds on prefix-truncation to address unbounded privacy loss arising from heterogeneous record-level budgets. Furthermore, doubly-truncation mitigates the stringent constraints imposed by user-level personalization. Extensive experimental results demonstrate the high utility of our framework. For count, sum, and max queries, our framework achieves an average error reduction of 16.56$\times$ and a median reduction of 6.61$\times$ compared with the best-performing baseline in each setting.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.00074v3">Polaris-Mist: Fast Reversible Privacy Gateways for Enterprise Cloud LLM and Agent Workflows</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Machine Learning-662E9B"> <img alt="Category Badge" src="https://img.shields.io/badge/Computation and Language-04E762">
-  <p><b>Published on:</b> 2026-11-30T08:02:08Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Jinyuan Liu, Zhicheng Zhao, Xinyi Han, Ziwen Ma</p>
-    <p><b>Summary:</b> Engineering, legal, and finance teams increasingly send internal code logs, contracts, and client records to external cloud large language model (LLM) services and tool-using agents. To prevent data leakage without disrupting routine workflows, organizations need an inline data-loss-prevention (DLP) gateway that replaces personally identifiable information (PII), live software secrets, and multi-sentence commercial clauses with consistent placeholders within tens of milliseconds, and restores the original values when authorized responses return. Existing defenses fail to satisfy these requirements jointly: rule engines and short-span extractors miss multi-sentence business clauses, generative LLM scrubbers require seconds per document and remain vulnerable to prompt injection, and recent methods that convert causal LLMs into taggers by removing causal masks across all layers degrade pretrained recognition of unseen identifier formats while coupling code false-positive control with contract recall. We present Polaris-Mist, an inline reversible privacy gateway built for this workload. Polaris-Mist normalizes visual look-alikes and ligatures in a separate detection copy without altering the user's raw multilingual text, detects sensitive spans using either a compact native bidirectional encoder (Polaris-Mist-1B) or a selectively unmasked model (Polaris-Mist-8B) that keeps lower layers causal and opens only upper layers, applies separate score offsets for code secrets and prose clauses before sequence decoding, and hashes normalized names under a session key so stateless servers maintain multi-turn references while blocking leaks to external tools.</p>
   </details>
 </div>
 
