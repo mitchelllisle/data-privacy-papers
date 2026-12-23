@@ -2690,5 +2690,225 @@
       "cs.DC",
       "cs.NI"
     ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.37647v1",
+    "title" : "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+    "summary" : "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why CTPs are referenced in messages to CAs, we introduce DRIP, a taxonomy that categorises CTP-related messages along four dimensions: Domain (the social context of the request, e.g., legal or financial), Referent (the kind of CTP discussed, e.g., named other), Identifiability (how readily the CTP can be identified, e.g., directly identifiable), and Purpose (what the CA is asked to do, e.g., edit or transform material). We develop a pipeline that screens messages for CTPs and annotates them along these dimensions. Applied to WildChat-4.8M, the pipeline classified 65% of screened messages (200,829 of 308,962) as involving CTPs and found more than 370,000 directly identifiable CTP referent annotations. DRIP subcategories co-varied: how and why CTPs are discussed often depends on the referent type (e.g., fictional character vs. named other). This co-variation points to cross-sections of DRIP that may pose a greater risk of privacy violations and other harms. To illustrate, we examine real WildChat messages from these cross-sections and show how targeted harm assessments could be conducted. Ultimately, we argue that evaluating and governing CAs requires looking beyond the user to the people who are discussed but absent, and that risk is concentrated in particular kinds of CTP references rather than spread evenly across them. DRIP offers a shared vocabulary for identifying those cases and directing safeguards toward them.",
+    "updated" : "2026-12-22T18:20:12Z",
+    "published" : "2026-12-22T18:20:12Z",
+    "authors" : [
+      {
+        "name" : "Dimitri Staufer"
+      },
+      {
+        "name" : "Meira Gilbert"
+      },
+      {
+        "name" : "Mareike Lisker"
+      },
+      {
+        "name" : "Hadi Asghari"
+      },
+      {
+        "name" : "Bettina Berendt"
+      },
+      {
+        "name" : "Kirsten Morehouse"
+      }
+    ],
+    "categories" : [
+      "cs.CY",
+      "cs.AI",
+      "cs.CR",
+      "cs.HC"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.37600v1",
+    "title" : "Inference Privacy Norms for Multi-Agent Coordination",
+    "summary" : "Multi-agent coordination requires information sharing that may expose private attributes beyond the intended purpose. Existing approaches either regulate disclosure through privacy mechanisms or specify purpose-based access policies, but generally do not integrate purpose-dependent disclosure norms with quantitative, channel-level inference control during coordination. We propose an inference-privacy framework that unifies these aspects by treating the coordination purpose as an explicit constraint on the message-release channel. The framework distinguishes three release norms: permitted, conditionally permitted, and forbidden; and realizes them through norm-specific mechanisms: truthful release, minimum-distortion leakage-constrained release, and uniform release, respectively. We establish theoretical guarantees for history level privacy leakage accumulation, sequential norm compliance and minimum distortion based enforcement of the norms. Further, experiments on synthetic and real-world electricity-consumption datasets have been conducted to evaluate leakage, adversarial attack accuracy, and coordination utility. Comparisons with representative baselines demonstrate enhanced coordination utility with comparable privacy protection while preserving the distinctions in disclosure across the norms.",
+    "updated" : "2026-12-22T17:58:14Z",
+    "published" : "2026-12-22T17:58:14Z",
+    "authors" : [
+      {
+        "name" : "Puspanjali Ghoshal"
+      },
+      {
+        "name" : "Rajdeep Niyogi"
+      }
+    ],
+    "categories" : [
+      "cs.MA"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.36899v1",
+    "title" : "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+    "summary" : "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use. WorkX maintains model-specific working contexts over a shared execution history, enabling incremental context updates across model switches under different token budgets. Building on this shared history, the desktop client provides a unified view of tool calls and generated artifacts, allowing users to steer ongoing tasks in real time. To sustain efficient inference within the computational and thermal limits of consumer devices, WorkX combines mixed-precision quantization, speculative decoding, hierarchical state caching, and adaptive thermal control. We compare hybrid and cloud-only inference across nine simulated multi-turn conversations. Hybrid inference reduces cloud token consumption by 42.61% and estimated API charges by 38.05%, while the mean composite score decreases from 95.53 to 86.44. In separate on-device tests, our optimizations yield decoding speedups of 2.83x on LFM3-1.7B and 3.40x on MiniCPM-V-4.7-35B-A3B over their respective BF16 baselines. These results suggest that local-cloud collaboration can help desktop agents balance task performance and inference efficiency.",
+    "updated" : "2026-12-22T12:15:49Z",
+    "published" : "2026-12-22T12:15:49Z",
+    "authors" : [
+      {
+        "name" : " DreamX Team"
+      },
+      {
+        "name" : "Yong Wang"
+      },
+      {
+        "name" : "Xiangxiang Chu"
+      },
+      {
+        "name" : "Ziyu Ma"
+      },
+      {
+        "name" : "Bin He"
+      },
+      {
+        "name" : "Xuecai Hu"
+      },
+      {
+        "name" : "Renda Li"
+      },
+      {
+        "name" : "Yiming Hu"
+      },
+      {
+        "name" : "Hailang Huang"
+      },
+      {
+        "name" : "Fei Wei"
+      },
+      {
+        "name" : "Guangchao Guo"
+      },
+      {
+        "name" : "Zhihao Chen"
+      },
+      {
+        "name" : "Yongjia Yu"
+      },
+      {
+        "name" : "Tongwen Huang"
+      }
+    ],
+    "categories" : [
+      "cs.CL",
+      "cs.AI"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.36328v1",
+    "title" : "hierPSI: Privacy-Preserving Threat Intelligence Sharing via Hierarchical Private Set Intersection",
+    "summary" : "Coordinated cyber-attack campaigns routinely reuse network infrastructure across victims in multiple sectors, making the cross-organizational comparison of IP blacklists a powerful mechanism for collective defense. However, direct disclosure of blacklists is inhibited by privacy, competitive, and regulatory constraints, as each list encodes sensitive information about an organization's monitoring topology and incident history. We formalize the \\emph{collaborative detection problem} as a multi-party intersection over private blacklists $\\mathcal{I} = \\bigcap_{i=1}^{m} \\mathcal{B}_i$ and introduce \\hierPSI{}, a hierarchical Private Set Intersection (PSI) framework that exploits the two-level structure of IPv4 addresses under CIDR. \\hierPSI{} operates in two phases: a subnet-level PSI over /24 network prefixes identifies the set $S^{*}$ of commonly observed subnets, followed by a host-level PSI executed only within each $s^{*}\\!\\in S^{*}$ to recover exact intersecting addresses. The resulting communication complexity is $O\\!\\bigl(\\frac{n}ρ\\cdotκ+ |S^{*}|\\cdotρ\\cdotκ\\bigr)$, where $ρ$ is the average hosts-per-subnet ratio, and $κ$ the cryptographic element size, yielding reductions of up to $97\\%$ relative to flat PSI when malicious activity is concentrated in a small fraction of the address space. We prove simulation-based security against semi-honest adversaries in the $\\PSI$-hybrid model, characterize the leakage profile of the hierarchical decomposition, and present a detailed worked example involving three cooperating Security Operations Centers.",
+    "updated" : "2026-12-22T05:41:05Z",
+    "published" : "2026-12-22T05:41:05Z",
+    "authors" : [
+      {
+        "name" : "Muhamad Felemban"
+      }
+    ],
+    "categories" : [
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.35929v1",
+    "title" : "A Privacy Washing Evaluation Framework",
+    "summary" : "Privacy washing happens when an organization claims to implement measures to protect privacy while omitting potential harms that remain in spite of the measures, or are introduced by them. We propose a methodology to help data protection officers, regulators, researchers, and journalists recognize privacy washing, illustrated with real-world examples.",
+    "updated" : "2026-12-21T22:06:40Z",
+    "published" : "2026-12-21T22:06:40Z",
+    "authors" : [
+      {
+        "name" : "Ana-Maria Cretu"
+      },
+      {
+        "name" : "Patricia Guerra-Balboa"
+      },
+      {
+        "name" : "Thorsten Strufe"
+      },
+      {
+        "name" : "Carmela Troncoso"
+      },
+      {
+        "name" : "Frederik Armknecht"
+      },
+      {
+        "name" : "Aurélien Bellet"
+      },
+      {
+        "name" : "Robin Berjon"
+      },
+      {
+        "name" : "Asia Biega"
+      },
+      {
+        "name" : "Sébastien Gambs"
+      },
+      {
+        "name" : "Georgi Ganev"
+      },
+      {
+        "name" : "Johanna Gunawan"
+      },
+      {
+        "name" : "Seda Gürses"
+      },
+      {
+        "name" : "Bailey Kacsmar"
+      },
+      {
+        "name" : "Yves-Alexandre de Montjoye"
+      },
+      {
+        "name" : "Felix Morsbach"
+      },
+      {
+        "name" : "Lucy Qin"
+      },
+      {
+        "name" : "Kris Shrishak"
+      },
+      {
+        "name" : "Hinako Sugiyama"
+      },
+      {
+        "name" : "Vanessa Teague"
+      },
+      {
+        "name" : "Michael Veale"
+      },
+      {
+        "name" : "Rui-Jie Yew"
+      }
+    ],
+    "categories" : [
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.35786v1",
+    "title" : "Understanding Interdependent Privacy in LLM Use",
+    "summary" : "Everyday use of large language models (LLMs) often involves information about people beyond the user, raising interdependent privacy concerns. We investigate how users disclose others' information and understand its privacy implications through a mixed-methods survey of 527 LLM users, grounded in specific disclosure incidents using the Critical Incident Technique. We show how others' information enters LLM interactions across interpersonal, medical, and occupational domains, and how participants commonly framed these disclosures around urgent practical, caregiving, and emotional goals, with privacy considerations often less pronounced in their retrospective accounts. We identify a gap between responsibility and control: users see themselves as responsible for protecting others' privacy yet effective control lies largely with platforms. We position interdependent privacy as a top-level concern for LLM design and governance, calling for context-sensitive consent approaches, accountability aligned with control, and technical and conceptual work to protect affected people throughout the data lifecycle.",
+    "updated" : "2026-12-21T20:14:07Z",
+    "published" : "2026-12-21T20:14:07Z",
+    "authors" : [
+      {
+        "name" : "Xiao Zhan"
+      },
+      {
+        "name" : "Hana Kopecka"
+      },
+      {
+        "name" : "Guangzhi Sun"
+      },
+      {
+        "name" : "Jose Such"
+      }
+    ],
+    "categories" : [
+      "cs.HC"
+    ]
   }
 ]
