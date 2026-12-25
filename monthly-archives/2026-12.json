@@ -3031,5 +3031,178 @@
     "categories" : [
       "cs.CR"
     ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.41413v1",
+    "title" : "A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking",
+    "summary" : "Open Banking exposes customer-permissioned accounts to licensed third parties through application programming interfaces (APIs), yet customers often authenticate with stored passwords or bearer artifacts that impersonate their holder when stolen. NIPoK-SE is a privacy-preserving framework that removes this class of credential: the customer proves knowledge of a long-term secret with a Schnorr non-interactive proof of knowledge (NIPoK) over edwards25519, and the bank stores only the public key, so, under the discrete-logarithm assumption in the random oracle model, a credential-database leak yields no impersonation capability. By design, the witness stays in a sealed software wallet (authenticated encryption with an off-heap key; client device assumed uncompromised), and the Fiat-Shamir challenge binds every proof to a one-time nonce, the server's Transport Layer Security endpoint, and both identities. A Security Envelope integrates the proof into the OAuth 2.0 flow with pushed authorization requests, proof keys for code exchange, signed responses, and certificate-bound tokens. Formal assurance spans three tiers: the $Σ$-protocol core is machine-checked in EasyCrypt, the composed authentication step is bounded in CryptoVerif, and all seven end-to-end ProVerif queries hold; the models omit the prover identifier. On one workstation, verification takes 67.2 $μ$s, within 5% of an Ed25519 check, in a 96-byte payload ${\\approx}35\\times$ smaller than a post-quantum baseline. Over six replicate blocks, NIPoK-SE serves 83-87 journeys/s at the testbed limit, like the application-layer signature baselines, and 1.2-4.6 times password login, depending on its Argon2id parameters, with median 99th-percentile latency below 120 ms across the 30-60% operating band, without emulated wide-area delay.",
+    "updated" : "2026-12-24T18:46:06Z",
+    "published" : "2026-12-24T18:46:06Z",
+    "authors" : [
+      {
+        "name" : "Dong Bui-Huu"
+      },
+      {
+        "name" : "Thang Trinh-Cao"
+      },
+      {
+        "name" : "Vinh Pham-An"
+      },
+      {
+        "name" : "Tan Le-Nhat"
+      },
+      {
+        "name" : "Khuong Nguyen-An"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.NI"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.41260v1",
+    "title" : "Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration",
+    "summary" : "In edge-cloud systems, sharing private edge knowledge with cloud large language models (LLMs) requires balancing utility, privacy, and communication. We propose DUPLEX, a differentially private framework for edge-to-cloud knowledge sharing. Each client distills knowledge from its local small language model (SLM) into a lightweight proxy using a dynamic subspace selection algorithm. The algorithm builds on a second-order analysis showing that updating more parameters may not reduce the loss further when curvature and privacy noise outweigh gains in gradient alignment. Guided by this analysis, the DUPLEX controller predicts loss changes for updates within the cumulative upload budget, tests the top candidates on unlabeled public inputs, and applies the update with the lowest measured loss. After distillation, each client retains only the public inputs on which the proxy and SLM agree. It uploads the corresponding input indices along with the updated proxy weights. Finally, the cloud reconstructs each proxy and its teacher set and uses both to train the LLM. Across three tasks, two cloud models, and two privacy budgets, DUPLEX-Half improves mean cloud ROUGE-L by 5.03 points over FedSVD, the strongest baseline, while reducing total communication by 92.6%. These results show that DUPLEX effectively balances utility, privacy, and communication.",
+    "updated" : "2026-12-24T17:04:47Z",
+    "published" : "2026-12-24T17:04:47Z",
+    "authors" : [
+      {
+        "name" : "Kaixuan Sun"
+      },
+      {
+        "name" : "Kangkang Sun"
+      },
+      {
+        "name" : "Xiuzhen Chen"
+      },
+      {
+        "name" : "Jianhua Li"
+      },
+      {
+        "name" : "Feng Sang"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.GT"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.40942v1",
+    "title" : "Consequences of information advantage in decision models and the social benefits in privacy",
+    "summary" : "We examine the information effects on collective decisions between independent interacting agents. We distinguish the information of an agent's own available actions from the information of the other agents' preferences and study an iterative negotiation process under restricted access to the latter. In this models information transmission reduces the social cost if the information about one's preferences is kept private. Access to another agent's preferences allows for strategic advantage. An agent can leverage it to improve its standing at the expenses of society. As comparison we consider the minimal social cost solution, where the sum of all agents' costs is minimized. In this framework we obtain qualitative results on the information effects on social costs and we find that a privacy constrained decentralized system can be effective in terms of the social cost. We believe the results provide a framework to measure the distinct effects of information availability and information asymmetry.",
+    "updated" : "2026-12-24T13:02:22Z",
+    "published" : "2026-12-24T13:02:22Z",
+    "authors" : [
+      {
+        "name" : "Izat B Baybusinov"
+      },
+      {
+        "name" : "Qiao Ke"
+      },
+      {
+        "name" : "Hao Liu"
+      },
+      {
+        "name" : "Xiaoqi Zhang"
+      },
+      {
+        "name" : "Yi-Cheng Zhang"
+      }
+    ],
+    "categories" : [
+      "physics.soc-ph"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.40465v1",
+    "title" : "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+    "summary" : "Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and narrow consent, and time-limited memories expire. We introduce Auth2State (60 synthetic personas, 491 facts, 72 lifecycle events), which derives for every fact and day the memory state each user's evolving authorization permits, and audits the model's decisions, the memory store and later answers against it. To locate where authorization is lost, we hold the model fixed and vary the write path: explicit decisions, the same decisions replayed through a memory system's API, or the system's default ingestion. Across nine models, three findings emerge. Models follow authorizations they are given but struggle to infer and sustain them, and make divergent default choices without user-specific evidence. Correct decisions do not guarantee compliant states: replay reproduces the explicit decisions almost exactly, yet default ingestion leaves Mem0 stores 37-57 points less privacy-compliant for every model, whatever its adherence, and the gap persists when the simulated-default facts are excluded (27-63 points); privacy instructions and deletion capability narrow it, at a cost in authorized retention. Lifecycle failures cascade: expired memories escape later deletion requests while remaining readable by id. Auth2State extends memory evaluation from what agents can remember to what they are allowed to keep.",
+    "updated" : "2026-12-24T07:16:44Z",
+    "published" : "2026-12-24T07:16:44Z",
+    "authors" : [
+      {
+        "name" : "Haotian Chen"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.AI"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.40349v1",
+    "title" : "Graphs Gossip: Structural Privacy Leakage in Federated Graph Neural Networks",
+    "summary" : "Federated Graph Neural Networks (FedGNNs) have emerged as a promising paradigm for enabling collaborative graph learning across decentralised data sources without directly exposing raw data. While significant efforts have been devoted to improving their utility and incorporating standard privacy-preserving techniques, we argue that a deeper, structural sensitive privacy is emerging induced by the interplay between GNN-specific characteristics (e.g., message passing, structural dependencies, homogeneity, heterogeneity) and the federated scenarios.\n  In this paper, we highlight a underexplored dimension of privacy risks in FedGNNs, focusing on how the GNN-specific characteristics can inadvertently leak sensitive structural and semantic information. We first analyse how GNN-specific characteristics manifest in federated graph learning. Then, we discuss the new attack surfaces and privacy issues introduced by the evolution of GNN-specific characteristics in FedGNNs under various federated settings. Finally, we review existing defense strategies on privacy-preserving in FedGNNs and discuss open challenges and future research directions.",
+    "updated" : "2026-12-24T05:26:25Z",
+    "published" : "2026-12-24T05:26:25Z",
+    "authors" : [
+      {
+        "name" : "Guizhen Yang"
+      }
+    ],
+    "categories" : [
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.39922v1",
+    "title" : "Differential Privacy for Antennas (DPA): A Physical Layer Privacy Metric for Secure Communication",
+    "summary" : "Physical layer security (PLS) exploits the characteristics of wireless propagation and antennas to provide security at the waveform level. This work addresses transmitted symbol privacy, namely an eavesdropper's ability to distinguish between transmitted symbols. Existing PLS techniques are assessed via metrics such as bit error rate (BER), secrecy capacity, mutual information leakage, and physical layer randomness (PLR). While these characterize reliability, secrecy, leakage and statistical randomness, they do not quantify symbol distinguishability at an eavesdropper. Differential privacy (DP) provides measurable privacy guarantees by limiting how much an observer can infer about an input from its output, and has been successfully used in statistical data release and machine learning. We therefore introduce DP as a novel privacy metric for directional modulation (DM) based PLS systems. Modeling the eavesdropper channel as a binary symmetric channel (BSC), we derive a closed-form relationship between the privacy budget and eavesdropper BER and study its analytical properties. Perfect differential privacy is achieved if and only if BER equals 0.5, challenging the common practice of reading a high eavesdropper BER as strong security without considering its proximity to 0.5. To bridge theoretical privacy with practical cryptographic security, physical layer randomness is further employed to derive DP bounds. Results based on NIST statistical randomness testing (STS) show that only BER values in the interval [0.49, 0.51] satisfy all randomness requirements, yielding an equivalent DP budget, i.e., an eavesdropper advantage of 1% over random guessing, or a normalized worst-case distinguishability of 2% from Eve's perspective. Finally, simulation and experimental results suggest that several high BER DM techniques reported in the literature correspond to weaker privacy guarantees.",
+    "updated" : "2026-12-23T20:13:12Z",
+    "published" : "2026-12-23T20:13:12Z",
+    "authors" : [
+      {
+        "name" : "Omar Ansari"
+      },
+      {
+        "name" : "Muhammad Naveed Aman"
+      }
+    ],
+    "categories" : [
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.39364v2",
+    "title" : "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
+    "summary" : "Continual learning allows biometric identification systems to enroll new subjects without full retraining, but sequential fine-tuning causes catastrophic forgetting. Moreover, the shared parameters that retain old knowledge also expose information about the training samples to membership inference attacks (MIA). Code Division Modulation Layers (CDML) conceal task embeddings behind secret pseudo-random sequences reducing MIA success, but the limits introduced by a shared backbone decrease accuracy unless replay is used. This paper proposes a task-specific adapt-and-modulate strategy for continual gait identification: after the first task the backbone is frozen, each task trains only a Low-Rank Adaptation (LoRA) adapter pair, and a CDML layer modulates the embedding with a per-task secret; Wavelet Generative Replay (WGR) can further replace stored samples with synthetic ones. We evaluate the proposed configurations against replay, regularization, and MIA-defense baselines on three IMU gait datasets (whuGAIT, UCI-HAR, WISDM) with a convolutional and a selective state-space backbone (FB-Mamba), under six inference attacks. With the correct task configuration, adding adapters to CDML improves final mean identification accuracy by 20.5 to 51.5 percentage points across the six dataset--backbone combinations. Moreover, under four different adversarial scenarios with increasing levels of access, membership inference performance remains close to chance when the attacker lacks the task-specific components or possesses those of another task. In contrast, conventional CL adapters and replay-based strategies mitigate forgetting but, without CDML, exhibit greater information leakage.",
+    "updated" : "2026-12-24T11:52:29Z",
+    "published" : "2026-12-23T15:38:14Z",
+    "authors" : [
+      {
+        "name" : "Mattia Tamiazzo"
+      },
+      {
+        "name" : "Tommaso Danieli"
+      },
+      {
+        "name" : "Simone Milani"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.AI",
+      "cs.LG"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.16509v2",
+    "title" : "Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling",
+    "summary" : "Digital Twins (DTs), continuously updated software models of physical assets, devices, and people, guide control and decisions across non-human and human domains, where varying data sensitivities impose competing security, privacy, and autonomy demands. The challenge is unifying non-human and human DTs in one formal model stopping sensitive raw traces from leaking into reasoning while governing actuation versus human agency. Existing DT work anchors on closed-loop asset designs coupling sensing to actuation and treats privacy as external access control rather than a structural invariant. We formulate an observation-rooted theory for the Eidolon Digital Twin Service (DTS), lifting voluntary Raw Observation Sources (ROS) into domain-relative, non-invertible observations (Obs) across Privacy (zero to full personally identifiable information (PII)) and Coupling-Decoupling continua. This yields the Digital Twin Brain (DTBrain), whose five DT brain hemispheres (H0-H4), defined by data security and privacy sensitivities, span custody (H0), private cognition (H1), public cognition (H2), derived faculties (H3), and blind-to-ROS governance (H4) blocking peer dialogue: Mode 1 (ROS-Enclave Custody) keeps H0 and H1 active in an encrypted Glass-Wall enclave for sensitive twins, while Mode 2 (Zero-Raw-Retention Custody) keeps H1 dormant at zero bytes (0 B) at zero PII. We prove all seven invariants in Lean 4 (41 theorems) and test live DTS and Eidolon Domain Intelligence (EDInt) on industrial (AI4I 2020), smart-home (Appliances Energy 2017), and human (Twin-2K-500) cohorts. All proofs verify; runs emit 254,344 Obs with 0 B PII egress, cut linkage 180-fold (8.75% to 0.05%), and make zero faculty calls on refused peer queries, preserving utility. This paper contributes a unified observation-rooted DT theory, a verified five-hemisphere privacy-and-decoupling architecture, and cross-domain evidence.",
+    "updated" : "2026-12-24T05:38:05Z",
+    "published" : "2026-12-10T10:33:48Z",
+    "authors" : [
+      {
+        "name" : "Kudakwashe Dube"
+      }
+    ],
+    "categories" : [
+      "cs.AI",
+      "cs.CR",
+      "cs.CY",
+      "cs.DB"
+    ]
   }
 ]
