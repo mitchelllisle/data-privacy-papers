@@ -2,7 +2,80 @@
 <h2>2026-12</h2>
 
 <div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.39364v1">With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay</a></h3>
+  <h3><a href="http://arxiv.org/abs/2612.41413v1">A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Networking and Internet Architecture-04E762">
+  <p><b>Published on:</b> 2026-12-24T18:46:06Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Dong Bui-Huu, Thang Trinh-Cao, Vinh Pham-An, Tan Le-Nhat, Khuong Nguyen-An</p>
+    <p><b>Summary:</b> Open Banking exposes customer-permissioned accounts to licensed third parties through application programming interfaces (APIs), yet customers often authenticate with stored passwords or bearer artifacts that impersonate their holder when stolen. NIPoK-SE is a privacy-preserving framework that removes this class of credential: the customer proves knowledge of a long-term secret with a Schnorr non-interactive proof of knowledge (NIPoK) over edwards25519, and the bank stores only the public key, so, under the discrete-logarithm assumption in the random oracle model, a credential-database leak yields no impersonation capability. By design, the witness stays in a sealed software wallet (authenticated encryption with an off-heap key; client device assumed uncompromised), and the Fiat-Shamir challenge binds every proof to a one-time nonce, the server's Transport Layer Security endpoint, and both identities. A Security Envelope integrates the proof into the OAuth 2.0 flow with pushed authorization requests, proof keys for code exchange, signed responses, and certificate-bound tokens. Formal assurance spans three tiers: the $Σ$-protocol core is machine-checked in EasyCrypt, the composed authentication step is bounded in CryptoVerif, and all seven end-to-end ProVerif queries hold; the models omit the prover identifier. On one workstation, verification takes 67.2 $μ$s, within 5% of an Ed25519 check, in a 96-byte payload ${\approx}35\times$ smaller than a post-quantum baseline. Over six replicate blocks, NIPoK-SE serves 83-87 journeys/s at the testbed limit, like the application-layer signature baselines, and 1.2-4.6 times password login, depending on its Argon2id parameters, with median 99th-percentile latency below 120 ms across the 30-60% operating band, without emulated wide-area delay.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.41260v1">Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Computer Science and Game Theory-5BC0EB">
+  <p><b>Published on:</b> 2026-12-24T17:04:47Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Kaixuan Sun, Kangkang Sun, Xiuzhen Chen, Jianhua Li, Feng Sang</p>
+    <p><b>Summary:</b> In edge-cloud systems, sharing private edge knowledge with cloud large language models (LLMs) requires balancing utility, privacy, and communication. We propose DUPLEX, a differentially private framework for edge-to-cloud knowledge sharing. Each client distills knowledge from its local small language model (SLM) into a lightweight proxy using a dynamic subspace selection algorithm. The algorithm builds on a second-order analysis showing that updating more parameters may not reduce the loss further when curvature and privacy noise outweigh gains in gradient alignment. Guided by this analysis, the DUPLEX controller predicts loss changes for updates within the cumulative upload budget, tests the top candidates on unlabeled public inputs, and applies the update with the lowest measured loss. After distillation, each client retains only the public inputs on which the proxy and SLM agree. It uploads the corresponding input indices along with the updated proxy weights. Finally, the cloud reconstructs each proxy and its teacher set and uses both to train the LLM. Across three tasks, two cloud models, and two privacy budgets, DUPLEX-Half improves mean cloud ROUGE-L by 5.03 points over FedSVD, the strongest baseline, while reducing total communication by 92.6%. These results show that DUPLEX effectively balances utility, privacy, and communication.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.40942v1">Consequences of information advantage in decision models and the social benefits in privacy</a></h3>
+  
+  <p><b>Published on:</b> 2026-12-24T13:02:22Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Izat B Baybusinov, Qiao Ke, Hao Liu, Xiaoqi Zhang, Yi-Cheng Zhang</p>
+    <p><b>Summary:</b> We examine the information effects on collective decisions between independent interacting agents. We distinguish the information of an agent's own available actions from the information of the other agents' preferences and study an iterative negotiation process under restricted access to the latter. In this models information transmission reduces the social cost if the information about one's preferences is kept private. Access to another agent's preferences allows for strategic advantage. An agent can leverage it to improve its standing at the expenses of society. As comparison we consider the minimal social cost solution, where the sum of all agents' costs is minimized. In this framework we obtain qualitative results on the information effects on social costs and we find that a privacy constrained decentralized system can be effective in terms of the social cost. We believe the results provide a framework to measure the distinct effects of information availability and information asymmetry.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.40465v1">Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Artificial Intelligence-662E9B">
+  <p><b>Published on:</b> 2026-12-24T07:16:44Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Haotian Chen</p>
+    <p><b>Summary:</b> Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and narrow consent, and time-limited memories expire. We introduce Auth2State (60 synthetic personas, 491 facts, 72 lifecycle events), which derives for every fact and day the memory state each user's evolving authorization permits, and audits the model's decisions, the memory store and later answers against it. To locate where authorization is lost, we hold the model fixed and vary the write path: explicit decisions, the same decisions replayed through a memory system's API, or the system's default ingestion. Across nine models, three findings emerge. Models follow authorizations they are given but struggle to infer and sustain them, and make divergent default choices without user-specific evidence. Correct decisions do not guarantee compliant states: replay reproduces the explicit decisions almost exactly, yet default ingestion leaves Mem0 stores 37-57 points less privacy-compliant for every model, whatever its adherence, and the gap persists when the simulated-default facts are excluded (27-63 points); privacy instructions and deletion capability narrow it, at a cost in authorized retention. Lifecycle failures cascade: expired memories escape later deletion requests while remaining readable by id. Auth2State extends memory evaluation from what agents can remember to what they are allowed to keep.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.40349v1">Graphs Gossip: Structural Privacy Leakage in Federated Graph Neural Networks</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
+  <p><b>Published on:</b> 2026-12-24T05:26:25Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Guizhen Yang</p>
+    <p><b>Summary:</b> Federated Graph Neural Networks (FedGNNs) have emerged as a promising paradigm for enabling collaborative graph learning across decentralised data sources without directly exposing raw data. While significant efforts have been devoted to improving their utility and incorporating standard privacy-preserving techniques, we argue that a deeper, structural sensitive privacy is emerging induced by the interplay between GNN-specific characteristics (e.g., message passing, structural dependencies, homogeneity, heterogeneity) and the federated scenarios.
+  In this paper, we highlight a underexplored dimension of privacy risks in FedGNNs, focusing on how the GNN-specific characteristics can inadvertently leak sensitive structural and semantic information. We first analyse how GNN-specific characteristics manifest in federated graph learning. Then, we discuss the new attack surfaces and privacy issues introduced by the evolution of GNN-specific characteristics in FedGNNs under various federated settings. Finally, we review existing defense strategies on privacy-preserving in FedGNNs and discuss open challenges and future research directions.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.39922v1">Differential Privacy for Antennas (DPA): A Physical Layer Privacy Metric for Secure Communication</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
+  <p><b>Published on:</b> 2026-12-23T20:13:12Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Omar Ansari, Muhammad Naveed Aman</p>
+    <p><b>Summary:</b> Physical layer security (PLS) exploits the characteristics of wireless propagation and antennas to provide security at the waveform level. This work addresses transmitted symbol privacy, namely an eavesdropper's ability to distinguish between transmitted symbols. Existing PLS techniques are assessed via metrics such as bit error rate (BER), secrecy capacity, mutual information leakage, and physical layer randomness (PLR). While these characterize reliability, secrecy, leakage and statistical randomness, they do not quantify symbol distinguishability at an eavesdropper. Differential privacy (DP) provides measurable privacy guarantees by limiting how much an observer can infer about an input from its output, and has been successfully used in statistical data release and machine learning. We therefore introduce DP as a novel privacy metric for directional modulation (DM) based PLS systems. Modeling the eavesdropper channel as a binary symmetric channel (BSC), we derive a closed-form relationship between the privacy budget and eavesdropper BER and study its analytical properties. Perfect differential privacy is achieved if and only if BER equals 0.5, challenging the common practice of reading a high eavesdropper BER as strong security without considering its proximity to 0.5. To bridge theoretical privacy with practical cryptographic security, physical layer randomness is further employed to derive DP bounds. Results based on NIST statistical randomness testing (STS) show that only BER values in the interval [0.49, 0.51] satisfy all randomness requirements, yielding an equivalent DP budget, i.e., an eavesdropper advantage of 1% over random guessing, or a normalized worst-case distinguishability of 2% from Eve's perspective. Finally, simulation and experimental results suggest that several high BER DM techniques reported in the literature correspond to weaker privacy guarantees.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.39364v2">With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay</a></h3>
   <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Artificial Intelligence-662E9B"> <img alt="Category Badge" src="https://img.shields.io/badge/Machine Learning-662E9B">
   <p><b>Published on:</b> 2026-12-23T15:38:14Z</p>
   <details>
@@ -682,13 +755,13 @@
 
 
 <div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.16509v1">Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling</a></h3>
+  <h3><a href="http://arxiv.org/abs/2612.16509v2">Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling</a></h3>
   <img alt="Category Badge" src="https://img.shields.io/badge/Artificial Intelligence-662E9B"> <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Computers and Society-5BC0EB"> <img alt="Category Badge" src="https://img.shields.io/badge/Databases-5BC0EB">
   <p><b>Published on:</b> 2026-12-10T10:33:48Z</p>
   <details>
     <summary>More Details</summary>
     <p><b>Authors:</b> Kudakwashe Dube</p>
-    <p><b>Summary:</b> As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying strict legal, safety, and privacy boundaries. Designing a minimal cognitive core for DTs that derives structured beliefs, causal inferences, and self-awareness without conflating empirical evidence with exogenous norms remains an open problem. Current DT and cognitive-architecture literature either relies on opaque neural models lacking formal guarantees or assembles ad-hoc reasoning pipelines without proving faculty minimality, normative dominance, or self-model consistency. We introduce DTBrain, a seven-faculty cognitive framework comprising Raw Observation Sources (ROS), observations (Obs), a Knowledge Graph (KG), a Bayesian Network (BN), a Normative Reasoning Engine (NRE), Production Rules (PRE), and a Self-Model (SELF), partitioned across a Private ROS Compartment, a Public Epistemic Core, and a blind-to-ROS Shared Governance Spine. Using algebraic derivation, unclamped log-odds belief revision with temporal decay and 2-Wasserstein drift detection, and Kleene-Tarski fixed-point theory, we prove faculty minimality, generative sufficiency, and normative dominance. We formally verify twelve theorems and eleven lemmas in Lean 4 and evaluate a live engine across nine Digital Twin Query Language (DTQL) verbs on industrial (AI4I 2020), smart-home (Appliances Energy 2017), and human (Twin-2K-500) cohorts. All proofs check completely; experiments achieve a 0.1200 Brier score and 0.7994 area under the ROC curve (AUROC), deterministic NRE overrides over optimistic BN predictions, causal intervention, and HTTP 403 peer refusal, demonstrating that strict governance coexists with calibrated inference. This paper contributes a provably minimal seven-faculty DT architecture, verified proofs, and a reproducible artifact.</p>
+    <p><b>Summary:</b> Digital Twins (DTs), continuously updated software models of physical assets, devices, and people, guide control and decisions across non-human and human domains, where varying data sensitivities impose competing security, privacy, and autonomy demands. The challenge is unifying non-human and human DTs in one formal model stopping sensitive raw traces from leaking into reasoning while governing actuation versus human agency. Existing DT work anchors on closed-loop asset designs coupling sensing to actuation and treats privacy as external access control rather than a structural invariant. We formulate an observation-rooted theory for the Eidolon Digital Twin Service (DTS), lifting voluntary Raw Observation Sources (ROS) into domain-relative, non-invertible observations (Obs) across Privacy (zero to full personally identifiable information (PII)) and Coupling-Decoupling continua. This yields the Digital Twin Brain (DTBrain), whose five DT brain hemispheres (H0-H4), defined by data security and privacy sensitivities, span custody (H0), private cognition (H1), public cognition (H2), derived faculties (H3), and blind-to-ROS governance (H4) blocking peer dialogue: Mode 1 (ROS-Enclave Custody) keeps H0 and H1 active in an encrypted Glass-Wall enclave for sensitive twins, while Mode 2 (Zero-Raw-Retention Custody) keeps H1 dormant at zero bytes (0 B) at zero PII. We prove all seven invariants in Lean 4 (41 theorems) and test live DTS and Eidolon Domain Intelligence (EDInt) on industrial (AI4I 2020), smart-home (Appliances Energy 2017), and human (Twin-2K-500) cohorts. All proofs verify; runs emit 254,344 Obs with 0 B PII egress, cut linkage 180-fold (8.75% to 0.05%), and make zero faculty calls on refused peer queries, preserving utility. This paper contributes a unified observation-rooted DT theory, a verified five-hemisphere privacy-and-decoupling architecture, and cross-domain evidence.</p>
   </details>
 </div>
 
@@ -1142,79 +1215,6 @@
     <summary>More Details</summary>
     <p><b>Authors:</b> Mebae Ushida, Yoshihiro Matsuyama, Hiroaki Kikuchi</p>
     <p><b>Summary:</b> For privacy, videos used for person tracking should be deleted after use, yet there is demand to retain parts of them for secondary purposes such as behavior analysis. However, the privacy provided by blurring or skeletonization is hard to quantify, and gait recognition can identify individuals even from skeletons. We introduce Video-Indistinguishability, a video-specific instance of differential privacy, and propose a method that, with a fixed probability, replaces each person skeleton in a released video segment with that of a person sampled uniformly at random from the entire video. Thus, even if an individual is identified from a skeleton, they can plausibly deny having been at the location at the time of recording, while the motion of each skeleton is preserved. We implement the method in \textsc{PerturbationCity}, a synthetic video generation system, and prove that it satisfies $ε$-Video-Indistinguishability. Experiments on the PRW dataset show that the relative errors in person counts decrease from about 22--65\% at $ε= 1$ to below 8\% at $ε= 8$. Compared with releasing counts by the Laplace mechanism under the same guarantee, the synthetic video is less accurate for a few pre-specified aggregates but more accurate for per-frame counts, and it also supports behavior analysis.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.04733v1">PriVELA: Privacy-Preserving Vehicular Location Analytics with Secure Multi-Party Computation</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
-  <p><b>Published on:</b> 2026-12-02T23:09:02Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Nergiz Yuca, Nikolay Matyunin, Stefan Katzenbeisser</p>
-    <p><b>Summary:</b> Vehicular and location-based services rely heavily on trajectory and location data analytics (e.g., ride matching, navigation, and collision avoidance). However, the underlying data is highly privacy-sensitive. Secure Multi-Party Computation (MPC) offers a promising approach for privacy-preserving vehicular data processing. Existing work mainly evaluates MPC-based solutions within a single application setting or fixed trajectory data representation, and lacks a unified performance comparison that reveals how representation choices affect the practicality of MPC for vehicular location analytics. To close this gap, we present PriVELA, a representation-aware benchmarking framework that systematically evaluates various location-based functions across five query classes under three trajectory representations. Our results show that the choice of representation often changes the dominant secure primitive which determines MPC computation and communication overhead. Based on our findings, we derive design guidelines for selecting representations, functions, and MPC protocols, providing a foundation for building practical privacy-preserving vehicular analytics systems.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.03940v1">SPiDER: A Hop-by-Hop Secure and Privacy-Preserving DNS Extension</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
-  <p><b>Published on:</b> 2026-12-02T14:45:14Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Shreya Roy, Aditya Kulkarni, Tamal Das</p>
-    <p><b>Summary:</b> The traditional Domain Name System (DNS) resolves queries in plaintext over UDP port 53, making it vulnerable to eavesdropping and tampering. DNS-over-TLS (DoT), DNS-over-HTTPS (DoH), and DNS-over-QUIC (DoQ) encrypt the client-to-resolver traffic; DNSSEC authenticates DNS data, and RFC 9539 protects resolver-to-nameserver traffic. However, each protocol protects only a single hop, and RFC 9539 does so only opportunistically, without authentication, leaving queries exposed. Full-DoH covers every hop, but requires a TLS session and certificate validation per authoritative server, which increases resolution time by 2.4-2.7x. To provide authenticated encryption at every hop without requiring a per-hop TLS handshake, we propose SPiDER, Secure and Private DNS with Encrypted Resolution, which protects each hop: from the local resolver, through the recursive resolver, to the authoritative nameserver, using handshake-free, per-message asymmetric cryptography. Every message is signed with RSA-PSS and encrypted with RSA-OAEP. Each SPiDER message is carried in a fixed 516-byte ciphertext, and our experiments show that SPiDER's RTT lies between that of DoT and DoH for SPiDER-agnostic domains, with a higher RTT for SPiDER-compliant domains.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.03659v1">SABER: Semantics-Anchored Prompt Obfuscation Optimizer Toward Practical LLM Privacy and IP Protection</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
-  <p><b>Published on:</b> 2026-12-02T11:37:06Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Yaxin Li, Pai Zheng, Jiayu Li, Haoran Yan, Diwen Xue, Yan Long</p>
-    <p><b>Summary:</b> Prompt inputs of LLMs contain an increasing amount of sensitive information, ranging from private conversations exposed to third-party routing service providers, to proprietary system prompts and skills that are increasingly commercialized but susceptible to piracy. Recently, prompt obfuscation has emerged as a promising methodology that seeks to find alternative, human-unintelligible texts that can still be interpreted by LLMs to generate near-original responses. However, its adaptability and limitations in real-world settings remain unexplored. We identify three major roadblocks: narrow task diversity in benchmarks, inadequate task-specific leakage controls, and metrics that focus on output lexical similarity while ignoring behavior-level reproduction for both intended users and adversaries.
-  Our analysis further uncovers the lack of semantic awareness and controls as the fundamental cause of these practical limitations. Toward closing these gaps, we propose SABER, a Semantics-Anchored Obfuscation Optimizer that captures token-level task relevance and LLM's hidden-state information in the optimization process to utilize previously overlooked semantic entropy underpinning behavior-level measurements. We further develop the first dedicated prompt obfuscation benchmark featuring diverse real-world tasks and measurements of both textual and functional leakage. Experiments across 160 prompts in four realistic task categories show that SABER preserves 95% of the original prompts' utility on average while improving performance on complex tasks by 60.1% over the strongest existing method. Moreover, SABER reduces exact and approximate prompt extraction rates from 17.53% and 42.68% to 0.03% and 1.02%, respectively. Finally, we discuss remaining challenges, including faster optimization to extend obfuscation from persistent system and skill prompts to real-time user inputs.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.03551v2">A privacy-assessed synthetic cohort of longitudinal laboratory and diabetes-clinic histories: generation, fidelity, usefulness and limits</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Databases-5BC0EB"> <img alt="Category Badge" src="https://img.shields.io/badge/Machine Learning-662E9B">
-  <p><b>Published on:</b> 2026-12-02T10:08:49Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> M. Amin Yazdi</p>
-    <p><b>Summary:</b> Linked longitudinal laboratory and diabetes-clinic records are rarely available for independent research. We describe a synthetic cohort generated from the records of a clinical laboratory and a diabetes clinic covering 2012 to 2025. Edition 1 contains 194,745 synthetic patient histories, of which 12,456 carry a structured diabetes-clinic profile with medicines, vital signs, visit questions and clinical risk scores. Sequential conditional tree models generated the laboratory histories and a separate layer generated the clinic documentation. Models trained on the edition alone and tested on real held-back patients reached areas under the ROC curve of 0.729, 0.850 and 0.710 for a subsequent high glycated haemoglobin, fasting glucose and LDL cholesterol result. Privacy was assessed empirically by comparing patients whose records were used with patients whose records were not: membership could not be told apart from chance and no sensitive field was easier to infer for the former. The clinic layer remains distinguishable from real records, several clinic fidelity checks fail, the privacy rules were revised after earlier results were known, and the edition carries no formal privacy guarantee. The edition is licensed to named recipients; an evaluation sample is openly available.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.02374v2">Privacy Signals in Developer Narration</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Software Engineering-D91E36">
-  <p><b>Published on:</b> 2026-12-01T18:26:50Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Sarah Santos, Thomas Norton, Aniket Kesari, Travis Breaux</p>
-    <p><b>Summary:</b> Do privacy impact assessments (PIAs) help software comply with legal requirements, or do they invite confusion between lawyers and developers? Many organizations rely on PIAs to determine what kinds of personal information are collected, processed, and shared, and where such data is stored. However, even a seemingly straightforward question like "does this piece of data constitute personally identifiable information" can spark considerable friction between privacy lawyers and developers. This confusion stems in part from (a) ambiguity in legal definitions, and (b) vagueness in the technical descriptions of how software operates. In this paper, we develop a method for analyzing first-hand accounts of developers describing the operations of their software (developer narration) for evidence of privacy signals: understated and non-obvious indications that a software operation may collect, process, store, or disclose personal information. These signals can be used by lawyers to raise questions to probe further into unstated technical details or to introduce good design practices aimed at mitigating or reducing privacy threats. Across 182 data types extracted from 370 minutes of developer narration, we show that reasoning trajectories can improve developer-lawyer communication and clarify whether technical software processes constitute personal information under the California Consumer Privacy Act. Our method and findings point toward a more general approach for achieving effective legal requirements engineering via LLM-assisted translation between lawyers and engineers in real-world cases.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.02551v1">Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Machine Learning-662E9B">
-  <p><b>Published on:</b> 2026-12-01T14:42:02Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Lorenzo Rossi, Kaif Shaikh, Franziska Boenisch, Adam Dziedzic</p>
-    <p><b>Summary:</b> Modern language models are commonly adapted after pretraining to follow instructions, align with user preferences, and improve deployment behavior. Such post-training often relies on preference data from users, annotators, or model interactions, which may contain sensitive prompts, private responses, proprietary tasks, or confidential judgments. Understanding the privacy implications of this data is therefore essential. Membership inference attacks (MIAs), which test whether a record was used for training, are the de facto standard for empirical privacy auditing in machine learning. However, preference-based post-training changes the unit of membership: a training record contains a prompt, a preferred response, and a dispreferred response, rather than a single input-output sequence. Audits that ignore this structure can under-report leakage. We therefore introduce a benchmark protocol that adapts strong reference-model MIAs to complete preference records. Our protocol asks whether membership is exposed by either response alone, by the model's preference between them, or by the two responses jointly. We find that auditing the response pair can reveal membership evidence missed when the record is reduced to a single score. Across three preference datasets, two model families, and seven post-training objectives spanning three post-training families, measured leakage depends strongly on both the audited record statistic and the training objective, with imbalanced risk between preferred and dispreferred responses. We further evaluate the impact of parameter-efficient fine-tuning (PEFT) and differential privacy (DP), finding widely varying privacy-utility trade-offs. Overall, preference-based post-training leaks in ways that standard single-response audits can miss, motivating formal privacy methods that protect complete preference records while preserving post-training utility.</p>
   </details>
 </div>
 
