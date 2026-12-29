@@ -3204,5 +3204,209 @@
       "cs.CY",
       "cs.DB"
     ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.44822v1",
+    "title" : "Privacy-Preserving Edge-Cloud Agent Collaboration through Commitment-Boundary Verification",
+    "summary" : "Tool-augmented agents acting on private user records under complex policies face a sharp tension between cloud privacy exposure and standalone edge policy errors. Existing privacy-preserving frameworks adopt redacted cloud planning, inducing a structural deadlock. Removing sensitive entities and temporal cues blinds remote planners to relational semantics, whereas maintaining multi-turn coherence requires persistent aliases that expose linkable entity graphs to an honest-but-curious provider. Keeping plaintext local also defeats uncertainty routing because compact edge models exhibit silent overconfidence, yet routine read-only queries execute reliably while policy violations concentrate at commitment boundaries. Exploiting unidirectional privacy asymmetry, we propose Privacy-Preserving Control Offloading, a control-to-local paradigm where the edge retains plaintext execution authority while a stateless cloud critic audits only committal drafts over per-call randomized aliases, relation-preserving abstractions, and a fail-closed barrier, downlinking compact conditional branches resolved locally after rolling back polluted draft reasoning. Across diverse policy domains and external tool suites without domain engineering, our framework markedly surpasses redacted cloud planning, matches plaintext cloud reliability with far fewer remote calls, eliminates direct literal disclosure and cross-call alias linkability without a privacy utility tax, resists frontier inference attacks, and substantially accelerates edge execution.",
+    "updated" : "2026-12-28T13:13:29Z",
+    "published" : "2026-12-28T13:13:29Z",
+    "authors" : [
+      {
+        "name" : "Tao Huang"
+      },
+      {
+        "name" : "Guosen Wu"
+      },
+      {
+        "name" : "Yibo Liu"
+      },
+      {
+        "name" : "Xu Yang"
+      },
+      {
+        "name" : "Guolong Zheng"
+      },
+      {
+        "name" : "Chen Hou"
+      }
+    ],
+    "categories" : [
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.44616v1",
+    "title" : "PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair",
+    "summary" : "When LLM agents combine specialized skills, intermediate outputs may contain both the findings needed for subsequent decisions and sensitive records. Cross-skill authorization ambiguity arises when users authorize each step of a workflow without specifying which parts of these outputs the agent may share with a given recipient. This ambiguity can lead to privacy leakage even when the agent delivers the correct results to the intended recipient. Strict controls can block legitimate submissions, while permissive checks may miss sensitive fields in attachments. We introduce PrivRepair, a runtime privacy defense for multi-skill workflows based on task-aware bidirectional tracing and repair. From the full task history, PrivRepair infers task requirements and permitted disclosures for each purpose and recipient. It traces dependencies backward from the current operation and forward from restricted fields to identify potential disclosure paths. PrivRepair recommends changing output fields or script settings along those paths. The agent checks that the regenerated file omits restricted fields and retains required content. We compare PrivRepair with no defense on SkillRelay and CompoSkill using Qwen3.8-Flash in OpenClaw. Across the two benchmarks, mean confirmed leakage falls from 59.90% to 1.04% and mean safe task success rises from 39.32% to 91.93%.",
+    "updated" : "2026-12-28T10:34:10Z",
+    "published" : "2026-12-28T10:34:10Z",
+    "authors" : [
+      {
+        "name" : "Peng Ying"
+      },
+      {
+        "name" : "Zhongnian Li"
+      },
+      {
+        "name" : "Xinzheng Xu"
+      },
+      {
+        "name" : "Zhixiao Wang"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.AI"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.44592v1",
+    "title" : "The Price of Joint Differential Privacy in Bandits",
+    "summary" : "In a bandit problem with one new person per round, joint differential privacy (JDP) protects each person's data against all the others, who do not see that person's arm. Trace privacy is stronger: it protects the same data even if a log of all arms is visible. For $K\\ge2$ arms, $T\\ge K$ people, $0<\\varepsilon\\le1$ and $0<δ\\le1/(100T)$, we show that the minimax regret under $(\\varepsilon,δ)$-JDP is, up to logarithms of $K$, $T$ and $1/δ$, $\\min\\{T, (KT)^{1/2}+1/\\varepsilon+\\min\\{K^{1/3}T^{2/3}, K^{1/2}(T/\\varepsilon)^{1/3}\\}\\}.$ Up to these logarithms, privacy adds at most $K^{1/2}/\\varepsilon$ to the nonprivate rate $(KT)^{1/2}$, against $K/\\varepsilon$ for visible arms. Under pure JDP ($δ=0$) privacy can still add a term of order $K/\\varepsilon$, but hidden arms help at short horizons: for $T=K^2$ and $\\varepsilon=1/K$ the rate is $K^{5/3}$, against $K^2$ for visible arms. The two guarantees have the same rate for $T\\ge K/\\varepsilon^2$ and for constant $\\varepsilon$. For fixed $K$ and privacy levels $0<\\varepsilon_T\\le1$, pure JDP permits the optimal nonprivate coefficient of $\\log T$ on every fixed i.i.d. instance with rewards in $[0,1]$ if and only if $\\varepsilon_T\\log T\\to\\infty$. The gap between JDP and trace privacy also refutes a lemma that Vietri et al. use to derive lower bounds for private reinforcement learning. For every number of states and steps, their regret and PAC lower bounds fail on finite runs with many actions and small $\\varepsilon$, if the constants are uniform in both. Hiding one action at a time gives a pure JDP sample bound whose privacy term is logarithmic in the action count. We also treat fixed-sample identification of a good arm, private contexts, and linear bandits with fixed arms of rank $d$, where $(\\varepsilon,δ)$-JDP with $0<δ<1$ adds at most $d^{1/2}/\\varepsilon$ up to logarithms of $K$, $T$ and $1/δ$.",
+    "updated" : "2026-12-28T10:10:36Z",
+    "published" : "2026-12-28T10:10:36Z",
+    "authors" : [
+      {
+        "name" : "Chi Quan Luu"
+      }
+    ],
+    "categories" : [
+      "cs.LG",
+      "cs.CR",
+      "stat.ML"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.44538v1",
+    "title" : "InvFace: Privacy-Preserving Face Recognition using Identity-Distilling Inversion",
+    "summary" : "Sharing unprotected images for face recognition can expose sensitive visual information beyond what is needed for identity comparison. Existing protection methods transform face images into identity-preserving and visual-obscuring representations, yet their effectiveness is validated mainly empirically, leaving privacy disclosure unquantified. This paper proposes a stepwise paradigm that decomposes monolithic protection into explicit, atomic transitions whose cumulative effects are auditable. It is instantiated as a novel protection method, InvFace. InvFace performs identity-distilling inversion, where an identity-conditioned diffusion model, inverted without the identity condition, produces noise-like yet recognition-exploitable latents. This is followed by mirrored classifier-free guidance, which strengthens identity retention and disrupts direct recovery, and quantization, which makes the representation finite-valued. Taken together, this design admits information-theoretic bounds on visual disclosure beyond identity and generic reconstruction error. Extensive experiments show that InvFace matches leading prior works in recognition utility while providing stronger resistance to multiple reconstruction attacks.",
+    "updated" : "2026-12-28T09:28:32Z",
+    "published" : "2026-12-28T09:28:32Z",
+    "authors" : [
+      {
+        "name" : "Yichun Zhou"
+      },
+      {
+        "name" : "Yuxi Mi"
+      },
+      {
+        "name" : "Jianqing Xu"
+      },
+      {
+        "name" : "Qiuyang Yuan"
+      },
+      {
+        "name" : "Xuan Zhao"
+      },
+      {
+        "name" : "Shouhong Ding"
+      },
+      {
+        "name" : "Rizen Guo"
+      },
+      {
+        "name" : "Jun Wang"
+      },
+      {
+        "name" : "Jingyun Zhang"
+      },
+      {
+        "name" : "Shuigeng Zhou"
+      }
+    ],
+    "categories" : [
+      "cs.CV"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.43870v1",
+    "title" : "MedMAP: A Medically Grounded Multi-Modal Benchmark for Modality-Asymmetric Privacy",
+    "summary" : "Multi-modal data is increasingly used in high-stakes domains such as healthcare, where different modalities often exhibit unequal privacy sensitivity. For example, clinical text reports or patient attributes may require stronger privacy protection than imaging data, while also containing highly informative signals for downstream prediction tasks. We study this setting of modality-asymmetric privacy, where only a subset of modalities is endowed with strong differential privacy (DP) guarantees. We introduce MedMAP, a medically grounded benchmark for modality-asymmetric privacy comprising multi-modal healthcare datasets (MIMIC-CXR, ABIDE, and PAD-UFES-20) spanning diverse modalities, prediction tasks, and subpopulations. MedMAP standardizes protected modalities, privacy units, baselines, and evaluation protocols, enabling reproducible evaluation of privacy-utility tradeoffs in this setting.\n  We find that the added utility of the protected modality varies substantially, yielding large gains for ABIDE and PAD, but modest gains for MIMIC. Under formal privacy protection, how much of this additional utility is retained depends strongly on the task and privacy budget. None of the mechanisms we tested are uniformly dominant, and aggregate privacy-utility trends need not hold across heterogeneous subpopulations. These results show that conclusions about modality-specific privacy depend materially on the task, the predictive value of the protected modality, privacy budget, and subpopulations, motivating standardized evaluation across these conditions.",
+    "updated" : "2026-12-27T18:45:10Z",
+    "published" : "2026-12-27T18:45:10Z",
+    "authors" : [
+      {
+        "name" : "Kaushik Ningappa Doddamani"
+      },
+      {
+        "name" : "Karthick Krishna Mahendran"
+      },
+      {
+        "name" : "Janardhan Kulkarni"
+      },
+      {
+        "name" : "Abhradeep Guha Thakurta"
+      },
+      {
+        "name" : "Saurav Prakash"
+      },
+      {
+        "name" : "Krishna Pillutla"
+      }
+    ],
+    "categories" : [
+      "cs.LG",
+      "cs.AI"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.43684v1",
+    "title" : "Privacy-Preserving Adaptive-Regularized Federated Latent Factorization of Tensors for Large-Scale Dynamic Weighted Directed Networks",
+    "summary" : "Large-scale dynamic weighted directed networks (DWDNs) encode time-varying interactions in recommender systems, Web services, and online social networks. Latent factorization of tensors (LFT) represents a DWDN as a high-dimensional incomplete tensor and recovers its latent structure through low-rank factors. Conventional LFT requires distributed interaction data to be collected centrally, which can expose private information. Federated learning (FL) provides an alternative by keeping raw data with their owners and coordinating only model updates. Federated LFT applies this paradigm by retaining local factors at clients while coordinating shared factors through a server. However, its uniform regularization coefficient does not account for differences in the amount of training data supporting individual factors. We therefore propose adaptive-regularized federated latent factorization of tensors (AR-FedLFT). AR-FedLFT retains the basic federated LFT architecture and replaces uniform regularization with bounded, data-density-aware penalties. Factors supported by fewer observations receive stronger regularization, while clipping prevents excessive shrinkage. In reported comparisons on Yelp, CDs, Network6a, and Network7a, AR-FedLFT obtains lower RMSE and MAE values than seven representative federated recommendation baselines on all four datasets. These results indicate that AR-FedLFT is a competitive, low-overhead approach to privacy-oriented representation learning in large-scale DWDNs.",
+    "updated" : "2026-12-27T15:18:51Z",
+    "published" : "2026-12-27T15:18:51Z",
+    "authors" : [
+      {
+        "name" : "Yaqian Zhan"
+      },
+      {
+        "name" : "Jialan He"
+      },
+      {
+        "name" : "Tianzhu Chen"
+      }
+    ],
+    "categories" : [
+      "cs.LG"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.43669v1",
+    "title" : "Finite-Key Side-Channel-Secure Quantum Key Distribution with Asymptotically Optimal Privacy Entropy",
+    "summary" : "We propose a unified side-channel-secure quantum key distribution protocol with asymptotically optimal privacy entropy (AOPE-SCS). The protocol supports two encoding methods, intensity coding (IC) and phase coding (PC). A single proof establishes composable finite-key security for both methods against arbitrary coherent attacks. Using a common two-state virtual-source model, we combine complex operator interpolation with continuous binomial spectral filtering to preserve coherence between the error-free and bit-error subspaces. Both methods use all retained rounds for key generation without random test sampling. We compare finite-key rates with Gram benchmarks at matched one-way reconciliation cost. In simulations with $10^{12}$ pulse pairs and $4\\%$ misalignment, both methods achieve more than $99\\%$ of their respective asymptotic Gram-matrix limits at $100$ km. At this distance, the IC and PC methods achieve $2.05$ and $4.41$ times the key rates of the corresponding earlier protocols, respectively. The maximum distance for a positive key increases by $36$ km for IC and $47$ km for PC. PC gives higher rates at low misalignment, while IC tolerates larger phase errors.",
+    "updated" : "2026-12-27T15:08:01Z",
+    "published" : "2026-12-27T15:08:01Z",
+    "authors" : [
+      {
+        "name" : "Cong Jiang"
+      },
+      {
+        "name" : "Xiang-Bin Wang"
+      }
+    ],
+    "categories" : [
+      "quant-ph"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.41523v1",
+    "title" : "Shared DP Noise Inflates Shadow-Model Privacy Audits of Differentially Private LLM Adaptations",
+    "summary" : "Shadow-model membership inference attacks (MIAs), such as RMIA and the reference attack, are widely used to audit differentially private (DP) training. An audit should measure what an attacker can learn without knowing the randomness used in training, the same assumption behind the DP-SGD guarantee. If the shadow model is trained with the target's DP noise, it no longer does. We study the effect of shared noise on audits of DP-adapted language models. For last-layer adaptation of Pythia-1B at epsilon = 0.1, the RMIA AUC is 0.73 when target and shadow use the same seed, and drops to 0.51 when only the shadow's seed changes. At epsilon = 8 with default settings the effect is largest for the last layer, smaller for LoRA and smallest for prefix tuning, but with prefix tuning tuned to the validation loss published by a recent benchmark, the inflation on GitHub grows to 0.23. We also observe it on GPT-Neo 125M and OLMo 1B. Re-seeding the shadow's noise alone reproduces the full drop, while re-seeding only the batch order has no measurable effect, and comparing noise tensors confirms that the shadow receives the target's Gaussian draws. At epsilon = 0.1 and 1, the shared-seed AUC exceeds the largest AUC any test on a single epsilon-DP model can reach, a cheap one-sided check for shared randomness that cannot flag anything at epsilon = 8, where the ceiling is close to 1. Shared initialisation is known to inflate attacks on non-private models; we measure shared noise for DP-SGD adaptation of LLMs and recommend an independent noise seed for every shadow model. In the benchmark's released code a shared seed is the default, and its published RMIA AUCs are close to our shared-seed values in several settings, though not in all of them. This does not establish which seeds the published runs used. Our experiments are small, and those on language models use a single code base.",
+    "updated" : "2026-12-24T20:30:54Z",
+    "published" : "2026-12-24T20:30:54Z",
+    "authors" : [
+      {
+        "name" : "Mohammad Shahab Uddin"
+      },
+      {
+        "name" : "A M Mahmud Chowdhury"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.CL",
+      "cs.LG"
+    ]
   }
 ]
