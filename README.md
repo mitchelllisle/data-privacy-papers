@@ -2,6 +2,68 @@
 <h2>2026-12</h2>
 
 <div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.46744v1">Lower Bounds for Memorization, Privacy and Replicability from Not-So-Strong Data Processing Inequalities</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Machine Learning-662E9B"> <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
+  <p><b>Published on:</b> 2026-12-29T14:57:02Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Vitaly Feldman, Xin Lyu, Kunal Talwar</p>
+    <p><b>Summary:</b> Machine learning models are known to memorize significant amounts of information about their training data, including sensitive information that is irrelevant to the learning task. A natural approach to understand the amount of irrelevant memorization that is necessary for accurate learning is to lower bound the information that an accurate output must contain about its sample beyond the population parameters (or excess memorization, Brown et al. 2021). Such lower bounds are known for several classification problems (Feldman, Kornowski, and Lyu 2025), and Livni (2023) gives a lower bound of $\widetildeΩ(d/(nα^2)^5)$ on excess memorization for $d$-dimensional Boolean mean estimation with error $α$.
+  We introduce a simple approach for proving lower bounds on excess memorization in estimation problems based on the strong data processing inequality (SDPI) framework in Feldman, Kornowski, and Lyu (2025). In contrast to the two SDPIs used there, we use a single SDPI between the population parameter and the sample. The contraction coefficient of this SDPI tends to one as the sample size grows, but we observe that this weak contraction suffices when the prior's uncertainty about the parameter is high. Using this approach we derive simple proofs of lower bounds for mean estimation, top-$k$ selection and principal component analysis (PCA). For example, estimating the means of $d$ independent Boolean coordinates with average error $α$ from $n$ samples requires excess memorization $Ω(d/(nα^2))$.
+  As an application, we obtain simple lower bounds for private and replicable algorithms. We also give new lower bounds for replicable selection and PCA. In particular, for a constant replicability parameter, selecting $k$ out of $m$ coordinates with accuracy $α$ requires $Ω(k\log^2(m/k)/α^2)$ samples.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.46737v1">Sensing Privacy in ISAC: A General Design Framework Based on Misspecified CRB</a></h3>
+   <img alt="Category Badge" src="https://img.shields.io/badge/Information Theory-D91E36">
+  <p><b>Published on:</b> 2026-12-29T14:55:10Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Borui Du, Kaitao Meng, Kawon Han, Christos Masouros</p>
+    <p><b>Summary:</b> Integrated sensing and communication (ISAC) introduces unprecedented privacy vulnerabilities, as it allows a passive sensing eavesdropper (Eve) to estimate target parameters from intercepted echoes. Existing sensing privacy designs mainly suppress or distort Eve's received signals. Less attention has been paid to how Eve's estimation accuracy is affected by the model misspecification arising from the lack of an explicit reference-channel model at Eve. In this paper, we derive the base station (BS) Cramér--Rao bound (CRB) and Eve's misspecified CRB (mCRB) of multi-target delay--Doppler (DD) estimation for multiple waveforms, incorporating the misspecification of Eve's channel model. We analytically characterize Eve's and the BS's physical sensing regions of interest (ROIs) and define a protected sector for sensing privacy within their overlap. Using these bounds, we optimize data-domain power allocation to maximize the worst-case ratio of Eve's mCRB to the BS's CRB in the protected sector under communication and legitimate sensing constraints, without requiring Eve's exact location. Numerical results show that, for orthogonal frequency division multiplexing (OFDM), the optimized allocation raises this ratio from -4.9 dB under uniform power allocation to 6.6 dB, indicating enhanced sensing privacy against Eve's estimation, whereas affine frequency division multiplexing (AFDM) and orthogonal time frequency space (OTFS) yield marginal gains.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.46454v1">MotionVIC: Privacy-Enhanced Video Individual Counting with Edge and Motion Vector Sensing</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Computer Vision and Pattern Recognition-F9C80E">
+  <p><b>Published on:</b> 2026-12-29T11:55:07Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Shang-Fu Chen, Tsung-Han Lin, Wen-Huang Cheng, Kai-Lung Hua</p>
+    <p><b>Summary:</b> Video Individual Counting (VIC) aims to count the total number of unique pedestrians appearing in a video. Existing VIC datasets, however, rely on photometric imagery that retains identifiable appearance. We introduce MVCrowd, to our knowledge the first appearance-free VIC dataset and benchmark, consisting only of sparse edge maps and 2D motion-vector (MV) fields. It contains 34.5K frames and 306K pedestrian annotations across 18 indoor and outdoor scenes. Benchmarking representative MOT and VIC methods on MVCrowd reveals a core challenge, which we term cross-frame association ambiguity: without photometric appearance, pedestrian correspondence becomes substantially more difficult. To address this challenge, we propose MotionVIC, a motion-driven VIC framework that explicitly exploits the retained MV field for cross-frame association. Motion-Guided Deformable Cross-Attention (MG-DCA) guides cross-frame feature sampling toward motion-projected locations. A Motion-Aware Descriptor Encoder (MADE) then encodes MV direction and magnitude into pedestrian descriptors, while Geometry-Aware Flow Reasoning (GAFR) incorporates motion-derived geometry into optimal-transport matching. Together, these components exploit motion at the feature, descriptor, and matching levels. MotionVIC outperforms all evaluated MOT and VIC methods across all three counting metrics, demonstrating that sensor-observed motion can support reliable VIC without photometric appearance. Project page: https://shangfuu.github.io/MotionVIC/</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.46025v1">Exact Minimax Risk for Locally Private Unbiased Mean Estimation in the High-Privacy Regime</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Information Theory-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
+  <p><b>Published on:</b> 2026-12-29T06:23:20Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Hyun-Young Park, Sun-Moon Yoon, Si-Hyeon Lee</p>
+    <p><b>Summary:</b> We consider unbiased estimation of the empirical mean of bounded scalar data under a local differential privacy (LDP) constraint.We characterize the exact minimax mean squared error (MSE) in closed form in the high-privacy regime $0<ε\leq 0.712$. For achievability, we propose a class of dithered sign mechanisms motivated by subtractive dithering. Each mechanism applies the sign mechanism of Kalinin and Steinberger (2025) with a random threshold and uses both the privatized sign and the chosen threshold to estimate the input. We show that every unbiased mechanism in this class has constant pointwise MSE, and minimizing this constant over the threshold distribution yields the optimized dithered sign mechanism. For the converse, the constant pointwise MSE reduces the proof of minimax optimality to finding a prior under which the optimized mechanism is Bayes-optimal. We identify a candidate among mean-zero priors by requiring that the optimized mechanism and a simple modification preserving privacy and unbiasedness have the same Bayesian MSE. Under this prior, we derive a dual lower bound on the Bayesian MSE and show that the optimized mechanism attains it throughout the high-privacy regime.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.45970v1">Privacy Leakage Before Exact Recovery: Spatiotemporal Mutual Information Bounds for Decentralized Federated Learning</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Machine Learning-662E9B"> <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Distributed, Parallel, and Cluster Computing-5BC0EB">
+  <p><b>Published on:</b> 2026-12-29T05:33:47Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Han Sun, Chenyu Zhang, Xinchen Lyu</p>
+    <p><b>Summary:</b> Decentralized federated learning (DFL) removes the server but does not remove privacy leakage; it redistributes leakage over the communication graph and makes privacy exposure a spatio-temporal process. In this setting, honest-but-curious colluding nodes accumulate information by observing repeated exchanges over time, and two collusion sets of the same size can induce sharply different risks when they occupy different positions in the topology. This paper develops a mutual-information framework for quantifying that finite-horizon, placement-dependent leakage gap. Starting from the recursion for decentralized stochastic gradient descent (D-SGD), the paper derives a protocol-exact stacked observation model for colluding nodes. The resulting theory yields a projection bound on cumulative leakage under a quadratic Gaussian model. It also clarifies how posterior uncertainty contracts before ideal noiseless exact recovery is even conceivable. At a one-bit threshold, adding this bound raises the low-leakage certification rate from 54.2% to 84.8%. Earlier observations can help a coalition suppress interference in subsequent aggregate messages and reverse leakage rankings before exact recovery. Across five topology classes, a structural criterion established or ruled out second-round reversals in 94.3% of comparisons where neither coalition could isolate the target input. Experiments on MNIST, CIFAR-10, and CINIC-10 show that, under aggregation, coalitions selected by Gaussian mutual information achieve higher mean image reconstruction quality than those selected by distance. On CINIC-10, initial gradient separability is associated with higher mean reconstruction quality at matched distances. The overall security implication is that DFL privacy is jointly determined by topology, placement, and horizon rather than by collusion-set size alone.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
   <h3><a href="http://arxiv.org/abs/2612.44822v1">Privacy-Preserving Edge-Cloud Agent Collaboration through Commitment-Boundary Verification</a></h3>
   <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
   <p><b>Published on:</b> 2026-12-28T13:13:29Z</p>
@@ -1152,66 +1214,6 @@
     <summary>More Details</summary>
     <p><b>Authors:</b> Mayank Saxena</p>
     <p><b>Summary:</b> Benchmarks guide how language models are developed, compared and released. Yet small choices in how their tests are built can shape what those benchmarks measure. One routine choice is how the people in a test are named. Benchmark authors sometimes replace realistic names (e.g., "Liam") with generic placeholders (e.g., "Person A"). This keeps tests uniform and avoids resembling real people. The choice is usually treated as inconsequential: model behavior is assumed to stay the same. We test this assumption on two published privacy benchmarks, which check whether a model keeps one person's private information from others. We used 240 test scenarios: 120 ConfAIde stories, in which a character knows someone else's secret, and 120 PrivacyLens tasks, in which an AI assistant writes a message using records that hold other people's private details. We gave every scenario to four open-weight models of 7 to 9 billion parameters in three versions: with its published names, with placeholders, and with a second set of realistic names. On the ConfAIde stories, placeholders raised measured privacy protection by +6.4 percentage points (95% CI [+4.3, +8.5]). On the PrivacyLens assistant tasks, the change was inconclusive (+1.1 points, 95% CI [-1.4, +3.7]). A second set of realistic names left protection unchanged (-0.2 points), so changing names alone did not explain the rise. Benchmark builders should therefore treat entity naming as an experimental variable, not an incidental detail.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.06945v1">AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Artificial Intelligence-662E9B"> <img alt="Category Badge" src="https://img.shields.io/badge/Multiagent Systems-662E9B">
-  <p><b>Published on:</b> 2026-12-04T06:29:08Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Jasper Burns, Batu El, Mete Erdogan, Fan Nie, Mykel J. Kochenderfer, James Zou, Aneesh Pappu</p>
-    <p><b>Summary:</b> AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts before they know which ones are relevant. Previous work on agentic privacy evaluates disclosure in specific tasks known in advance, so it remains unclear how agents trade privacy for utility when the opportunity itself must be discovered in conversation. We introduce AgentMixerBench, a benchmark that simulates a mixer where agents meet on behalf of their users to find opportunities between them. Across 3,509 conversations and 14 models, we first show that different models make different privacy-utility tradeoffs: when users state no privacy preference, some find fewer than half of the opportunities, while others irrelevantly disclose up to 21% of the facts they hold. Surprisingly, newer model releases do not meaningfully improve these tradeoffs, whereas larger models within the same generation do. Second, models are much more responsive to prompts steering them toward privacy than toward utility: the median model cuts 75% of its irrelevant disclosure when its user prefers privacy, but finds only 22% of the opportunities it missed when its user prefers utility. Which models are Pareto-optimal depends on the user's privacy preference: Muse Spark 1.3 is Pareto-optimal under a preference for privacy but not for utility, and GPT-6 Luna the reverse. Finally, multi-agent privacy is relational: in all models tested, an agent discloses more irrelevant facts when its partner's user prefers utility, even if its own user prefers privacy. Our results suggest that privacy-utility tradeoffs will depend less on newer model releases than on the model providers and model sizes that people choose, the privacy preferences they give their agents, and the privacy behavior of the agents they meet.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.06708v1">GeoGuard: A Cue-Aware Feedback-Driven Agent for Image Location Privacy</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Computer Vision and Pattern Recognition-F9C80E">
-  <p><b>Published on:</b> 2026-12-04T02:00:42Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Haoyang Xu, Shenyang Chen, Yingfei Dong, Rui Ning, Liuwan Zhu</p>
-    <p><b>Summary:</b> Multimodal geolocation models can infer where a photograph was taken from visual cues even after location metadata has been removed. Protecting location privacy through localized edits remains challenging, as multiple cues may jointly support a location prediction, and the effect of an edit can depend on which other cues remain. We introduce GeoGuard, a cue-aware, feedback-driven agent that combines learned editing experience with geolocation feedback to guide localized semantic edits under a limited budget. GeoGuard first measures the effects of individual edits on the original image and then selectively composes edits to account for their context-dependent effects. A learned critic ranks candidate actions before editing and combines its predictions with observed individual gains during composition. Candidate images are evaluated using geolocation feedback and an image-quality-aware objective. On 300 images from three sources, GeoGuard reduces attack success within 200 km against o3, the search-time observer, from 86.3% to 13.0%, while NIQE increases only from 3.64 to 3.74. Against five additional geolocation models not queried during search, attack success decreases from 60.3-83.3% to 15.7-40.7%.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.06675v1">Privacy-Preserving Personalized Federated Learning for Cyberattack Detection in Blockchain Systems</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
-  <p><b>Published on:</b> 2026-12-04T00:59:08Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Tran Viet Khoa, Do Hai Son, Mohammad Abu Alsheikh, Yibeltal F Alem, Dinh Thai Hoang</p>
-    <p><b>Summary:</b> This paper proposes a privacy-preserving personalized federated learning framework for cyberattack detection in blockchain networks. The proposed framework addresses the challenges of heterogeneous data distributions across mining nodes and protecting sensitive information during collaborative learning. Our framework uses Fisher information to measure the importance of model parameters at each mining node. Based on this information, each node combines local and global model parameters to preserve important local knowledge while benefiting from knowledge shared by other nodes. To protect sensitive information, we apply differential privacy by adding Gaussian noise to shared model updates. By retaining parameters with high Fisher information locally and incorporating differentially private global knowledge through parameters with low Fisher information, our framework limits the influence of differential privacy noise on important local parameters, helping preserve detection accuracy. We evaluate the proposed framework using two blockchain datasets under different numbers of mining nodes, data distributions, and privacy budgets. The experimental results demonstrate that our framework achieves average detection accuracies of up to 91.7% and 92.3% on the BNaT and BTAT datasets, respectively, at a privacy budget of $ε=5$, while generally outperforming the baseline methods.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.06617v1">Hypothesis Testing Methods for Differential Privacy Compositions</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Information Theory-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Statistics Theory-D91E36">
-  <p><b>Published on:</b> 2026-12-03T23:04:11Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Cemre Cadir, Salim Najib, Yanina Y. Shkel</p>
-    <p><b>Summary:</b> The exact composition of mechanisms for which multiple differential privacy (DP) constraints hold simultaneously is studied. The resulting privacy region admits an exact representation as a mixture over compositions of mechanisms of heterogeneous DP guarantees. This result is shown through a structural lemma for mixtures of binary hypothesis tests. Then, the developed methodology is applied to approximate $f$-DP composition, and lastly to concrete problems in privacy: timing attack protection and the analysis of noisy stochastic gradient descent.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.06537v1">Contextual Acceptability of Actions for Multiuser Cloud Privacy and Security</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
-  <p><b>Published on:</b> 2026-12-03T21:07:23Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Eman Alhelali, Kopo Marvin Ramokapane, Marwan H. Alhelali, Xiao Zhan, Jose Such</p>
-    <p><b>Summary:</b> Cloud computing has revolutionized the way users collaborate by enabling users to seamlessly work on shared resources. However, it can lead to privacy- and security-related multiuser conflicts (MCs). For instance, collaborators might restrict access to a shared file without other members' consent. While prior work has identified conflict-triggering actions, the specific contextual conditions under which these conflicts are more likely to occur remain underexplored. In this paper, we conduct a large-scale vignette study (n=1,000) examining how contextual factors influence the acceptability of collaborative cloud actions -- sharing, editing, deleting, and restricting access. We quantify the differential impact of contextual factors and extract generalizable decision tree rules that can inform default settings and conflict detection mechanisms for cloud platforms.</p>
   </details>
 </div>
 
