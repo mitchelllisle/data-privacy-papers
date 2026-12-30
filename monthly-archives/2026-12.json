@@ -3408,5 +3408,121 @@
       "cs.CL",
       "cs.LG"
     ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.46744v1",
+    "title" : "Lower Bounds for Memorization, Privacy and Replicability from Not-So-Strong Data Processing Inequalities",
+    "summary" : "Machine learning models are known to memorize significant amounts of information about their training data, including sensitive information that is irrelevant to the learning task. A natural approach to understand the amount of irrelevant memorization that is necessary for accurate learning is to lower bound the information that an accurate output must contain about its sample beyond the population parameters (or excess memorization, Brown et al. 2021). Such lower bounds are known for several classification problems (Feldman, Kornowski, and Lyu 2025), and Livni (2023) gives a lower bound of $\\widetildeΩ(d/(nα^2)^5)$ on excess memorization for $d$-dimensional Boolean mean estimation with error $α$.\n  We introduce a simple approach for proving lower bounds on excess memorization in estimation problems based on the strong data processing inequality (SDPI) framework in Feldman, Kornowski, and Lyu (2025). In contrast to the two SDPIs used there, we use a single SDPI between the population parameter and the sample. The contraction coefficient of this SDPI tends to one as the sample size grows, but we observe that this weak contraction suffices when the prior's uncertainty about the parameter is high. Using this approach we derive simple proofs of lower bounds for mean estimation, top-$k$ selection and principal component analysis (PCA). For example, estimating the means of $d$ independent Boolean coordinates with average error $α$ from $n$ samples requires excess memorization $Ω(d/(nα^2))$.\n  As an application, we obtain simple lower bounds for private and replicable algorithms. We also give new lower bounds for replicable selection and PCA. In particular, for a constant replicability parameter, selecting $k$ out of $m$ coordinates with accuracy $α$ requires $Ω(k\\log^2(m/k)/α^2)$ samples.",
+    "updated" : "2026-12-29T14:57:02Z",
+    "published" : "2026-12-29T14:57:02Z",
+    "authors" : [
+      {
+        "name" : "Vitaly Feldman"
+      },
+      {
+        "name" : "Xin Lyu"
+      },
+      {
+        "name" : "Kunal Talwar"
+      }
+    ],
+    "categories" : [
+      "cs.LG",
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.46737v1",
+    "title" : "Sensing Privacy in ISAC: A General Design Framework Based on Misspecified CRB",
+    "summary" : "Integrated sensing and communication (ISAC) introduces unprecedented privacy vulnerabilities, as it allows a passive sensing eavesdropper (Eve) to estimate target parameters from intercepted echoes. Existing sensing privacy designs mainly suppress or distort Eve's received signals. Less attention has been paid to how Eve's estimation accuracy is affected by the model misspecification arising from the lack of an explicit reference-channel model at Eve. In this paper, we derive the base station (BS) Cramér--Rao bound (CRB) and Eve's misspecified CRB (mCRB) of multi-target delay--Doppler (DD) estimation for multiple waveforms, incorporating the misspecification of Eve's channel model. We analytically characterize Eve's and the BS's physical sensing regions of interest (ROIs) and define a protected sector for sensing privacy within their overlap. Using these bounds, we optimize data-domain power allocation to maximize the worst-case ratio of Eve's mCRB to the BS's CRB in the protected sector under communication and legitimate sensing constraints, without requiring Eve's exact location. Numerical results show that, for orthogonal frequency division multiplexing (OFDM), the optimized allocation raises this ratio from -4.9 dB under uniform power allocation to 6.6 dB, indicating enhanced sensing privacy against Eve's estimation, whereas affine frequency division multiplexing (AFDM) and orthogonal time frequency space (OTFS) yield marginal gains.",
+    "updated" : "2026-12-29T14:55:10Z",
+    "published" : "2026-12-29T14:55:10Z",
+    "authors" : [
+      {
+        "name" : "Borui Du"
+      },
+      {
+        "name" : "Kaitao Meng"
+      },
+      {
+        "name" : "Kawon Han"
+      },
+      {
+        "name" : "Christos Masouros"
+      }
+    ],
+    "categories" : [
+      "eess.SP",
+      "cs.IT"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.46454v1",
+    "title" : "MotionVIC: Privacy-Enhanced Video Individual Counting with Edge and Motion Vector Sensing",
+    "summary" : "Video Individual Counting (VIC) aims to count the total number of unique pedestrians appearing in a video. Existing VIC datasets, however, rely on photometric imagery that retains identifiable appearance. We introduce MVCrowd, to our knowledge the first appearance-free VIC dataset and benchmark, consisting only of sparse edge maps and 2D motion-vector (MV) fields. It contains 34.5K frames and 306K pedestrian annotations across 18 indoor and outdoor scenes. Benchmarking representative MOT and VIC methods on MVCrowd reveals a core challenge, which we term cross-frame association ambiguity: without photometric appearance, pedestrian correspondence becomes substantially more difficult. To address this challenge, we propose MotionVIC, a motion-driven VIC framework that explicitly exploits the retained MV field for cross-frame association. Motion-Guided Deformable Cross-Attention (MG-DCA) guides cross-frame feature sampling toward motion-projected locations. A Motion-Aware Descriptor Encoder (MADE) then encodes MV direction and magnitude into pedestrian descriptors, while Geometry-Aware Flow Reasoning (GAFR) incorporates motion-derived geometry into optimal-transport matching. Together, these components exploit motion at the feature, descriptor, and matching levels. MotionVIC outperforms all evaluated MOT and VIC methods across all three counting metrics, demonstrating that sensor-observed motion can support reliable VIC without photometric appearance. Project page: https://shangfuu.github.io/MotionVIC/",
+    "updated" : "2026-12-29T11:55:07Z",
+    "published" : "2026-12-29T11:55:07Z",
+    "authors" : [
+      {
+        "name" : "Shang-Fu Chen"
+      },
+      {
+        "name" : "Tsung-Han Lin"
+      },
+      {
+        "name" : "Wen-Huang Cheng"
+      },
+      {
+        "name" : "Kai-Lung Hua"
+      }
+    ],
+    "categories" : [
+      "cs.CV"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.46025v1",
+    "title" : "Exact Minimax Risk for Locally Private Unbiased Mean Estimation in the High-Privacy Regime",
+    "summary" : "We consider unbiased estimation of the empirical mean of bounded scalar data under a local differential privacy (LDP) constraint.We characterize the exact minimax mean squared error (MSE) in closed form in the high-privacy regime $0<ε\\leq 0.712$. For achievability, we propose a class of dithered sign mechanisms motivated by subtractive dithering. Each mechanism applies the sign mechanism of Kalinin and Steinberger (2025) with a random threshold and uses both the privatized sign and the chosen threshold to estimate the input. We show that every unbiased mechanism in this class has constant pointwise MSE, and minimizing this constant over the threshold distribution yields the optimized dithered sign mechanism. For the converse, the constant pointwise MSE reduces the proof of minimax optimality to finding a prior under which the optimized mechanism is Bayes-optimal. We identify a candidate among mean-zero priors by requiring that the optimized mechanism and a simple modification preserving privacy and unbiasedness have the same Bayesian MSE. Under this prior, we derive a dual lower bound on the Bayesian MSE and show that the optimized mechanism attains it throughout the high-privacy regime.",
+    "updated" : "2026-12-29T06:23:20Z",
+    "published" : "2026-12-29T06:23:20Z",
+    "authors" : [
+      {
+        "name" : "Hyun-Young Park"
+      },
+      {
+        "name" : "Sun-Moon Yoon"
+      },
+      {
+        "name" : "Si-Hyeon Lee"
+      }
+    ],
+    "categories" : [
+      "cs.IT",
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.45970v1",
+    "title" : "Privacy Leakage Before Exact Recovery: Spatiotemporal Mutual Information Bounds for Decentralized Federated Learning",
+    "summary" : "Decentralized federated learning (DFL) removes the server but does not remove privacy leakage; it redistributes leakage over the communication graph and makes privacy exposure a spatio-temporal process. In this setting, honest-but-curious colluding nodes accumulate information by observing repeated exchanges over time, and two collusion sets of the same size can induce sharply different risks when they occupy different positions in the topology. This paper develops a mutual-information framework for quantifying that finite-horizon, placement-dependent leakage gap. Starting from the recursion for decentralized stochastic gradient descent (D-SGD), the paper derives a protocol-exact stacked observation model for colluding nodes. The resulting theory yields a projection bound on cumulative leakage under a quadratic Gaussian model. It also clarifies how posterior uncertainty contracts before ideal noiseless exact recovery is even conceivable. At a one-bit threshold, adding this bound raises the low-leakage certification rate from 54.2% to 84.8%. Earlier observations can help a coalition suppress interference in subsequent aggregate messages and reverse leakage rankings before exact recovery. Across five topology classes, a structural criterion established or ruled out second-round reversals in 94.3% of comparisons where neither coalition could isolate the target input. Experiments on MNIST, CIFAR-10, and CINIC-10 show that, under aggregation, coalitions selected by Gaussian mutual information achieve higher mean image reconstruction quality than those selected by distance. On CINIC-10, initial gradient separability is associated with higher mean reconstruction quality at matched distances. The overall security implication is that DFL privacy is jointly determined by topology, placement, and horizon rather than by collusion-set size alone.",
+    "updated" : "2026-12-29T05:33:47Z",
+    "published" : "2026-12-29T05:33:47Z",
+    "authors" : [
+      {
+        "name" : "Han Sun"
+      },
+      {
+        "name" : "Chenyu Zhang"
+      },
+      {
+        "name" : "Xinchen Lyu"
+      }
+    ],
+    "categories" : [
+      "cs.LG",
+      "cs.CR",
+      "cs.DC"
+    ]
   }
 ]
