@@ -2,6 +2,54 @@
 <h2>2026-12</h2>
 
 <div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.48993v1">Privacy Challenges in Data Stewardship at Higher Education Institutions in the USA</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Computers and Society-5BC0EB">
+  <p><b>Published on:</b> 2026-12-30T17:58:42Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Easton Kelso, Wenqi Shan, Ece Gumusel, Rakibul Hasan</p>
+    <p><b>Summary:</b> Higher education institutions (HEIs) have become complex ecosystems of digital technologies supporting education, research, HR, health, campus law enforcement, and other services. As these technologies collect enormous amounts of data from their users and the environment, there has been a surge in interest among researchers, practitioners, and private vendors to leverage this data for research and product development. However, HEIs are subject to legal and ethical obligations to ensure the privacy and safety of data subjects. How these obligations are carried out, and what challenges may bar their fulfillment, remain unexplored. To address this gap, we conducted a semi-structured interview study with 26 participants spanning HEI leadership, data stewards, and researchers at 17 HEIs across the United States. Following a grounded theory approach, we discover that privacy and liability concerns are major factors data stewards consider before sharing data. However, a lack of a standardized process and expertise in data privacy mechanisms and threat modeling tools preclude them from accurately determining and quantifying privacy risks. Consequently, privacy is generally reduced to preventing unauthorized access to data, overlooking a broader range of harms. This situation favors sharing data with industry partners because they offer contractual safeguards and established connections as well as can boost institutional reputation. In contrast, critical research that might surface practices portraying the institution in a negative light are generally not supported. We discuss the implications of our findings and provide concrete recommendations for the S&P community, data stewards, and HEI leadership to meaningfully improve privacy and safety of institutional data.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.48374v1">PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Computation and Language-04E762"> <img alt="Category Badge" src="https://img.shields.io/badge/Machine Learning-662E9B">
+  <p><b>Published on:</b> 2026-12-30T12:43:19Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Zixuan Zhang, Jinxin Zuo, Jinxiang Pang, Yueming Lu, Fenghua Li</p>
+    <p><b>Summary:</b> As large language models (LLMs) advance in contextual reasoning, publicly released unstructured texts containing sensitive information, such as clinical notes, industrial logs, and social media posts, face growing inference-time privacy risks, demanding reliable measurement of text obfuscation efficacy and residual leakage. However, existing auditing methods, including surface matching, black-box LLM judges, and dense representation probes, generalize poorly to unseen obfuscators or open-vocabulary secrets and fail to provide interpretable localization of the semantic concepts or text spans driving exposure. We present PrivSpec, an interpretable privacy auditing framework built on pretrained sparse autoencoders (SAEs) that combines format-aligned counterfactual controls with privacy-specificity weighting to isolate secret-related sparse concepts while suppressing background context and positional sink noise without manual rules. Reusing the same frozen features and weights in a single forward pass, PrivSpec applies unsupervised log-compressed aggregation to jointly output risk scores and annotation-free token-level attribution for compliance review and targeted remediation. Across two independent auditing backbones and multilingual benchmarks, PrivSpec improves open-vocabulary risk ranking by up to 6.5 percentage points in ROC-AUC over regularized dense linear probes and achieves up to 0.947 ROC-AUC under zero-retraining transfer to unseen obfuscators while avoiding the score collapse of supervised probes. Its token-level attribution also improves implicit quasi-identifier localization by 12.8 percentage points over dense projection and guides iterative redaction to reduce attack success rate on compromised texts from 100% to 35%-55%, while its risk scoring attains 80%-90% high-risk triage precision under a 10% review budget.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.47714v1">P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Artificial Intelligence-662E9B">
+  <p><b>Published on:</b> 2026-12-30T04:08:17Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Enhan Zhao, Yuanrui Zhang, Zhang Zhang, Wei Wu, Di He</p>
+    <p><b>Summary:</b> Public mathematical benchmarks often release reusable solutions that risk data contamination, whereas private benchmarks require trusting a central judge with both answers and scores, creating a dilemma between public auditability and answer protection. To handle this, we introduce P$^{4}$Bench, a proof-carrying, publicly verifiable, and privacy-preserving framework that separates checking a construction from publishing it. Each task releases a statement, arithmetic verifier circuit, and scoring rule; solvers publish signed Groth16 proofs (optionally certifying graded bounds) for public auditing, while the harness enforces decoding policies. Across 86 Circom verifier circuits (51 solvable, 35 open-frontier) and seven models, 128k solvable accuracy spans 2.0% to 84.3% (0/35 open), while post-hoc rescoring up to 256k on fixed outputs reverses the top two (46/51 vs. 43/51, under Neon's wider native window). Verification is lightweight: each signed submission is 1,086 B (723 B bare proof) and verifies in 0.25 s, with all 141 model proofs audited in 10.1 s. We release these signed proofs and 86 witness-free encoders for independent reproduction.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.47487v1">Regulating Privacy-Enhancing Crypto-Assets: A Selective Transparency Model</a></h3>
+  <img alt="Category Badge" src="https://img.shields.io/badge/Computers and Society-5BC0EB"> <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
+  <p><b>Published on:</b> 2026-12-29T23:51:14Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> A. J. Santos</p>
+    <p><b>Summary:</b> The legal status of privacy-enhancing crypto-assets under European Union financial law remains unsettled. The uncertainty centres on two provisions. Article 76(3) of the Markets in Crypto-Assets Regulation concerns a crypto-asset service provider's ability to identify holders and access their transaction history. Article 79(1) of the Anti-Money Laundering Regulation prohibits obliged entities from maintaining anonymous crypto-asset accounts or accounts that otherwise enable anonymisation or obfuscation, including through anonymity-enhancing coins. Applying the Court of Justice of the European Union's interpretive approach, this article argues that Article 76(3) requires observability within the intermediary-customer relationship, while Article 79(1) does not categorically prohibit privacy-enhancing crypto-assets. It develops the concept of selective transparency: transaction data remain shielded from public view, while authorised parties retain auditable access to customer-linked wallet activity through controlled disclosure mechanisms. Where such observability is feasible, requiring public traceability would be unnecessary and disproportionate, limiting the rights to private life, communications, and data protection protected by Articles 7 and 8 of the Charter of Fundamental Rights.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
   <h3><a href="http://arxiv.org/abs/2612.46744v1">Lower Bounds for Memorization, Privacy and Replicability from Not-So-Strong Data Processing Inequalities</a></h3>
   <img alt="Category Badge" src="https://img.shields.io/badge/Machine Learning-662E9B"> <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
   <p><b>Published on:</b> 2026-12-29T14:57:02Z</p>
@@ -40,13 +88,13 @@
 
 
 <div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.46025v1">Exact Minimax Risk for Locally Private Unbiased Mean Estimation in the High-Privacy Regime</a></h3>
+  <h3><a href="http://arxiv.org/abs/2612.46025v2">Exact Minimax Risk for Locally Private Unbiased Mean Estimation in the High-Privacy Regime</a></h3>
   <img alt="Category Badge" src="https://img.shields.io/badge/Information Theory-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
   <p><b>Published on:</b> 2026-12-29T06:23:20Z</p>
   <details>
     <summary>More Details</summary>
     <p><b>Authors:</b> Hyun-Young Park, Sun-Moon Yoon, Si-Hyeon Lee</p>
-    <p><b>Summary:</b> We consider unbiased estimation of the empirical mean of bounded scalar data under a local differential privacy (LDP) constraint.We characterize the exact minimax mean squared error (MSE) in closed form in the high-privacy regime $0<ε\leq 0.712$. For achievability, we propose a class of dithered sign mechanisms motivated by subtractive dithering. Each mechanism applies the sign mechanism of Kalinin and Steinberger (2025) with a random threshold and uses both the privatized sign and the chosen threshold to estimate the input. We show that every unbiased mechanism in this class has constant pointwise MSE, and minimizing this constant over the threshold distribution yields the optimized dithered sign mechanism. For the converse, the constant pointwise MSE reduces the proof of minimax optimality to finding a prior under which the optimized mechanism is Bayes-optimal. We identify a candidate among mean-zero priors by requiring that the optimized mechanism and a simple modification preserving privacy and unbiasedness have the same Bayesian MSE. Under this prior, we derive a dual lower bound on the Bayesian MSE and show that the optimized mechanism attains it throughout the high-privacy regime.</p>
+    <p><b>Summary:</b> We consider unbiased estimation of the empirical mean of bounded scalar data under a local differential privacy (LDP) constraint. We characterize the exact minimax mean squared error (MSE) in closed form in the high-privacy regime $0<ε\leq 0.712$. For achievability, we propose a class of dithered sign mechanisms motivated by subtractive dithering. Each mechanism applies the sign mechanism of Kalinin and Steinberger (2025) with a random threshold and uses both the privatized sign and the chosen threshold to estimate the input. We show that every unbiased mechanism in this class has constant pointwise MSE, and minimizing this constant over the threshold distribution yields the optimized dithered sign mechanism. For the converse, the constant pointwise MSE reduces the proof of minimax optimality to finding a prior under which the optimized mechanism is Bayes-optimal. We identify a candidate among mean-zero priors by requiring that the optimized mechanism and a simple modification preserving privacy and unbiasedness have the same Bayesian MSE. Under this prior, we derive a dual lower bound on the Bayesian MSE and show that the optimized mechanism attains it throughout the high-privacy regime.</p>
   </details>
 </div>
 
@@ -76,13 +124,13 @@
 
 
 <div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.44616v1">PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair</a></h3>
+  <h3><a href="http://arxiv.org/abs/2612.44616v2">PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair</a></h3>
   <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Artificial Intelligence-662E9B">
   <p><b>Published on:</b> 2026-12-28T10:34:10Z</p>
   <details>
     <summary>More Details</summary>
     <p><b>Authors:</b> Peng Ying, Zhongnian Li, Xinzheng Xu, Zhixiao Wang</p>
-    <p><b>Summary:</b> When LLM agents combine specialized skills, intermediate outputs may contain both the findings needed for subsequent decisions and sensitive records. Cross-skill authorization ambiguity arises when users authorize each step of a workflow without specifying which parts of these outputs the agent may share with a given recipient. This ambiguity can lead to privacy leakage even when the agent delivers the correct results to the intended recipient. Strict controls can block legitimate submissions, while permissive checks may miss sensitive fields in attachments. We introduce PrivRepair, a runtime privacy defense for multi-skill workflows based on task-aware bidirectional tracing and repair. From the full task history, PrivRepair infers task requirements and permitted disclosures for each purpose and recipient. It traces dependencies backward from the current operation and forward from restricted fields to identify potential disclosure paths. PrivRepair recommends changing output fields or script settings along those paths. The agent checks that the regenerated file omits restricted fields and retains required content. We compare PrivRepair with no defense on SkillRelay and CompoSkill using Qwen3.8-Flash in OpenClaw. Across the two benchmarks, mean confirmed leakage falls from 59.90% to 1.04% and mean safe task success rises from 39.32% to 91.93%.</p>
+    <p><b>Summary:</b> When LLM agents combine specialized skills, intermediate outputs may contain both the findings needed for subsequent decisions and sensitive records. Cross-skill authorization ambiguity arises when users authorize each step of a workflow without specifying which parts of these outputs the agent may share with a given recipient. This ambiguity can lead to privacy leakage even when the agent delivers the correct results to the intended recipient. Strict controls can block legitimate submissions, while permissive checks may miss sensitive fields in attachments. We introduce PrivRepair, a runtime privacy defense for multi-skill workflows based on task-aware bidirectional tracing and repair. From the full task history, PrivRepair infers task requirements and permitted disclosures for each purpose and recipient. It traces dependencies backward from the current operation and forward from restricted fields to identify potential disclosure paths. PrivRepair recommends changing output fields or script settings along those paths. The agent checks that the regenerated file omits restricted fields and retains required content. We compare PrivRepair with no defense on SkillRelay and CompoSkill using Qwen3.8-Flash in OpenClaw. Across the two benchmarks, mean confirmed leakage falls from 59.90% to 1.04% and mean safe task success rises from 38.54% to 91.93%.</p>
   </details>
 </div>
 
@@ -100,7 +148,7 @@
 
 
 <div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.44538v1">InvFace: Privacy-Preserving Face Recognition using Identity-Distilling Inversion</a></h3>
+  <h3><a href="http://arxiv.org/abs/2612.44538v2">InvFace: Privacy-Preserving Face Recognition Using Identity-Distilling Inversion</a></h3>
   <img alt="Category Badge" src="https://img.shields.io/badge/Computer Vision and Pattern Recognition-F9C80E">
   <p><b>Published on:</b> 2026-12-28T09:28:32Z</p>
   <details>
@@ -1164,56 +1212,6 @@
     <summary>More Details</summary>
     <p><b>Authors:</b> Jaden Huang, Edwin Rios, Fengpei Yuan</p>
     <p><b>Summary:</b> Individuals living with dementia often exhibit poor gait and erratic step timing, significantly increasing their risk of falls, raising the cost of healthcare, diminishing independence, and jeopardizing safety. For tracking gait in real-world situations, wearable sensing technologies provide a useful alternative to vision-based systems. However, existing wearable devices such as wristbands or pendants are often forgotten or rejected by residents due to the stigma of being tracked. This work represents the initial stage of a long-term project that uses a custom, comfortable and convenient smart insole to enable real-time gait therapy and fall-related risk detection. The insole integrates an inertial measurement unit and a 16-point plantar-pressure array to capture high-resolution gait dynamics. We present a new labeled dataset of six clinically relevant activities that were gathered using this device, and we compare classical and deep learning models for classification performance. These models include Logistic Regression, Random Forest, LSTM, GRU, CNN-LSTM, and Transformer architectures. Results demonstrate that deep learning models, particularly hybrid and recurrent architectures, achieve the highest classification performance. Our results show that the insole-based system is capable of real-time mobility monitoring and fall risk assessment. It has the potential to bridge the gap between clinical safety and resident privacy in dementia care.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.07974v1">What Dating Apps Show About Us: A Sociotechnical Measurement Study of Security and Privacy Weaknesses in Android Dating Applications</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
-  <p><b>Published on:</b> 2026-12-04T18:58:17Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Ayush Daga, Laraib Asif, Sanchari Das</p>
-    <p><b>Summary:</b> Dating applications process highly sensitive personal data, including location, relationship intent, sexual orientation, and intimate communications, whose exposure can lead to documented real-world harms such as stalking, coercion, outing, and reputational damage. We present a measurement study of 127 Android dating applications, each with at least one million downloads, using an automated MobSF-based static analysis pipeline. We examine four dimensions of risk: permission declarations, manifest-level misconfigurations, cryptographic weaknesses, and third-party tracker integration. Across the corpus, we identified 964 permission declarations spanning three protection-level categories, of which 915 were classified as dangerous-level under our Android-based classification, with a mean of 7.20 and a median of 7 dangerous-level permissions per application. We also identified 708 exported-activity instances, 7 applications permitting cleartext traffic, and 12 applications using CBC encryption with PKCS padding. Applications contained an average of 2.06 trackers, with a median of zero, and most contained no MobSF-detected third-party tracker SDK. Applications with higher tracker counts declared fewer, not more, dangerous-level permissions ($ρ= -0.281$, $p = 0.001$, $n = 127$), a result inconsistent with a simple shared-SDK-integration explanation. We report findings from prior general-app tracking and dating-app studies, while noting that differences in samples, years, and analysis pipelines preclude direct statistical comparison. Overall, our findings characterize recurring security and privacy weaknesses in applications that process uniquely sensitive personal data and highlight opportunities for improved developer practices, platform review, and future user-centered research.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.07943v2">PANAME: An Open-Source Library for Evaluating the Privacy of AI Models</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Artificial Intelligence-662E9B"> <img alt="Category Badge" src="https://img.shields.io/badge/Machine Learning-662E9B">
-  <p><b>Published on:</b> 2026-12-04T18:41:24Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Raphaël Couronné, Nicolas Berkouk, Benoît Marion, Aurélien Bellet, Antoine Boutet, Patrick Bordes, Hanene Brachemi Meftah, Tudor Cebere, Nicolas Charbonnier, Mathieu Dagréou, Thomas Darricau, Gohar Dashyan, Romain Darous, Gaspard Defréville, Cédric Eichler, Micha Gorelick, Corentin Larroche, Etienne Maheux, Lucas Magnana, Hugo Mania, Mohamed Maouche, César Pichon, Javier Rojas Balderrama, Tom Seimandi, Lucas Serrano</p>
-    <p><b>Summary:</b> We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardized audit workflow: model integration, dataset specification, attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, PANAME aims to support both research on privacy attacks and the practical assessment of AI models by organizations, including in the context of compliance with data protection regulations. We also seek to foster an active community of contributors to expand the library with new extraction methods and ensure that it remains up to date.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.07555v2">Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Artificial Intelligence-662E9B"> <img alt="Category Badge" src="https://img.shields.io/badge/Computation and Language-04E762">
-  <p><b>Published on:</b> 2026-12-04T14:31:28Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Ahmad Mohammadi, Ivan Habernal</p>
-    <p><b>Summary:</b> People interact with large language models (LLMs) across many turns about sensitive topics such as medical conditions, legal disputes, and workplace problems. Each prompt can look harmless on its own, but the prompts together often reveal a fixed secret. Existing defenses, from sensitive-word removal to formal single-turn privacy mechanisms, treat each prompt in isolation and do not bound this sequence-level leakage. We ask how much a mechanism can limit what a whole session reveals, and whether a mechanism that runs one turn at a time can get close to that limit.
-  We formalize this setting as fixed-secret sequential obfuscation. At each turn a mechanism releases a prompt drawn from a public candidate set. An adversary who knows the mechanism watches the whole sequence and updates its guess about the secret. The goal is to bound the privacy leakage of the whole session, not of any single prompt. We propose two mechanisms: a globally optimal mechanism whose complexity grows exponentially with the number of turns, and a sequential mechanism that optimizes one turn at a time. It stays practically deployable but is only locally optimal. We prove that its per-turn constraints still imply a lower bound on the adversary's final error over the whole session.
-  We test our methods on biomedical and legal question-answering tasks. The guarantee covers the mechanism's selection among public candidate prompts. The sequential mechanism keeps the Bayes-optimal adversary close to the prior floor, improves the privacy-utility tradeoff over simple rewrites and single-constraint mechanisms, and stays within a few percent of the globally optimal mechanism's utility cost.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.07332v1">What's in a Name? How Placeholder Entities Inflate Measured Privacy in Language Models</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/Computation and Language-04E762"> <img alt="Category Badge" src="https://img.shields.io/badge/Machine Learning-662E9B">
-  <p><b>Published on:</b> 2026-12-04T11:36:42Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Mayank Saxena</p>
-    <p><b>Summary:</b> Benchmarks guide how language models are developed, compared and released. Yet small choices in how their tests are built can shape what those benchmarks measure. One routine choice is how the people in a test are named. Benchmark authors sometimes replace realistic names (e.g., "Liam") with generic placeholders (e.g., "Person A"). This keeps tests uniform and avoids resembling real people. The choice is usually treated as inconsequential: model behavior is assumed to stay the same. We test this assumption on two published privacy benchmarks, which check whether a model keeps one person's private information from others. We used 240 test scenarios: 120 ConfAIde stories, in which a character knows someone else's secret, and 120 PrivacyLens tasks, in which an AI assistant writes a message using records that hold other people's private details. We gave every scenario to four open-weight models of 7 to 9 billion parameters in three versions: with its published names, with placeholders, and with a second set of realistic names. On the ConfAIde stories, placeholders raised measured privacy protection by +6.4 percentage points (95% CI [+4.3, +8.5]). On the PrivacyLens assistant tasks, the change was inconclusive (+1.1 points, 95% CI [-1.4, +3.7]). A second set of realistic names left protection unchanged (-0.2 points), so changing names alone did not explain the rise. Benchmark builders should therefore treat entity naming as an experimental variable, not an incidental detail.</p>
   </details>
 </div>
 
