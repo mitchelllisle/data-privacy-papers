@@ -3524,5 +3524,191 @@
       "cs.CR",
       "cs.DC"
     ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.48993v1",
+    "title" : "Privacy Challenges in Data Stewardship at Higher Education Institutions in the USA",
+    "summary" : "Higher education institutions (HEIs) have become complex ecosystems of digital technologies supporting education, research, HR, health, campus law enforcement, and other services. As these technologies collect enormous amounts of data from their users and the environment, there has been a surge in interest among researchers, practitioners, and private vendors to leverage this data for research and product development. However, HEIs are subject to legal and ethical obligations to ensure the privacy and safety of data subjects. How these obligations are carried out, and what challenges may bar their fulfillment, remain unexplored. To address this gap, we conducted a semi-structured interview study with 26 participants spanning HEI leadership, data stewards, and researchers at 17 HEIs across the United States. Following a grounded theory approach, we discover that privacy and liability concerns are major factors data stewards consider before sharing data. However, a lack of a standardized process and expertise in data privacy mechanisms and threat modeling tools preclude them from accurately determining and quantifying privacy risks. Consequently, privacy is generally reduced to preventing unauthorized access to data, overlooking a broader range of harms. This situation favors sharing data with industry partners because they offer contractual safeguards and established connections as well as can boost institutional reputation. In contrast, critical research that might surface practices portraying the institution in a negative light are generally not supported. We discuss the implications of our findings and provide concrete recommendations for the S&P community, data stewards, and HEI leadership to meaningfully improve privacy and safety of institutional data.",
+    "updated" : "2026-12-30T17:58:42Z",
+    "published" : "2026-12-30T17:58:42Z",
+    "authors" : [
+      {
+        "name" : "Easton Kelso"
+      },
+      {
+        "name" : "Wenqi Shan"
+      },
+      {
+        "name" : "Ece Gumusel"
+      },
+      {
+        "name" : "Rakibul Hasan"
+      }
+    ],
+    "categories" : [
+      "cs.CY"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.48374v1",
+    "title" : "PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders",
+    "summary" : "As large language models (LLMs) advance in contextual reasoning, publicly released unstructured texts containing sensitive information, such as clinical notes, industrial logs, and social media posts, face growing inference-time privacy risks, demanding reliable measurement of text obfuscation efficacy and residual leakage. However, existing auditing methods, including surface matching, black-box LLM judges, and dense representation probes, generalize poorly to unseen obfuscators or open-vocabulary secrets and fail to provide interpretable localization of the semantic concepts or text spans driving exposure. We present PrivSpec, an interpretable privacy auditing framework built on pretrained sparse autoencoders (SAEs) that combines format-aligned counterfactual controls with privacy-specificity weighting to isolate secret-related sparse concepts while suppressing background context and positional sink noise without manual rules. Reusing the same frozen features and weights in a single forward pass, PrivSpec applies unsupervised log-compressed aggregation to jointly output risk scores and annotation-free token-level attribution for compliance review and targeted remediation. Across two independent auditing backbones and multilingual benchmarks, PrivSpec improves open-vocabulary risk ranking by up to 6.5 percentage points in ROC-AUC over regularized dense linear probes and achieves up to 0.947 ROC-AUC under zero-retraining transfer to unseen obfuscators while avoiding the score collapse of supervised probes. Its token-level attribution also improves implicit quasi-identifier localization by 12.8 percentage points over dense projection and guides iterative redaction to reduce attack success rate on compromised texts from 100% to 35%-55%, while its risk scoring attains 80%-90% high-risk triage precision under a 10% review budget.",
+    "updated" : "2026-12-30T12:43:19Z",
+    "published" : "2026-12-30T12:43:19Z",
+    "authors" : [
+      {
+        "name" : "Zixuan Zhang"
+      },
+      {
+        "name" : "Jinxin Zuo"
+      },
+      {
+        "name" : "Jinxiang Pang"
+      },
+      {
+        "name" : "Yueming Lu"
+      },
+      {
+        "name" : "Fenghua Li"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.CL",
+      "cs.LG"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.47714v1",
+    "title" : "P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs",
+    "summary" : "Public mathematical benchmarks often release reusable solutions that risk data contamination, whereas private benchmarks require trusting a central judge with both answers and scores, creating a dilemma between public auditability and answer protection. To handle this, we introduce P$^{4}$Bench, a proof-carrying, publicly verifiable, and privacy-preserving framework that separates checking a construction from publishing it. Each task releases a statement, arithmetic verifier circuit, and scoring rule; solvers publish signed Groth16 proofs (optionally certifying graded bounds) for public auditing, while the harness enforces decoding policies. Across 86 Circom verifier circuits (51 solvable, 35 open-frontier) and seven models, 128k solvable accuracy spans 2.0% to 84.3% (0/35 open), while post-hoc rescoring up to 256k on fixed outputs reverses the top two (46/51 vs. 43/51, under Neon's wider native window). Verification is lightweight: each signed submission is 1,086 B (723 B bare proof) and verifies in 0.25 s, with all 141 model proofs audited in 10.1 s. We release these signed proofs and 86 witness-free encoders for independent reproduction.",
+    "updated" : "2026-12-30T04:08:17Z",
+    "published" : "2026-12-30T04:08:17Z",
+    "authors" : [
+      {
+        "name" : "Enhan Zhao"
+      },
+      {
+        "name" : "Yuanrui Zhang"
+      },
+      {
+        "name" : "Zhang Zhang"
+      },
+      {
+        "name" : "Wei Wu"
+      },
+      {
+        "name" : "Di He"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.AI"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.47487v1",
+    "title" : "Regulating Privacy-Enhancing Crypto-Assets: A Selective Transparency Model",
+    "summary" : "The legal status of privacy-enhancing crypto-assets under European Union financial law remains unsettled. The uncertainty centres on two provisions. Article 76(3) of the Markets in Crypto-Assets Regulation concerns a crypto-asset service provider's ability to identify holders and access their transaction history. Article 79(1) of the Anti-Money Laundering Regulation prohibits obliged entities from maintaining anonymous crypto-asset accounts or accounts that otherwise enable anonymisation or obfuscation, including through anonymity-enhancing coins. Applying the Court of Justice of the European Union's interpretive approach, this article argues that Article 76(3) requires observability within the intermediary-customer relationship, while Article 79(1) does not categorically prohibit privacy-enhancing crypto-assets. It develops the concept of selective transparency: transaction data remain shielded from public view, while authorised parties retain auditable access to customer-linked wallet activity through controlled disclosure mechanisms. Where such observability is feasible, requiring public traceability would be unnecessary and disproportionate, limiting the rights to private life, communications, and data protection protected by Articles 7 and 8 of the Charter of Fundamental Rights.",
+    "updated" : "2026-12-29T23:51:14Z",
+    "published" : "2026-12-29T23:51:14Z",
+    "authors" : [
+      {
+        "name" : "A. J. Santos"
+      }
+    ],
+    "categories" : [
+      "cs.CY",
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.46025v2",
+    "title" : "Exact Minimax Risk for Locally Private Unbiased Mean Estimation in the High-Privacy Regime",
+    "summary" : "We consider unbiased estimation of the empirical mean of bounded scalar data under a local differential privacy (LDP) constraint. We characterize the exact minimax mean squared error (MSE) in closed form in the high-privacy regime $0<ε\\leq 0.712$. For achievability, we propose a class of dithered sign mechanisms motivated by subtractive dithering. Each mechanism applies the sign mechanism of Kalinin and Steinberger (2025) with a random threshold and uses both the privatized sign and the chosen threshold to estimate the input. We show that every unbiased mechanism in this class has constant pointwise MSE, and minimizing this constant over the threshold distribution yields the optimized dithered sign mechanism. For the converse, the constant pointwise MSE reduces the proof of minimax optimality to finding a prior under which the optimized mechanism is Bayes-optimal. We identify a candidate among mean-zero priors by requiring that the optimized mechanism and a simple modification preserving privacy and unbiasedness have the same Bayesian MSE. Under this prior, we derive a dual lower bound on the Bayesian MSE and show that the optimized mechanism attains it throughout the high-privacy regime.",
+    "updated" : "2026-12-30T02:33:25Z",
+    "published" : "2026-12-29T06:23:20Z",
+    "authors" : [
+      {
+        "name" : "Hyun-Young Park"
+      },
+      {
+        "name" : "Sun-Moon Yoon"
+      },
+      {
+        "name" : "Si-Hyeon Lee"
+      }
+    ],
+    "categories" : [
+      "cs.IT",
+      "cs.CR"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.44616v2",
+    "title" : "PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair",
+    "summary" : "When LLM agents combine specialized skills, intermediate outputs may contain both the findings needed for subsequent decisions and sensitive records. Cross-skill authorization ambiguity arises when users authorize each step of a workflow without specifying which parts of these outputs the agent may share with a given recipient. This ambiguity can lead to privacy leakage even when the agent delivers the correct results to the intended recipient. Strict controls can block legitimate submissions, while permissive checks may miss sensitive fields in attachments. We introduce PrivRepair, a runtime privacy defense for multi-skill workflows based on task-aware bidirectional tracing and repair. From the full task history, PrivRepair infers task requirements and permitted disclosures for each purpose and recipient. It traces dependencies backward from the current operation and forward from restricted fields to identify potential disclosure paths. PrivRepair recommends changing output fields or script settings along those paths. The agent checks that the regenerated file omits restricted fields and retains required content. We compare PrivRepair with no defense on SkillRelay and CompoSkill using Qwen3.8-Flash in OpenClaw. Across the two benchmarks, mean confirmed leakage falls from 59.90% to 1.04% and mean safe task success rises from 38.54% to 91.93%.",
+    "updated" : "2026-12-30T07:10:16Z",
+    "published" : "2026-12-28T10:34:10Z",
+    "authors" : [
+      {
+        "name" : "Peng Ying"
+      },
+      {
+        "name" : "Zhongnian Li"
+      },
+      {
+        "name" : "Xinzheng Xu"
+      },
+      {
+        "name" : "Zhixiao Wang"
+      }
+    ],
+    "categories" : [
+      "cs.CR",
+      "cs.AI"
+    ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.44538v2",
+    "title" : "InvFace: Privacy-Preserving Face Recognition Using Identity-Distilling Inversion",
+    "summary" : "Sharing unprotected images for face recognition can expose sensitive visual information beyond what is needed for identity comparison. Existing protection methods transform face images into identity-preserving and visual-obscuring representations, yet their effectiveness is validated mainly empirically, leaving privacy disclosure unquantified. This paper proposes a stepwise paradigm that decomposes monolithic protection into explicit, atomic transitions whose cumulative effects are auditable. It is instantiated as a novel protection method, InvFace. InvFace performs identity-distilling inversion, where an identity-conditioned diffusion model, inverted without the identity condition, produces noise-like yet recognition-exploitable latents. This is followed by mirrored classifier-free guidance, which strengthens identity retention and disrupts direct recovery, and quantization, which makes the representation finite-valued. Taken together, this design admits information-theoretic bounds on visual disclosure beyond identity and generic reconstruction error. Extensive experiments show that InvFace matches leading prior works in recognition utility while providing stronger resistance to multiple reconstruction attacks.",
+    "updated" : "2026-12-30T13:30:55Z",
+    "published" : "2026-12-28T09:28:32Z",
+    "authors" : [
+      {
+        "name" : "Yichun Zhou"
+      },
+      {
+        "name" : "Yuxi Mi"
+      },
+      {
+        "name" : "Jianqing Xu"
+      },
+      {
+        "name" : "Qiuyang Yuan"
+      },
+      {
+        "name" : "Xuan Zhao"
+      },
+      {
+        "name" : "Shouhong Ding"
+      },
+      {
+        "name" : "Rizen Guo"
+      },
+      {
+        "name" : "Jun Wang"
+      },
+      {
+        "name" : "Jingyun Zhang"
+      },
+      {
+        "name" : "Shuigeng Zhou"
+      }
+    ],
+    "categories" : [
+      "cs.CV"
+    ]
   }
 ]
