@@ -2,6 +2,18 @@
 <h2>2026-12</h2>
 
 <div class="arxiv-entry">
+  <h3><a href="http://arxiv.org/abs/2612.49596v1">Privacy-Preserving Control of Vehicle Platoon Target State Using Encryption and Information Separation</a></h3>
+   <img alt="Category Badge" src="https://img.shields.io/badge/Cryptography and Security-D91E36">
+  <p><b>Published on:</b> 2026-12-31T02:20:00Z</p>
+  <details>
+    <summary>More Details</summary>
+    <p><b>Authors:</b> Takeshi Hyodo, Kenji Sawada, Yohei Watanabe, Mitsugu Iwamoto</p>
+    <p><b>Summary:</b> In vehicle platoon control, cybersecurity measures are becoming increasingly important. In an intelligent transportation system (ITS) based on vehicle-to-everything (V2X) communication, an attacker may estimate vehicle states by eavesdropping on communication between the infrastructure and the platoon or on vehicle-to-vehicle (V2V) communication within the platoon. The estimated information may then facilitate data-spoofing attacks. This study proposes a countermeasure combining encryption with information separation. Encryption is applied to the relatively infrequent communication between the infrastructure and the platoon. For the more frequent V2V communication, where continuous encryption is difficult to implement, the proposed platoon control algorithm uses state decomposition to separate externally shared information from internally processed information. We prove that the resulting closed-loop system is exponentially stable and that the target inter-vehicle distance, designated as private information, is undetectable by an attacker eavesdropping on the V2V communication of any single vehicle. Numerical experiments show that the platoon velocity and inter-vehicle distances converge to their target values, even after the target values are changed, while the private state remains protected. The proposed method therefore achieves both stable platoon formation and privacy preservation without encrypting the more frequent V2V communication.</p>
+  </details>
+</div>
+
+
+<div class="arxiv-entry">
   <h3><a href="http://arxiv.org/abs/2612.48993v1">Privacy Challenges in Data Stewardship at Higher Education Institutions in the USA</a></h3>
   <img alt="Category Badge" src="https://img.shields.io/badge/Computers and Society-5BC0EB">
   <p><b>Published on:</b> 2026-12-30T17:58:42Z</p>
@@ -1200,18 +1212,6 @@
     <summary>More Details</summary>
     <p><b>Authors:</b> Carlos Hinojosa, Jhon Lopez, Bernard Ghanem</p>
     <p><b>Summary:</b> Recent advances in vision-language models (VLMs) enable smart home systems to understand human activities. Collaborative inference keeps raw video local by sending an embedding from the device to the cloud. However, this embedding can still reveal identity, location, and links across recordings. We propose a privacy-preserving framework in which a small on-device VLM encoder learns to produce privacy-protected video embeddings for a frozen cloud VLM decoder that answers approved action and object questions. We introduce a Linkability Suppression Loss (LSL) that combines action conditioning and an explicit stopping rule to discourage same-recording matching, while action supervision and decoder consistency retain task information. Experiments on Charades and Toyota Smarthome show reduced identification and recording linkage for people excluded from encoder training and model selection. On Toyota, clip re-identification falls from 0.840 to 0.310, while action accuracy remains close to the baseline (0.626 versus 0.636). These privacy gains persist when attackers combine multiple clips or adapt the cloud decoder to recover private information. On Charades, the cloud decoder also answers approved questions not used during training.</p>
-  </details>
-</div>
-
-
-<div class="arxiv-entry">
-  <h3><a href="http://arxiv.org/abs/2612.08467v1">Privacy-Preserving Smart Insoles for Monitoring Mobility and Fall Risk in Dementia Care</a></h3>
-  <img alt="Category Badge" src="https://img.shields.io/badge/HumanComputer Interaction-D91E36"> <img alt="Category Badge" src="https://img.shields.io/badge/Artificial Intelligence-662E9B">
-  <p><b>Published on:</b> 2026-12-05T01:03:23Z</p>
-  <details>
-    <summary>More Details</summary>
-    <p><b>Authors:</b> Jaden Huang, Edwin Rios, Fengpei Yuan</p>
-    <p><b>Summary:</b> Individuals living with dementia often exhibit poor gait and erratic step timing, significantly increasing their risk of falls, raising the cost of healthcare, diminishing independence, and jeopardizing safety. For tracking gait in real-world situations, wearable sensing technologies provide a useful alternative to vision-based systems. However, existing wearable devices such as wristbands or pendants are often forgotten or rejected by residents due to the stigma of being tracked. This work represents the initial stage of a long-term project that uses a custom, comfortable and convenient smart insole to enable real-time gait therapy and fall-related risk detection. The insole integrates an inertial measurement unit and a 16-point plantar-pressure array to capture high-resolution gait dynamics. We present a new labeled dataset of six clinically relevant activities that were gathered using this device, and we compare classical and deep learning models for classification performance. These models include Logistic Regression, Random Forest, LSTM, GRU, CNN-LSTM, and Transformer architectures. Results demonstrate that deep learning models, particularly hybrid and recurrent architectures, achieve the highest classification performance. Our results show that the insole-based system is capable of real-time mobility monitoring and fall risk assessment. It has the potential to bridge the gap between clinical safety and resident privacy in dementia care.</p>
   </details>
 </div>
 
