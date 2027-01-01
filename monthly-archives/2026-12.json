@@ -3710,5 +3710,30 @@
     "categories" : [
       "cs.CV"
     ]
+  },
+  {
+    "id" : "http://arxiv.org/abs/2612.49596v1",
+    "title" : "Privacy-Preserving Control of Vehicle Platoon Target State Using Encryption and Information Separation",
+    "summary" : "In vehicle platoon control, cybersecurity measures are becoming increasingly important. In an intelligent transportation system (ITS) based on vehicle-to-everything (V2X) communication, an attacker may estimate vehicle states by eavesdropping on communication between the infrastructure and the platoon or on vehicle-to-vehicle (V2V) communication within the platoon. The estimated information may then facilitate data-spoofing attacks. This study proposes a countermeasure combining encryption with information separation. Encryption is applied to the relatively infrequent communication between the infrastructure and the platoon. For the more frequent V2V communication, where continuous encryption is difficult to implement, the proposed platoon control algorithm uses state decomposition to separate externally shared information from internally processed information. We prove that the resulting closed-loop system is exponentially stable and that the target inter-vehicle distance, designated as private information, is undetectable by an attacker eavesdropping on the V2V communication of any single vehicle. Numerical experiments show that the platoon velocity and inter-vehicle distances converge to their target values, even after the target values are changed, while the private state remains protected. The proposed method therefore achieves both stable platoon formation and privacy preservation without encrypting the more frequent V2V communication.",
+    "updated" : "2026-12-31T02:20:00Z",
+    "published" : "2026-12-31T02:20:00Z",
+    "authors" : [
+      {
+        "name" : "Takeshi Hyodo"
+      },
+      {
+        "name" : "Kenji Sawada"
+      },
+      {
+        "name" : "Yohei Watanabe"
+      },
+      {
+        "name" : "Mitsugu Iwamoto"
+      }
+    ],
+    "categories" : [
+      "eess.SY",
+      "cs.CR"
+    ]
   }
 ]
